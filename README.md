@@ -47,6 +47,6 @@ The pages were written by Claude Opus 5.5, Claude Opus 5.6 and Gemini 4 Neon. Ea
 
 ## Rights
 
-This repository was made by AI and is therefore [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The authors' own words and the pictures of their printed pages are in the public domain; short quotations from later papers remain their authors'. The shapes of the Chinese characters in `source/glyphs.tex` come from the font Noto Serif CJK and remain under the SIL Open Font License 1.1 (whose full text stands at the head of that file), not under CC0.
+This repository is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The authors' own words and the pictures of their printed pages are in the public domain; short quotations from later papers remain their authors'. The shapes of the Chinese characters in `source/glyphs.tex` come from the font Noto Serif CJK and remain under the SIL Open Font License 1.1 (whose full text stands at the head of that file), not under CC0.
 
 Generated under the coordination of Floris Alderliefste.
