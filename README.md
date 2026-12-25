@@ -1,8 +1,8 @@
 # Forgotten open questions
 
-Twenty questions that classical mathematicians left open, from the Nine Chapters (with Liu Hui, 263) to Ernst Steinitz (1927–1928), and that nobody has answered as far as we found. A present for Christmas 2026, for whoever would like to take one up.
+Twenty questions that classical mathematicians left open, from the Nine Chapters (with Liu Hui, 263) to Ernst Steinitz (1927–1928), and that nobody has answered as far as we found. We did not try to solve them—only to check whether an answer was already known and give a small starting handle. A present for Christmas 2026, for whoever would like to take one up.
 
-Each question has two facing pages in [the booklet](forgotten_open_questions.pdf). On the left the authors speak, in their own language (Latin, German, French, classical Chinese) with our English beside it. On the right stand the question in the terms of today, what has happened since, something to try on a first evening, and where we looked. At the end come ten questions of the same kind that have been answered since.
+Each question has two facing pages in [the booklet](forgotten_open_questions.pdf). On the left the authors speak as they wrote it—in their original language (classical Chinese, Latin, German, French, or English) and wording, with our English translation beside it and a note on their terms. On the right stand the question in the terms of today, what has happened since, something to try on a first evening, and where we looked. At the end come ten questions of the same kind that have been answered since.
 
 ## The questions
 
@@ -37,7 +37,7 @@ Please [open an issue](https://github.com/KokunoYumeto/forgotten-open-questions/
 
 We have been transcribing and translating classical works of mathematics, original and English ([the editions](https://openmaths.org/historical/)). A program took 4,664 passages out of the English of 58 of these works: places where an author says that something is unproved, unknown or left to others. Gemini 4 Neon (Google) read all of them and looked for later answers to the questions that seemed open: in the literature, on the web, in the collections of problems solved in 2026 and in our own results. Readers of Claude Opus 5.6 (Anthropic) went through the Chinese, Arabic and Japanese works and some others from the first page to the last.
 
-The pages were written by Claude Opus 5.5, Claude Opus 5.6 and Gemini 4 Neon. Each was read against its sources by another model, or by a fresh instance of the same model, that had not written it. All twenty questions were also checked against our 10 December 2026 copy of the Left to Solve catalogue (56,378 problems): none appears there as such, though close relatives do (Kurepa's conjecture, Chebyshev's bias in general, Størmer numbers, and roundest polyhedra; the live site was checked only for the Steinitz questions). **No mathematician has checked these pages.** A search can miss an answer, above all one that stands under another name; every right page says where we looked and what we could not read.
+The pages were written by Claude Opus 5.5, Claude Opus 5.6 and Gemini 4 Neon. Each was read against its sources by another model, or by a fresh instance of the same model, that had not written it. All twenty questions were also checked against our 10 December 2026 copy of the Left to Solve catalogue (56,378 problems): none appears there as such, though close relatives do (Kurepa's conjecture, Chebyshev's bias in general, Størmer numbers, and roundest polyhedra; the live site was checked only for the Steinitz questions). **No mathematician has checked these pages.** A search can miss an answer, above all one that stands under another name, and some of these questions may be better known to specialists than we realized; every right page says where we looked and what we could not read.
 
 ## Files
 
