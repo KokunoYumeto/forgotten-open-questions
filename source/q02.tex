@@ -1,0 +1,132 @@
+% question 2 of the booklet
+\LeftPage{\textup{\zh{不純合，則難為之矣}}}{If the fit is not exact, it is hard to do}{Liu Hui (\zh{劉徽}), commentary of AD~263 on \emph{The Nine Chapters on the Mathematical Art} (\zh{九章算術}, \emph{Jiuzhang suanshu}), Volume~5 (\zh{商功}, \emph{Assessing Labor}), Problems~15--16 (our edition, units~19.11--19.13 and 20.1--20.2). Six equal \emph{bienao} assemble into a cube; when the three edges are unequal, Liu Hui notes that direct assembly breaks down and turns to an infinite halving argument.}
+
+\who{Liu Hui, AD~263, on Chapter~5, Problem~15 (the \emph{yangma})}
+\begin{Speak}{english}
+\zh{假令廣袤各一尺，高一尺，相乘之，得立方積一尺。邪解立方得兩塹堵；邪解塹堵，其一為陽馬，一為鱉臑。陽馬居二，鱉臑居一，不易之率也。合兩鱉臑成一陽馬，合三陽馬而成一立方，故三而一。驗之以棋，其形露矣。悉割陽馬，凡為六鱉臑。\om{} 其棋或脩短，或廣狹，立方不等者，亦割分以為六鱉臑。其形不悉相似，然見數同，積實均也。鱉臑殊形，然陽馬異體，則不純合。不純合，則難為之矣。何則？}
+\switchcolumn
+Suppose the breadth and length are each 1~chi and the height is 1~chi. Multiply them together and one gets a cube with a volume of 1~chi. Cut the cube on a slant and one gets 2~qiandu. Cut a qiandu on a slant and one piece is a yangma and one a bienao. The yangma takes 2~parts and the bienao~1. This rate does not change. Combine 2~bienao to make 1~yangma, and combine 3~yangma to make 1~cube. So divide by~3. Check it with the blocks, and the shapes show themselves. Cut up all the yangma and there are 6~bienao in all. \om{} When the blocks are long or short, broad or narrow, so that the cube has unequal sides, cut it up into 6~bienao just the same. Their shapes are not all similar, but their actual numbers are the same and their volumes are equal. \textbf{The bienao differ in shape, but when the yangma differ in form the fit is not exact. If the fit is not exact, it is hard to do. Why?}
+\end{Speak}
+
+\who{Liu Hui, AD~263: infinite halving, and the role of the \emph{bienao}}
+\begin{Speak}{english}
+\zh{若為數而窮之，置餘廣、袤、高之數，各半之，則四分之三又可知也。半之彌少，其餘彌細。至細曰微，微則無形。由是言之，安取餘哉？\om{} 然不有鱉臑，無以審陽馬之數；不有陽馬，無以知錐亭之數，功實之主也。}
+\switchcolumn
+If we want to reckon it to the end, set out the numbers for the remaining breadth, length, and height and halve each. Then another \(\tfrac{3}{4}\) can be known. The more we halve, the less there is and the finer the remainder. What is finest is called minute, and what is minute has no shape. So where could we get a remainder from? \om{} Yet without the bienao we have no way to be sure of the numbers for the yangma, and without the yangma we have no way to know the numbers for pyramids and pavilions. This is what the actual volumes of labor rest on.
+\end{Speak}
+
+\who{The Nine Chapters, Chapter~5, Problem~16, and Liu Hui's note}
+\begin{Speak}{english}
+\zh{今有鱉臑，下廣五尺，無袤；上袤四尺，無廣；高七尺。問積幾何？荅曰：二十三尺少半尺。術曰：廣袤相乘，以高乘之，六而一。按此術：臑者，臂骨也。或曰半陽馬，其形有似鱉肘，故以名云。}
+\switchcolumn
+Suppose there is a bienao with a lower breadth of 5~chi and no length, an upper length of 4~chi and no breadth, and a height of 7~chi. Question: What is its volume? Answer: \(23\tfrac{1}{3}\)~chi. Method: Multiply the breadth and length together, multiply by the height, and divide by~6. [Liu Hui: I note: Here nao means an arm bone. Some say it is half a yangma. Its shape looks rather like a softshell turtle's elbow, hence the name.]
+\end{Speak}
+
+\begin{Words}
+\zh{塹堵} (\textbf{\emph{qiandu}}): `cutting a cube on a slant gives 2~qiandu' (unit~19.9)---a right triangular prism, half of a rectangular box.\enskip
+\zh{陽馬} (\textbf{\emph{yangma}}): `one corner of a square pyramid' (19.11)---a pyramid on a rectangular base with one upright edge; three equal ones make a cube.\enskip
+\zh{鱉臑} (\textbf{\emph{bienao}}, `turtle's elbow'): `half a yangma' (20.2)---a tetrahedron bounded by three mutually orthogonal edges \(a, b, c\); six equal ones make a cube.\enskip
+\zh{棋} (\textbf{\emph{qi}}, `block'): physical model solids (`red' and `black' in 19.12) used to dissect and reassemble volumes.\enskip
+\zh{廣、袤、高}: breadth, length, and height of the box; \zh{尺} (\emph{chi}): length unit (and cubic \emph{chi}); \zh{少半}: \(\tfrac{1}{3}\).
+\end{Words}
+
+\vspace{6pt}
+\begin{center}
+\begin{tikzpicture}[scale=1.02, line join=round, line cap=round,
+  x={(1cm,0cm)}, y={(0.46cm,0.34cm)}, z={(0cm,1cm)}]
+  % Box dimensions a=4.2, b=3.1, c=2.55
+  \coordinate (A) at (0,0,0);
+  \coordinate (B) at (4.2,0,0);
+  \coordinate (C) at (4.2,3.1,0);
+  \coordinate (D) at (4.2,3.1,2.55);
+  \coordinate (E) at (0,3.1,0);
+  \coordinate (F) at (0,0,2.55);
+  \coordinate (G) at (4.2,0,2.55);
+  \coordinate (H) at (0,3.1,2.55);
+
+  % Back edges of box
+  \draw[dashed, black!30, thin] (A)--(E)--(C) (E)--(H);
+  % Shaded faces of bienao ABCD
+  \fill[ink!7] (A)--(B)--(C)--cycle;
+  \fill[ink!13] (A)--(B)--(D)--cycle;
+  \fill[ink!18] (B)--(C)--(D)--cycle;
+  % Remaining box edges
+  \draw[dashed, black!35, thin] (A)--(F)--(G)--(D)--(H)--(F) (B)--(G);
+
+  % Right-angle marks at B (AB perp BC) and C (BC perp CD)
+  \draw[black!65, thin] (3.85,0,0)--(3.85,0.35,0)--(4.2,0.35,0);
+  \draw[black!65, thin] (4.2,2.75,0)--(4.2,2.75,0.35)--(4.2,3.1,0.35);
+
+  % Hidden interior edge AC of bienao
+  \draw[dashed, black!70, semithick] (A)--(C);
+  % Visible non-path edges BD, AD
+  \draw[black!75, semithick] (B)--(D);
+  \draw[ink, very thick] (A)--(D);
+  % Orthogonal path AB, BC, CD
+  \draw[ink!85!black, very thick] (A)--(B) (C)--(D);
+  \draw[black, thick] (B)--(C);
+
+  % Vertices
+  \foreach \P in {A,B,C,D} \fill[ink!80!black] (\P) circle (1.5pt);
+  \node[below left=1pt, font=\small] at (A) {\(A\)};
+  \node[below right=1pt, font=\small] at (B) {\(B\)};
+  \node[right=2pt, font=\small] at (C) {\(C\)};
+  \node[above right=1pt, font=\small] at (D) {\(D\)};
+
+  % Edge and dihedral-angle labels
+  \node[below=1pt, font=\footnotesize] at (2.1,0,0) {\(a\;\;(\text{dihedral }\alpha)\)};
+  \node[below right=0pt, font=\footnotesize] at (4.38,1.4,0) {\(b\;\;(\tfrac{\pi}{2})\)};
+  \node[right=2pt, font=\footnotesize] at (4.2,3.1,1.3) {\(c\;\;(\gamma)\)};
+  \node[above left=-1pt, font=\footnotesize, text=ink] at (2.05,1.55,1.42) {\(d = \sqrt{a^2+b^2+c^2}\;\;(\delta)\)};
+\end{tikzpicture}
+\par\vspace{2pt}
+{\footnotesize The \emph{bienao} \(ABCD\) inside the \(a\times b\times c\) box. Dihedral angles on \(BC, AC, BD\) are \(\tfrac{\pi}{2}\); only the three edges in red (\(AB, CD, AD\)) contribute to the Dehn invariant.}
+\end{center}
+
+\RightPage{Which \emph{bienao} (3-orthoschemes) can be cut into a cube?}
+
+\begin{Question}
+For \(a,b,c>0\), let \(T(a,b,c)\) be the Euclidean \textbf{3-orthoscheme} with vertices \(A=(0,0,0)\), \(B=(a,0,0)\), \(C=(a,b,0)\), \(D=(a,b,c)\): edges \(AB, BC, CD\) are mutually orthogonal of lengths \(a,b,c\), volume is \(\tfrac{1}{6}abc\), and \(AD\) has length \(d=\sqrt{a^2+b^2+c^2}\). Three dihedral angles are right (\(\tfrac{\pi}{2}\) on \(BC, AC, BD\)), and the other three are acute:
+\[\alpha = \arctan(c/b) \text{ on } AB,\qquad \gamma = \arctan(a/b) \text{ on } CD,\qquad \delta = \arccos(\sin\alpha\sin\gamma) = \arctan(bd/(ac)) \text{ on } AD.\]
+When \(a=b=c\), \(\alpha=\gamma=\tfrac{\pi}{4}\), \(\delta=\tfrac{\pi}{3}\), and six congruent copies assemble into a cube.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Scissors congruence to a cube:} For which \((a,b,c)\in\mathbb{R}_{>0}^3\) can \(T(a,b,c)\) be cut into finitely many polyhedra and reassembled into a cube? By Dehn--Sydler, this holds iff its Dehn invariant vanishes:
+\(D(T(a,b,c)) = a\otimes\alpha + c\otimes\gamma + d\otimes\delta = 0\) in \(\mathbb{R}\otimes_{\mathbb{Q}}(\mathbb{R}/\pi\mathbb{Q})\).
+Up to scaling, is \(a=b=c\) the only solution?
+\item \textbf{Integer-edge slice:} Do positive integers \(a, c, d\) with \(a^2+c^2<d^2\) (\(b=\sqrt{d^2-a^2-c^2}\)) ever satisfy \(a\alpha + c\gamma + d\delta \in \pi\mathbb{Q}\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+Liu Hui's \emph{bienao} is the 3-dimensional Schl\"afli orthoscheme. For pairwise unequal \(a,b,c\), the six \emph{bienao} cutting up a box form three non-congruent mirror pairs, so direct assembly fails (`the fit is not exact') and Liu Hui turns to infinite halving. The solid and the obstacle are his; asking which \(T(a,b,c)\) admit \emph{any} finite dissection into a cube is ours.
+
+\Part{What has happened since.}
+M.~Dehn (1901, \emph{Math.\ Ann.}~55, 465--478) proved equality of the Dehn invariant necessary for scissors congruence; J.-P.~Sydler (1965, \emph{Comment.\ Math.\ Helv.}~40, 43--80) proved volume and Dehn invariant together sufficient in \(\mathbb{R}^3\). Writing \(V = \operatorname{span}_{\mathbb{Q}}(\alpha,\gamma,\delta)\subseteq\mathbb{R}/\pi\mathbb{Q}\), any \(D=0\) 3-orthoscheme has \(\dim_{\mathbb{Q}} V \in \{0,1,2\}\).
+\begin{itemize}[leftmargin=*,itemsep=0.5pt,topsep=1pt]
+\item \textbf{Rational angles (\(\dim V = 0\)) \& special slices, settled:} K.\,S.~Kedlaya, A.~Kolpakov, B.~Poonen, and M.~Rubinstein (2020, \href{https://arxiv.org/abs/2011.14232}{arXiv:2011.14232}, Thm.~1.8 \& Table~3) classified all rational-angle tetrahedra (2 one-parameter families and 59 sporadic); checking their list---or applying J.\,H.~Conway and A.\,J.~Jones (1976, \emph{Acta Arith.}~30, Thm.~7) to \(2\cos\delta = \cos(\alpha-\gamma)-\cos(\alpha+\gamma)\)---leaves only \(a=b=c\). G.~Duval (2022, \href{https://arxiv.org/abs/2207.01486}{arXiv:2207.01486}, Thm.~1) settled the slices \(b=c\) (\(\alpha=\pi/4\): only \(a=b=c\)) and \(\alpha=\pi/3, \pi/6\) (none).
+\item \textbf{General irrational angles (\(\dim V \in \{1,2\}\)), open:} A.\,A.~Chentouf and Y.~Sun (2023, \href{https://arxiv.org/abs/2312.01282}{arXiv:2312.01282}) surveyed all known \(D=0\) tetrahedra (Hill's 1895/96 families \(H_1\)--\(H_3\), Boltyanskii's list, and two new dim-2 families) and proved finiteness for \(\dim V = 5\) (Thm.~1.1), leaving \(\dim V \in \{1,2,3,4\}\) open. None of their Tables~1--3 gives a 3-orthoscheme besides \(H_1(\pi/4)\) (\(a=b=c\)).
+\item \textbf{Hadwiger's conjecture (preprint, 20~Dec 2026):} H.~Hadwiger (1956, \emph{Elem.\ Math.}~11, 109--110) asked if every \(n\)-simplex dissects into finitely many orthoschemes (proved to \(n=5\) by K.~Tschirpke, 1994, \emph{Beitr.\ Algebra Geom.}~35, 1--11). Martin Lotz (\href{https://arxiv.org/abs/2612.32687}{arXiv:2612.32687}, 20~Dec 2026 preprint) proves it for all \(n\ge 3\). Cutting any simplex \emph{into} orthoschemes is settled; which 3-orthoschemes cut \emph{into a cube} stays open.
+\end{itemize}
+
+\Part{Why it is hard.}
+Prime-ideal valuations in quadratic fields (Chentouf--Sun, \S\,2) settle the symmetric slice \(a=c\): \(D = 2a\otimes\alpha + d\otimes\delta = 0\) forces rational angles (\(a=b=c\)) or \(d/(2a)=u/v\in\mathbb{Q}\) (\(\gcd(u,v)=1\), \(2u^2>v^2\)) with \(v\alpha+u\delta\in\pi\mathbb{Q}\). Putting \(m=4u^2-2v^2>0\), both \(-e^{2i\alpha}\) and \(e^{i\delta}\) lie in \(K=\mathbb{Q}(\sqrt{-m})\), and every odd prime \(p\mid(4u^2-v^2)=(2u-v)(2u+v)\) splits in \(K\) and gives \((-e^{2i\alpha})^v(e^{i\delta})^{2u}\) nonzero valuation \((2u+v)v_p(2u+v)>0\) or \((v-2u)v_p(2u-v)<0\). Thus \(2u\pm v\) are powers of \(2\), leaving only \((u,v)\in\{(3,2),(5,6)\}\) (\(b/a=\sqrt{7}\) or \(\sqrt{7}/3\)), where \(\delta=4\alpha\) and \(\delta=3\alpha-\tfrac{\pi}{2}\) force \(\alpha\in\pi\mathbb{Q}\), impossible since \(2\cos(2\alpha)\notin\mathbb{Z}\). For \(a\ne c\), odd primes dividing both \(a\) and \(d\) (or \(c\) and \(d\)) can cancel with opposite signs, while odd primes dividing \(a\) or \(c\) and \(m\) can ramify with valuation \(0\); and when \(\dim_{\mathbb{Q}}\operatorname{span}(a,c,d)=2\) (e.g.\ \(d=r_1 a + r_2 c\), \(a/c\notin\mathbb{Q}\)), vanishing becomes two simultaneous angle relations \(\alpha+r_1\delta, \gamma+r_2\delta\in\pi\mathbb{Q}\) outside one quadratic field.
+
+\Part{A first evening.}
+Run \texttt{15\_bienao.py} (standard library, \({\sim}5\)~s): it checks all six dihedral angles from explicit outward normals (error \(2.2\times 10^{-16}\)), scans rational angles up to denominator \(180\) (or \(360\) with \texttt{--full}) finding only \((\tfrac{\pi}{4},\tfrac{\pi}{4},\tfrac{\pi}{3})\), certifies \((3,2)\) and \((5,6)\) in \(\mathbb{Q}(\sqrt{-7})\), and tests all \(1{,}706{,}633\) primitive integer triples \((a,c,d)\) with \(d\le 250\) (\(13{,}637{,}006\) with \(d\le 500\) under \texttt{--full}). Any root of unity in \(\mathbb{Q}(\sqrt{-m})\) has order dividing \(4\) or \(6\), forcing \(12(a\alpha+c\gamma+d\delta)/\pi\in\mathbb{Z}\); screening plus exact \texttt{Fraction} checks yield \textbf{0} hits:
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=4pt,right=4pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+from math import atan, gcd, isqrt, pi, sqrt
+for d in range(2, 251):
+    for a in range(1, d):
+        for c in range(a, min(d - 1, isqrt(d*d - a*a - 1)) + 1):
+            if gcd(gcd(a, c), d) > 1: continue
+            b = sqrt(d*d - a*a - c*c)
+            x = 12 * (a*atan(c/b) + c*atan(a/b) + d*atan(b*d/(a*c))) / pi
+            if abs(x - round(x)) < 1e-6: print(a, c, d, x)   # 5 near-hits; all fail exact check
+\end{verbatim}
+\end{tcolorbox}
+\emph{Next step:} push prime valuations to integer \((a,c,d)\), or test the slice \(a/c\in\mathbb{Q}\), \(\delta\in\pi\mathbb{Q}\) (\(a\alpha+c\gamma\in\pi\mathbb{Q}\)).
+
+\Part{Where we looked.}
+{\footnotesize Searched 24~Dec 2026: OpenAlex (titles, abstracts, and citing works of KKPR 2020, Chentouf--Sun 2023, Conway--Jones 1976, Lotz 2026; queries for `orthoscheme' and `Dehn invariant'); CrossRef; arXiv PDFs of \href{https://arxiv.org/abs/2011.14232}{2011.14232} (Thm.~1.8 \& Table~3), \href{https://arxiv.org/abs/2207.01486}{2207.01486} (Duval 2022, Thm.~1), \href{https://arxiv.org/abs/2312.01282}{2312.01282} (full text, Tables~1--3), and \href{https://arxiv.org/abs/2612.32687}{2612.32687} (pp.~1--3); web search. \emph{Not read in full:} Dehn (1901), Sydler (1965), Hill (1895/96), Hadwiger (1956), Tschirpke (1994), Boltyanskii (1978/79), Berish (2026, Zenodo), and Lotz's proof. Edition: \href{https://github.com/KokunoYumeto/chinese-mathematical-classics}{\emph{The Nine Chapters on the Mathematical Art}}, Vol.~5, Probs.~15--16 (units~19.11--19.13, 20.1--20.2). Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}}

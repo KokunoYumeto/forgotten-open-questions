@@ -1,0 +1,104 @@
+% question 9 of the booklet
+% Question 6: the Paris prize question of 1858; Riemann 1861, Zaremba 1889, Weber 1892. Checks and picture: 06_isothermal_curves.py. Claude Opus 5.6 (Anthropic), 24 December 2026.
+\LeftPage{Sed angustia temporis\\non permisit hos calculos perscribere}{But time did not allow us to write out these calculations}{Bernhard Riemann to the Academy of Sciences in Paris, 1 July 1861. In this essay, written in Latin for a prize, the expression that we call the curvature tensor appears for the first time. It did not win, because the way to its results was not given in full. After Riemann's death Heinrich Weber and Stanis\l aw Zaremba worked on the question; in 1892 Weber had not heard of Zaremba's thesis of 1889.}
+
+\who{The Academy asks, 1858}
+\begin{Speak}{french}
+Trouver quel doit \^etre l'\'etat calorifique d'un corps solide homog\`ene ind\'efini pour qu'un syst\`eme de courbes isothermes, \`a un instant donn\'e, restent isothermes apr\`es un temps quelconque, de telle sorte que la temp\'erature d'un point puisse s'exprimer en fonction du temps et de deux autres variables ind\'ependantes.
+\switchcolumn\selectlanguage{english}
+To find what the state of heat of an unbounded homogeneous solid must be for a system of curves that are isothermal at a given instant to remain isothermal after any length of time, so that the temperature of a point can be expressed as a function of the time and of two other independent variables.
+\end{Speak}
+
+\who{Riemann, 1861 (Werke, p.~404)}
+\begin{Speak}{latin}
+\textbf{Sed angustia temporis non permisit hos calculos perscribere.} Contenti igitur esse debemus, postquam methodos quibus usi sumus exposuimus, solutiones singulas quaestionis propositae enumerasse. \om{} casus \(m=1\) tum tantum evenire potest, quando \(u\) est constans aut in lineis rectis parallelis, aut in circulis helicibusve, \om
+
+Casus \(m=2\) locum inveniet si \(u=f(\alpha)+\varphi(\beta)\), casus \(m=3\) si \(u=\alpha e^{\lambda t}+f(\beta)\), denotante \(\lambda\) constantem realem, casus denique \(m=4\), ut jam supra invenimus, si \(u\) est aut \(=\alpha e^{\lambda t}+\beta e^{\mu t}+\mathrm{const.}\), aut \(=(\alpha+\beta t)e^{\lambda t}+\mathrm{const.}\), aut \(=f(\alpha)\).
+\switchcolumn\selectlanguage{english}
+\textbf{But time did not allow us to write out these calculations.} Having explained the methods we used, we must therefore content ourselves with listing the individual solutions to the proposed question. \om{} the case \(m=1\) can occur only when \(u\) is constant either along parallel straight lines, or along circles or helices \om
+
+The case \(m=2\) will occur if \(u=f(\alpha)+\varphi(\beta)\), the case \(m=3\) if \(u=\alpha e^{\lambda t}+f(\beta)\), with \(\lambda\) denoting a real constant, and finally the case \(m=4\), as we have already found above, if \(u\) is either \(=\alpha e^{\lambda t}+\beta e^{\mu t}+\mathrm{const.}\), or \(=(\alpha+\beta t)e^{\lambda t}+\mathrm{const.}\), or \(=f(\alpha)\).
+\end{Speak}
+
+\who{Stanis\l aw Zaremba, 1889 (Paris thesis, pp.~2 and 39; our translation)}
+\begin{Speak}{french}
+L'\'etude approfondie du M\'emoire de Riemann nous a bient\^ot conduit \`a la conclusion que les r\'esultats d\'efinitifs obtenus par ce savant ne repr\'esentaient qu'une solution tr\`es particuli\`ere du probl\`eme; \om
+
+Sans \^etre parvenu \`a trouver toutes les solutions comprises dans le cas \(m=2\), nous en ferons n\'eanmoins conna\^itre plusieurs exemples de quelque g\'en\'eralit\'e \om
+\switchcolumn\selectlanguage{english}
+A thorough study of Riemann's memoir soon led us to the conclusion that the final results obtained by this scholar were only a very special solution of the problem; \om
+
+Although we have not succeeded in finding all the solutions contained in the case \(m=2\), we shall nevertheless present several examples of some generality \om
+\end{Speak}
+
+\who{Heinrich Weber, Riemann's editor, 1892 (Werke, preface, p.~VII)}
+\begin{Speak}{ngerman}
+\om{} auch ist ihm kein Versuch bekannt geworden, diese Frage weiter zu f\"ordern, so dass das Problem immer noch nicht als vollst\"andig gel\"ost betrachtet werden kann. Vielleicht ermuthigen diese Zeilen j\"ungere Fachgenossen, die vor m\"uhseligen Rechnungen nicht zur\"uckschrecken, das Problem aufs Neue in Angriff zu nehmen, \om
+\switchcolumn\selectlanguage{english}
+\om{} nor has he learned of any attempt to carry the question further, so the problem still cannot be considered completely solved. Perhaps these lines will encourage younger colleagues who are not afraid of laborious calculations to take up the problem afresh. \om
+\end{Speak}
+
+\begin{Words}
+\(\alpha,\beta\): two functions of the place, constant along each isothermal curve; \(u\): the temperature.\enskip
+\(m\): Riemann writes the heat equation for \(u(t,\alpha,\beta)\) in coordinates \(\alpha,\beta,\gamma\). Its coefficients may still contain \(\gamma\), and `Tribuendo ipsi \(\gamma\) valores determinatos diversos', giving \(\gamma\) different fixed values, he gets different equations; \(m\) is the number of independent ones (pp.~393--394).\enskip
+\(f(\alpha)\), \(\varphi(\beta)\): they contain \(t\) too, though the list does not say so; for \(m=4\) he calls \(f(\alpha)\) a function of \(t\) and one variable (p.~400). Zaremba took the list at its word.\enskip
+\emph{ihm}: the editor, Weber himself.
+\end{Words}
+
+\vfill
+{\centering\includegraphics[width=.96\textwidth]{q09_curves.png}\par\vspace{2pt}
+{\scriptsize Four systems of curves that can stay isothermal; of each only a few curves on one surface are drawn. Second: \(\alpha=2xy/(\varrho+z)^2\) on the half sphere \(\varrho=1\), \(\varrho^2=x^2+y^2+z^2\). The last is explained on the right.\par}}
+\vfill
+
+\RightPage{Which curves can stay isothermal while the heat spreads?}
+\begin{Question}
+Let \(u(x,t)\) solve the heat equation \(u_t=\Delta u\) for \(x\) in a ball in \(\mathbf R^3\) and \(t\) in an interval, and let \(u=F(t,\alpha(x),\beta(x))\) with \(\nabla\alpha,\nabla\beta\) linearly independent. The curves on which \(\alpha\) and \(\beta\) are constant are then isothermal at every time. Suppose that one function is not enough: for each \(x\) the vectors \(\nabla u(x,t)\), for all \(t\), span a plane and not only a line.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item Find all such \(u\), and all systems of curves that occur.
+\item \textbf{Where Zaremba stopped.} The heat equation for \(u\) reads
+\(|\nabla\alpha|^2F_{\alpha\alpha}+2\,\nabla\alpha\!\cdot\!\nabla\beta\,F_{\alpha\beta}+|\nabla\beta|^2F_{\beta\beta}+\Delta\alpha\,F_\alpha+\Delta\beta\,F_\beta=F_t\).
+Along one of the curves the coefficients may vary, the derivatives of \(F\) do not. So it splits into \(m\) independent equations whose coefficients depend on \(\alpha,\beta\) only; \(m\le4\). Find all such \(\alpha,\beta\) with \(m=2\).
+\item \textbf{A finite part.} Find all triples of functions in a ball with \(\Delta\Phi_k=\lambda_k\Phi_k\) (\(\lambda_1,\lambda_2,\lambda_3\) different constants) whose gradients span a plane at every point. Each gives a flow \(u=\sum_k e^{\lambda_kt}\Phi_k\).
+\item \textbf{Polynomials.} Find all homogeneous polynomials \(v(x,y,z)\) of degree 6 for which the gradients of \(v,\Delta v,\Delta^2v\) span at most a plane at every point.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} This \(m\) is Riemann's. If \(m=1\), the whole heat equation passes to the two variables, and every initial temperature \(F(\alpha,\beta)\) keeps its curves. The larger \(m\), the fewer flows belong to one system of curves, and the more systems there are. An example with \(m=2\): for \(\alpha=xy\), \(\beta=z\) the equation is \((x^2+y^2)F_{\alpha\alpha}+F_{\beta\beta}=F_t\). On a hyperbola \(xy=\mathrm{const.}\) the factor \(x^2+y^2\) varies, so \(F_{\alpha\alpha}=0\) and \(F_{\beta\beta}=F_t\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \(m=1\): Weber proved Riemann's answer in his notes to the \emph{Werke}: parallel lines, circles about one axis, helices. `In the remaining cases I have not managed to carry the calculation through to the end' (p.~423). (With a single function \(\alpha\): parallel planes, coaxial cylinders, concentric spheres, or \(u=\alpha e^{\lambda t}+c\), or \(u=\alpha+ct\). The last case was overlooked for a long time; for all dimensions see R. Magnanini and M. Marini, 2015, \href{https://arxiv.org/abs/1505.02638}{arXiv:1505.02638}.)
+\item 1889: S. Zaremba, \href{https://patrimoine.sorbonne-universite.fr/medias/76/d1/42/79/76d14279-982d-478b-8fa1-acbde6eb2974/files/TH_000358_001_pdf.pdf}{\emph{Sur un probl\`eme concernant l'\'etat calorifique d'un corps solide homog\`ene ind\'efini}}, thesis before Darboux, Picard and Poincar\'e. For \(m=4\) he confirms Riemann's list (if an exponent is 0, a term \(ct\) or \(ct^2\) with constant \(c\) must be added, and similarly up to \(t^3\) in \(m=3\): our remark). For \(m=3\) he finds every way in which \(t\) can enter: \(u=\alpha e^{\lambda t}+f(\beta,t)\), where \(\beta\) is the distance from a plane, a line or a point, or at most three exponentials with coefficients \(\Phi_k(x)\), as in 3 (some \(\lambda_k\) may coincide, with factors \(t\), \(t^2\)), and a term without \(t\). To find these \(\Phi_k\) offers `des difficult\'es tr\`es s\'erieuses' (p.~61); he gives \(\Phi_1=\cos ax\cos by\,e^{cz}\), \(\Phi_2=\sin ax\sin by\,e^{dz}\), \(\Phi_3=\Phi_1\Phi_2\) with \(cd=a^2+b^2\). For \(m=2\) he has two families and does not claim more: \textbf{(I)} \(u=\alpha f(\beta,t)+g(\beta,t)\), for instance with \(\beta=|x|\) and \(\alpha\) harmonic and constant on rays. It is \emph{not} in Riemann's list; the simplest example is \(u=xy\,t^{-1/2}e^{-z^2/4t}\), with hyperbolas in parallel planes. \textbf{(II)} \(u=f(\alpha,t)+g(\beta,t)\), where \(\alpha\) and \(\beta\) are distances from two planes, lines or points. The general equations he leaves: their integration `ne semble gu\`ere praticable' (p.~43). \'E. Picard's report on the thesis calls the case \(m=2\) much harder and the examples real progress (printed in Polish by S. Domoradzki, \href{https://bazhum.muzhp.pl/media/texts/prace-komisji-historii-nauki-pau/2012-tom-11/prace_komisji_historii_nauki_pau-r2012-t11-s79-102.pdf}{2012}).
+\item 1899: T. Levi-Civita, \href{https://rcin.org.pl/Content/153672/PDF/WA35_186426_11273-1_Art28.pdf}{\emph{Mem.\ Accad.\ Torino}\ 49, 105--152}, settles the sister question for \(\Delta u=0\) when \(m=1\): orbits of a one-parameter group of similarities, or straight lines of a special kind (isotropic congruences).
+\end{itemize}
+Later work on the question of 1858 itself we did not find.
+
+\Part{Why it is hard.} Riemann's plan: write the length element in the coordinates \(\alpha,\beta,\gamma\) and demand that space be flat, six equations. For \(m=1\) one knows beforehand how \(\gamma\) enters, and Weber could integrate. For \(m=2\) an unknown function of all three coordinates remains, and Zaremba gave this way up for the `extr\^eme complication des calculs' (p.~39).
+
+\vspace{2pt}
+\begin{minipage}[t]{.545\textwidth}\setlength{\parskip}{4pt}
+\Part{A first evening.} From a polynomial \(v\) starts the flow \(u=v+t\Delta v+\frac{t^2}2\Delta^2v+\cdots\), a finite sum. Its curves stay isothermal exactly if the gradients of \(v,\Delta v,\Delta^2v,\dots\) span at most a plane; the program tests this. Up to degree 4 it is always so. In degree 5 we found all homogeneous \(v\) with \(\Delta^2v\ne0\). Up to a rotation and a factor they are \(z^5+h\), \(cz^5+z^3q(x,y)\) and \(z^5+z^2k(x,y)\), with \(h\) and \(k\) harmonic and \(q\) quadratic, or the curves are parallel lines or circles: nothing new. Degree 6 is question 4.
+\end{minipage}\hfill
+\begin{minipage}[t]{.435\textwidth}\vspace{-6pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+from sympy import *; from itertools import *
+X = x, y, z = symbols('x y z')
+def lap(f):
+    return expand(sum(diff(f, s, 2) for s in X))
+def stays(v):         # v a polynomial in x, y, z
+    L = [expand(v)]
+    while lap(L[-1]) != 0: L.append(lap(L[-1]))
+    G = [[diff(f, s) for s in X] for f in L]
+    return all(expand(Matrix(T).det()) == 0
+               for T in combinations(G, 3))
+\end{verbatim}
+\end{tcolorbox}
+\end{minipage}
+
+Then let \(\alpha\) be complex. For any holomorphic \(g\) put \(w=z+g(x+iy)\). Then \(\nabla w\cdot\nabla w=1\) and \(\Delta w=0\), so \(\mathrm{Re}\,f(w,t)\) is a heat flow whenever \(f\) is holomorphic in \(w\) and \(f_t=f_{ww}\), and the curves on which \(w\) is constant stay isothermal. Linear \(g\) gives lines, \(g(\zeta)=i\log\zeta\) helices, \(g(\zeta)=\zeta^2\) the last picture. We did not see this family in Riemann or Zaremba. What else is there?
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex by title and abstract, the web, arXiv up to December 2026. \emph{Read:} Riemann's essay and Weber's notes in \href{https://github.com/KokunoYumeto/riemann-collected-works}{our edition of the \emph{Werke}} (pp.~763--791; preface p.~511); Zaremba's thesis, without checking all its calculations; the introductions of Levi-Civita and of Magnanini and Marini. \emph{Not read:} the later history of Levi-Civita's `potenziali binari' (U. Amaldi 1902), the first place to look.\par
+\textbf{Solved it, or know who did?} Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

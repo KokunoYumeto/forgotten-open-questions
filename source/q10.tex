@@ -1,0 +1,140 @@
+% question 10 of the booklet
+% Question 14: Gauss / P. Maennchen (1918, Werke X.2, Abh. VI, pp. 42–45, Cyclotechny) — P-smooth values of a^2 + 1
+\LeftPage{Gibt es eine Formel, um diese Zahl zu berechnen?}{Is there a formula for finding this number?}{Carl Friedrich Gauss (1777--1855) compiled his \emph{Tafeln zur Cyklotechnie} (\emph{Werke} II, pp.~477--495) over more than forty years, tabulating integers \(a\) for which \(a^2 + 1\) (and \(a^2 + n^2\), \(n \le 9\)) has only prime factors below \(200\). Philipp Maennchen examined the manuscripts in \emph{Die Wechselwirkung zwischen Zahlenrechnen und Zahlentheorie bei C.\,F.~Gauss} (1918; \emph{Gauss als Zahlenrechner}, \href{https://github.com/KokunoYumeto/gauss-collected-works}{our edition of Gauss, \emph{Werke} X.2}, Abh.~VI, \S\,VIII, pp.~36--46).}
+
+\who{Maennchen, 1918 (\emph{Werke} X.2, Abh.~VI, \S\,VIII, pp.~42--43): the scientific question behind the tables}
+\begin{Speak}{ngerman}
+Der andere Grund hat im Gegensatz zum ersten ein durchaus \emph{wissenschaftliches Gepr\"age}. Der Mann, der vom zarten J\"unglingsalter bis zum hohen Greisenalter immer und immer wieder \"uber das Verteilungsgesetz der Primzahlen nachgegr\"ubelt hat, wird sich sicher auch bei der Herstellung der \emph{Tafeln zur Cyklotechnie} gefragt haben: Wieviel zerlegbare \(a^2+1\), \(a^2+4\) usw.\ gibt es von \(a=1\) bis \(a\leqq 100\), oder wieviel im 1.~Tausender, in der 1.~Million? \textbf{Gibt es eine Formel, um diese Zahl zu berechnen?} Gibt es ein Kennzeichen, um eine L\"ucke zu entdecken?
+
+\om{} Auch die Hilfstafeln, die \textsc{Schering} abgedruckt hat, \om{} sind von \textsc{Gauss} lediglich aufgestellt, um Z\"ahlungen vorzunehmen. Und zwar treten hier noch speziellere Fragen auf: Wieviel zerlegbare \(a^2+1\) gibt es innerhalb der ersten Million, die \(17\) als gr\"ossten Primteiler haben? und \"ahnliche\textsuperscript{2)}.
+\switchcolumn
+\selectlanguage{english}
+The other reason, by contrast with the first, had a wholly \emph{scientific character}. The man who from his tender youth to his advanced old age had pondered the law governing the distribution of the primes again and again surely asked himself, while making the \emph{Tables for Cyclotechny}: How many factorable \(a^2+1\), \(a^2+4\), etc., are there from \(a=1\) to \(a\leqq 100\), or how many in the first thousand, in the first million? \textbf{Is there a formula for finding this number?} Is there a test for detecting a gap?
+
+\om{} Even the auxiliary tables that \textsc{Schering} printed \om{} were drawn up by \textsc{Gauss} solely in order to make counts. And here still more specific questions arise: How many factorable \(a^2+1\) are there in the first million with \(17\) as their largest prime divisor? And the like\textsuperscript{2)}.
+\end{Speak}
+
+\who{Maennchen's footnote 2 on p.~43: St\o rmer (1897), P\'olya (1918), and Gauss's counting function}
+\begin{Speak}{ngerman}
+2) Es hat den Anschein, dass \textsc{Gauss} gerade \"uber diese Frage viel nachgedacht hat. Die zerlegbaren \(a^2+1\), die eine gegebene Primzahl als h\"ochsten Primteiler haben, sind immer nur in \emph{endlicher} Anzahl vorhanden. Den Beweis hierf\"ur hat \textsc{St\"ormer} geliefert: \emph{Quelques th\'eor\`emes sur l'\'equation de Pell}, Videnskabsselskabets Skrifter I.\ Mathem.-naturvid.\ Klasse 1897, Nr.~2. F\"ur die \"ubrigen \(a^2+p^2\) beweist \textsc{P\'olya}, Math.\ Zeitschr.\ \textbf{1}, 1918, S.~143, die gleiche Eigenschaft. W\"ahrend aber diese Autoren nur zeigen, dass f\"ur die Anzahl der zerlegbaren \(a^2+1\) mit dem h\"ochsten Primfaktor \(n\) eine obere Grenze vorhanden ist, suchte \textsc{Gauss} anscheinend diese Zahl als eine Funktion derjenigen Zahl darzustellen, die angibt, die wievielte Primzahl dieser h\"ochste Primfaktor ist. \om{}
+\switchcolumn
+\selectlanguage{english}
+2) It looks as though \textsc{Gauss} gave this very question a great deal of thought. There are always only \emph{finitely} many factorable \(a^2+1\) that have a given prime as their largest prime divisor. \textsc{St\"ormer} supplied the proof: \emph{Quelques th\'eor\`emes sur l'\'equation de Pell}, Videnskabsselskabets Skrifter I.\ Mathem.-naturvid.\ Klasse 1897, No.~2. For the other \(a^2+p^2\), \textsc{P\'olya}, Math.\ Zeitschr.\ \textbf{1}, 1918, p.~143, proves the same property. But while these authors show only that there is an upper bound on the number of factorable \(a^2+1\) with largest prime factor \(n\), \textsc{Gauss} seems to have tried to express this count as a function of the position of that largest prime factor in the list of primes. \om{}
+\end{Speak}
+
+\who{Gauss's own examples from Table~I (pp.~44--45): 61-smooth values and Machin-like \(\pi\)-formulas}
+\vspace{1pt}
+\begin{minipage}[t]{0.46\textwidth}\vspace{0pt}
+{\footnotesize\textbf{Gauss's 9-row 61-smooth block (p.~44).} Each entry uses only the nine primes \(2, 5, 13, 17, 29, 37, 41, 53, 61\):}\par\vspace{2pt}
+\footnotesize
+\begin{tabular}{@{}r@{\quad}l@{}}\toprule
+\(a\) & prime factorization of \(a^2 + 1\)\\\midrule
+\(5\,257\) & \(2 \cdot 5^2 \cdot 13 \cdot 17 \cdot 41 \cdot 61\)\\
+\(9\,466\) & \(29 \cdot 37^3 \cdot 61\)\\
+\(12\,943\) & \(2 \cdot 5^4 \cdot 13^3 \cdot 61\)\\
+\(34\,208\) & \(5 \cdot 13^2 \cdot 17 \cdot 29 \cdot 53^2\)\\
+\(44\,179\) & \(2 \cdot 13^3 \cdot 17^2 \cdot 29 \cdot 53\)\\
+\(85\,353\) & \(2 \cdot 5 \cdot 13 \cdot 17 \cdot 37 \cdot 41^2 \cdot 53\)\\
+\(114\,669\) & \(2 \cdot 17 \cdot 37 \cdot 53^2 \cdot 61^2\)\\
+\(\mathbf{330\,182}\) & \(5^5 \cdot 13 \cdot 29 \cdot 37 \cdot 41 \cdot 61\)\\
+\(\mathbf{485\,298}\) & \(5 \cdot 13^4 \cdot 29^2 \cdot 37 \cdot 53\)\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize In fact, \(485\,298\) and \(330\,182\) are the true global maxima among \emph{all} integers \(a\ge 1\) with \(P^+(a^2+1) = 53\) and \(61\).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.505\textwidth}\vspace{0pt}\footnotesize
+\textbf{Gauss's Machin-like \(\arctan\) identities (p.~45).} Writing \((a) = \arctan(1/a)\) and \([2] = \arctan 1 = \pi/4\), \([5] = \arctan(1/2)\), \([13] = \arctan(2/3)\), Gauss factored \(18+i, 57+i, 239+i\) in \(\mathbf{Z}[i]\) from \(18^2+1 = 5^2\!\cdot\!13\), \(57^2+1 = 2\!\cdot\!5^3\!\cdot\!13\), and \(239^2+1 = 2\!\cdot\!13^4\):
+{\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}
+\[\begin{aligned}
+(18) &= 2[2] - 2[5] - [13],\\
+(57) &= -[2] + 3[5] - [13],\\
+(239) &= 3[2] - 4[13].
+\end{aligned}\]}
+Eliminating \([5]\) and \([13]\) gave his first \(\pi\)-formula, and adding \(38^2+1 = 5\!\cdot\!17^2\) and \(268^2+1 = 5^2\!\cdot\!13^2\!\cdot\!17\) gave his second:
+{\setlength{\abovedisplayskip}{2pt}\setlength{\belowdisplayskip}{2pt}
+\[\begin{aligned}
+\frac{\pi}{4} &= 12\arctan\frac{1}{18} + 8\arctan\frac{1}{57} - 5\arctan\frac{1}{239},\\
+\frac{\pi}{4} &= 12\arctan\frac{1}{38} + 20\arctan\frac{1}{57} + 7\arctan\frac{1}{239} + 24\arctan\frac{1}{268}.
+\end{aligned}\]}
+Notice that \(239\) and \(268\) are the global maxima for \(P^+(a^2+1) = 13\) and \(17\), just as \(7\) in Vega's \(\frac{\pi}{4} = 2(3)+(7)\) is for \(P = 5\).
+\end{minipage}
+
+\begin{Words}
+\emph{Tafeln zur Cyklotechnie} (`Tables for Cyclotechny'): from circle-division / inverse-trigonometric calculation (\emph{cyklometrische Funktionen}); Maennchen suggests Gauss kept the name because his composition rules stay inside a \emph{Cyklus} of primes.\enskip
+\emph{zerlegbar} (`factorable'): an integer \(a^2 + n^2\) whose prime divisors are all \(< 200\) (modern term: \(200\)-smooth, or \(197\)-smooth for \(a^2+1\)). In Table~I Gauss prints only the odd prime factors of \(a^2+1\) (every odd prime divisor is \(\equiv 1\pmod 4\)), omitting the factor \(2\).\enskip
+\emph{L\"uckenlosigkeit} (`completeness'): Maennchen found three gaps in Gauss's Table~III for \(a^2+9\) (\(a = 613, 6\,853, 160\,754\)), and Goldscheider filled three in Tables~VII--IX, while no gap had been found in Table~I (p.~44, fn.~1).
+\end{Words}
+
+\RightPage{How fast does the count of \(P\)-smooth values of \(a^2+1\) grow?}
+\setlength{\parskip}{2.2pt}
+
+\begin{Question}
+Let \(\mathcal{P}_1(P) = \{p \le P : p = 2 \text{ or } p \equiv 1 \pmod 4\}\) be the primes up to \(P\) that can divide \(a^2+1\), of count \(k = \pi_1(P) \sim P/(2\log P)\). With \(P^+(n)\) the largest prime factor of \(n\), set \(S(P) = \#\{a \ge 1 : P^+(a^2+1) \le P\}\) and \(s(p) = \#\{a \ge 1 : P^+(a^2+1) = p\}\). St\o rmer (1897) proved \(S(P) < \infty\) for every \(P\). Three questions remain open:
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0.5pt,topsep=1.5pt]
+\item \textbf{Asymptotic order of \(S(P)\):} What is the growth of \(\log S(P)\) as \(P \to \infty\) (or as a function of \(k = \pi_1(P)\))? Does \(\log S(P) \sim c\,\sqrt{P}/\log P\) for some \(c > 0\) (our Gaussian-integer heuristic predicts \(c = 2\), i.e., \(\log S(P) \sim 2\sqrt{2k/\log k}\))?
+\item \textbf{Closing the subexponential--exponential gap:} Is \(S(P) = 2^{o(\pi_1(P))}\) (beating the Pell-equation bound \((k+1)2^{k-1}-k\)), and does \(S(P) \ge \exp(P^c)\) hold for some \(c > 0\) (beyond polynomial bounds and an unrefereed Dec 2026 preprint claiming \(S(P) \gg_A P^A\))? Both remain open.
+\item \textbf{Individual strata \(s(p)\):} Gauss sought \(s(p)\) as a function of \(k = \pi_1(p)\). How regularly does \(s(p)\) grow, and how much can it drop between consecutive primes \(p \equiv 1 \pmod 4\) (already \(s(37) = 10 > s(41) = 9\))?
+\end{enumerate}
+\end{Question}
+
+\Part{What has happened since.}
+{\small
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1897 / 1918: C.~St\o rmer (\emph{Skr.\ Vidensk.-Selsk.\ Christiania} 1897, no.~2) wrote \(a^2+1 = Dy^2\) and proved that any solution of \(x^2 - Dy^2 = -1\) whose \(y\) has all prime factors dividing \(D\) must be fundamental, giving \(S(P) < \infty\) constructively. G.~P\'olya (1918, \emph{Math.\ Z.} 1, 143--148) extended finiteness to \(a^2+b^2\) and general quadratics with distinct roots.
+\item 1913 / 1964: R.\,D.~Carmichael (\emph{Ann.\ of Math.} 15, 30--70) proved every odd term \(m \ge 3\) of a real Lucas sequence (\(\Delta = 4Dy_1^2 > 0\), \(Q=-1\)) has a primitive prime divisor \(q\), forcing \(m \mid (q - (\tfrac{D}{q}))\), hence \(m \le (P+1)/2\) and \(S(P) \le (k+1)2^{k-1}-k\). D.\,H.~Lehmer (1964, \emph{Illinois J.\ Math.} 8, 57--79, \href{https://doi.org/10.1215/ijm/1256067456}{doi:10.1215/ijm/1256067456}) systematized St\o rmer's Pell method for smooth pairs.
+\item 1996--2024: C.~Dartyge (\emph{Acta Math.\ Hungar.} 72, 1996, 1--34, \href{https://doi.org/10.1007/bf00053694}{doi:10.1007/bf00053694}) proved positive density of \(P\)-smooth \(a^2+1\) for \(P = X^\alpha\) (\(\alpha > 149/179\)); G.~Harman (\emph{Arch.\ Math.} 90, 2008; \emph{Acta Arith.} 213, 2024, 273--287, \href{https://doi.org/10.4064/aa230710-18-12}{doi:10.4064/aa230710-18-12}) lowered this to \(\alpha > 0.5668\) (\(S(P) \gg P^{1.764 - \epsilon}\)). Bilu--Hanrot--Voutier (2001, \emph{Crelle} 539, \href{https://doi.org/10.1515/crll.2001.080}{doi:10.1515/crll.2001.080}) completed primitive-divisor theory. An unrefereed AI-assisted preprint (B.~Pouly, 20~Dec 2026, \href{https://doi.org/10.5281/zenodo.25455960}{doi:10.5281/zenodo.25455960}, Cor.~1.6) claims \(\ge X/(\log X)^{0.089}\) smooth values for any \(\alpha > 0\), implying \(S(P) \gg_A P^A\) (unaudited).
+\item 2004--2026: F.~Luca (2004/2005, \emph{Acta Acad.\ Paedagog.\ Agriensis} 31, 19--24) found all 156 solutions for \(P < 100\) (\(\max a = 24\,208\,144\); OEIS \href{https://oeis.org/A285282}{A285282}: \(P=13\)). F.~Najman (2010, \emph{Glasnik Mat.} 45, 347--355, \href{https://arxiv.org/abs/1005.1535}{arXiv:1005.1535}; Nov~2026 dataset \href{https://doi.org/10.5281/zenodo.24439926}{doi:10.5281/zenodo.24439926}) found all 811 for \(P < 200\) (\(\max a = 69\,971\,515\,635\,443\), \(P^+ = 173\)); Conrey--Holmstrom (2021, \emph{Exp.\ Math.} 30) found \(\ge 646\,890\) for \(P \le 1900\); Luca--Najman (2011, \emph{Math.\ Comp.} 80, 429--435, \href{https://doi.org/10.1090/S0025-5718-2010-02381-6}{doi:10.1090/S0025-5718-2010-02381-6}) resolved \(100\)-smooth \(x^2-1\).
+\end{itemize}}
+
+\Part{Why it is hard---and a Gaussian-integer heuristic.} Each solution is a primitive Gaussian integer \(a + i = (1+i)^e \prod \pi_p^{\pm e_p}\) (\(e \in \{0,1\}\)) whose imaginary part hits \(1\). Among primitive first-quadrant pairs \((u,v)\) of norm \(m\), the share with \(v = 1\) is \(\frac{\pi}{3\sqrt{m}}\) (times \(\frac{3}{4}\) for odd \(m\), \(\frac{3}{2}\) for even \(m\) by 2-adic parity); summing over all \(2^{\omega_{\mathrm{odd}}(m)}\) factorizations gives
+{\setlength{\abovedisplayskip}{2.5pt}\setlength{\belowdisplayskip}{2.5pt}
+\[H_1(P) = \frac{\pi}{4}(1+\sqrt{2})\prod_{\substack{p\le P\\ p\equiv 1\,(4)}} \frac{1 + p^{-1/2}}{1 - p^{-1/2}} = \exp\!\left(\bigl(2 + o(1)\bigr)\frac{\sqrt{P}}{\log P}\right).\]}
+This subexponential heuristic tracks every exact value from \(S(13) = 9\) through \(S(97) = 156\) and Najman's \(S(197) = 811\) within a factor of \(1.02\text{--}1.19\). Proving anything near it requires breaking both the \(O(c^k)\) barrier for \(S\)-unit equations \((a+i) - (a-i) = 2i\) from above and the \(X = P^{O(1)}\) polynomial sieve barrier from below.
+
+\vspace{1pt}
+\begin{minipage}[t]{0.50\textwidth}\vspace{0pt}
+\textbf{Exact St\o rmer certification} (\texttt{14\_stormer\_smooth.py})\par\vspace{1.5pt}
+\footnotesize\renewcommand{\arraystretch}{0.88}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+\(\pi_1\) & \(P\) & \(s(P)\) & \(S(P)\) & \(\max a\) (\(P^+\!=\!P\)) & \(H_1(P)\)\\\midrule
+1 & 2 & 1 & 1 & 1 & 1.9\\
+2 & 5 & 3 & 4 & 7 & 5.0\\
+3 & 13 & 5 & 9 & 239 & 8.8\\
+4 & 17 & 6 & 15 & 268 & 14.4\\
+5 & 29 & 7 & 22 & 307 & 21.0\\
+6 & 37 & 10 & 32 & 18\,543 & 29.2\\
+7 & 41 & 9 & 41 & 2\,943 & 40.0\\
+8 & 53 & 16 & 57 & 485\,298 & 52.8\\
+9 & 61 & 17 & 74 & 330\,182 & 68.3\\
+10 & 73 & 20 & 94 & 478\,707 & 86.3\\
+11 & 89 & 26 & 120 & 24\,208\,144 & 106.8\\
+12 & 97 & 36 & 156 & 22\,709\,274 & 131.0\\\midrule
+22 & 197 & --- & 811\textsuperscript{\(\ast\)} & \multicolumn{1}{r}{\scriptsize \(6.997\!\times\!10^{13}\)\textsuperscript{\(\dagger\)}} & 691.7\\\bottomrule
+\end{tabular}\par\vspace{1pt}
+{\scriptsize \textsuperscript{\(\ast\)}Najman (2010); \textsuperscript{\(\dagger\)}\(69\,971\,515\,635\,443\) has \(P^+=173\) (max for \(P^+\!\le\!197\)).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.475\textwidth}\vspace{0pt}\raggedright
+\textbf{A first evening:} half-period negative Pell solver in ten lines of Python (full \(4\,095\)-equation certifier for \(P \le 97\), \(\sim 2.3\)\,s: \texttt{14\_stormer\_smooth.py}).\par\vspace{1.5pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+from math import isqrt
+def neg_pell(D):  # fundamental (x,y) of x^2-Dy^2=-1
+    a0 = isqrt(D); m, d, a = 0, 1, a0
+    p0, p1, q0, q1 = 1, a0, 0, 1
+    while True:
+        mn = d*a - m; dn = (D - mn*mn) // d
+        if dn == d: return p1*q1 + p0*q0, q1*q1 + q0*q0
+        if mn == m: return None
+        m, d, a = mn, dn, (a0 + mn) // dn
+        p0, p1 = p1, a*p1 + p0; q0, q1 = q1, a*q1 + q0
+print(neg_pell(2), neg_pell(13), neg_pell(34))
+# Output: (1, 1) (18, 5) None
+\end{verbatim}
+\end{tcolorbox}
+{\scriptsize Tracking \(q \bmod M\) and \(q \bmod p^e\) extracts the exact \(97\)-smooth part \(y_{\mathrm{sm}}\) of \(y_1\) and eliminates non-smooth \(D\) via \(y_1 \ge F_{2s-1}\) with zero big integers; only 170 of \(4\,095\) \(D\)'s need big ints, certifying all 156 solutions (143 with \(m=1\), 13 with \(m\in\{3,5,7\}\)).}
+\end{minipage}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (24 Dec 2026). OpenAlex (`\(a^2+1\) smooth numbers Stormer', `smooth values \(n^2+1\) asymptotic'), arXiv (2024--2026), 2026 preprints (noting B.~Pouly, 20~Dec 2026, \href{https://doi.org/10.5281/zenodo.25455960}{doi:10.5281/zenodo.25455960}), Left to Solve. Nothing found settling items 1, 2 (subexponential/upper), or 3. \emph{Read:} Gauss \emph{Werke} X.2 Abh.~VI \S\,VIII pp.~36--46 (TeX edition and misprints list). \emph{Not read in full:} St\o rmer (1897), P\'olya (1918), Lehmer (1964), Dartyge (1996), Harman (2008, 2024), Luca (2004/2005), Najman (2010), Luca--Najman (2011), Conrey--Holmstrom (2021), Pouly (2026).
+
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}}

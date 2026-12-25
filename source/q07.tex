@@ -1,0 +1,116 @@
+% question 7 of the booklet
+% Question 21: Chebyshev (1853) and Landau (1909) — Chebyshev's second prime-race assertion after GRH
+\LeftPage{kein Beweis (\"ubrigens auch keine Widerlegung)}{no proof (nor, by the way, any refutation)}{Pafnuty Lvovich Chebyshev (1821--1894), in his one-page letter of 1853 to Paul Heinrich Fuss (\emph{Bull.\ Cl.\ Phys.-Math.\ Acad.\ Imp.\ Sci.\ St.-P\'etersbourg} 11, col.~208; \emph{\OE uvres} I, pp.~697--698); and Edmund Landau (1877--1938), quoting Chebyshev and diagnosing his unproved claims in Book~Five of the \emph{Handbuch der Lehre von der Verteilung der Primzahlen} (Leipzig and Berlin: B.\,G.~Teubner, 1909, vol.~II, ch.~55, \S\,176, pp.~646--647; \href{https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau}{our edition of Landau}, pp.~1272--1273).}
+
+\who{Landau, 1909 (\S\,176, pp.~646--647), quoting Chebyshev's 1853 letter to Fuss}
+\begin{Speak}{ngerman}
+Im zwanzigsten Teil gehe ich zu einer ganz anderen Art von Primzahlproblemen \"uber. Tschebyschef hatte 1853 ohne Beweis den folgenden Wortlaut ver\"offentlicht:
+
+``\foreignlanguage{french}{Si de la totalit\'e des nombres premiers de la forme \(4n + 3\), on retranche celle des nombres premiers de la forme \(4n + 1\), et que l'on divise ensuite cette diff\'erence par la quantit\'e \(\frac{\sqrt{x}}{\log x}\), on trouvera plusieurs valeurs de \(x\) telles, que ce quotient s'approchera de l'unit\'e aussi pr\`es qu'on le voudra.}''
+
+\om{} F\"ur jene Behauptung existiert noch kein \textbf{elementarer} Beweis; Tschebyschefs Ank\"undigung, er habe einen solchen, scheint mir umsomehr auf Irrtum zu beruhen, als f\"ur zwei andere Behauptungen\textsuperscript{1)}, welche er gleichzeitig als aus derselben Identit\"at\textsuperscript{2)} flie\ss end ausspricht, bis heute unter Benutzung aller Hilfsmittel \textbf{kein Beweis (\"ubrigens auch keine Widerlegung)} vorhanden ist. Aber funktionentheoretisch ist der obige Tschebyschefsche Wortlaut schon zweimal bewiesen worden: Zuerst 1891 von Herrn Phragm\'en, zuzweit 1905 einfacher von mir.
+\switchcolumn
+\selectlanguage{english}
+In Part Twenty I turn to a quite different kind of prime number problem. In 1853 Chebyshev published the following words without proof:
+
+`If from the totality of prime numbers of the form \(4n + 3\) one subtracts that of the prime numbers of the form \(4n + 1\), and then divides this difference by the quantity \(\frac{\sqrt{x}}{\log x}\), one will find several values of \(x\) such that this quotient approaches unity as closely as one wishes.'
+
+\om{} There is still no \textbf{elementary} proof of that assertion; Chebyshev's announcement that he had one seems to me all the more likely to rest on a mistake because two other assertions\textsuperscript{1)}, which he states at the same time as following from the same identity\textsuperscript{2)}, have to this day \textbf{no proof (nor, by the way, any refutation)} even with all the tools at our disposal. But Chebyshev's statement above has already been proved twice by methods of the theory of functions: first in 1891 by Mr.~Phragm\'en, and a second time in 1905, more simply, by me.
+\end{Speak}
+
+\who{Landau's footnote 1 on p.~647 (fn.~20 of ch.~55 in our edition): Chebyshev's two other assertions}
+\begin{Speak}{ngerman}
+1) Wenn \(\chi(p) = 0, 1, -1\) f\"ur \(p = 2\), \(p \equiv 1 \pmod 4\), \(p \equiv 3 \pmod 4\) (d.\,h.\ \(\chi(n)\) der Nicht-Hauptcharakter modulo 4) ist, so sei
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \(\displaystyle \lim_{\delta = +0} \sum_p \chi(p)\,e^{-p\delta} = -\infty\),
+\item im Falle der Konvergenz von \(\sum_p \chi(p)\,f(p)\), wo \(f(x)\) monoton abnimmt, \(\displaystyle \lim_{x = \infty} \sqrt{x}\,f(x) = 0\).
+\end{enumerate}
+\switchcolumn
+\selectlanguage{english}
+1) If \(\chi(p) = 0, 1, -1\) for \(p = 2\), \(p \equiv 1 \pmod 4\), \(p \equiv 3 \pmod 4\), respectively (that is, if \(\chi(n)\) is the non-principal character modulo 4), the assertions are
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \(\displaystyle \lim_{\delta = +0} \sum_p \chi(p)\,e^{-p\delta} = -\infty\);
+\item if the series \(\sum_p \chi(p)\,f(p)\) converges, where \(f(x)\) decreases monotonically, then \(\displaystyle \lim_{x = \infty} \sqrt{x}\,f(x) = 0\).
+\end{enumerate}
+\end{Speak}
+
+\vspace{3pt}
+\begin{center}
+\includegraphics[width=0.88\linewidth]{q07_landau_chebyshev_strip.png}\par\vspace{1pt}
+{\scriptsize E.~Landau, \emph{Handbuch der Lehre von der Verteilung der Primzahlen}, vol.~II (1909), \S\,176, p.~647, fn.~1. Scan: Univ.\ of Toronto / Internet Archive.}
+\end{center}
+
+\begin{Words}
+\emph{Nicht-Hauptcharakter modulo 4} \(\chi(n)\): the real Dirichlet character taking \(0\) on even \(n\), \(+1\) on \(n\equiv 1\pmod 4\), and \(-1\) on \(n\equiv 3\pmod 4\), with \(L(s,\chi) = \sum_{n=1}^\infty \chi(n)n^{-s} = 1 - 3^{-s} + 5^{-s} - 7^{-s} + \cdots\).\enskip
+\emph{dieselbe Identit\"at} (p.~647, fn.~2): `Die Identit\"at, auf die er anspielt, ist nat\"urlich \(\sum_{n=1}^x \chi(n)\log n = \sum_{p^m n\le x} \chi(p^m)\log p\,\chi(n)\)'---the character twist of Chebyshev's factorial identity.\enskip
+\emph{monoton abnimmt}: non-increasing; convergence of \(\sum_p \chi(p)f(p)\) forces \(f(p)\to 0\) since \(|\chi(p)|=1\) for odd \(p\), so \(f(x)\ge 0\) automatically.\enskip
+\emph{Notation note}: on p.~646 and in \S\,198 (p.~700), Landau uses \(f(x)\) and \(g(x)\) for \(\pi(x;4,1)\) and \(\pi(x;4,3)\), with \(P(x)=g(x)-f(x)\); in fn.~1 he reuses \(f(x)\) for the monotone weight.
+\end{Words}
+
+\RightPage{Does Chebyshev's second prime-race assertion survive GRH?}
+
+\begin{Question}
+Let \(\chi_4\) be the non-principal character modulo \(4\), \(\Delta(x) = \pi(x;4,3) - \pi(x;4,1) = -\sum_{p\le x}\chi_4(p)\), and \(M(x) = \max_{1\le u\le x} |\Delta(u)|\). Landau's p.~647 footnote has split in two:
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Assertion 1 (now a theorem, 20 November 2026).} Does \(\lim_{\delta\to 0^+} \sum_p \chi_4(p)\,e^{-p\delta} = -\infty\)? \textbf{Yes.} Hardy--Littlewood (1918) and Landau (1918) proved it equivalent to GRH for \(L(s,\chi_4)\); GRH for every Dirichlet \(L\)-function was proved and Lean-verified in November 2026.
+\item \textbf{Assertion 2 (no answer found; expected false).} If \(f\colon [2,\infty)\to(0,\infty)\) decreases monotonically and \(\sum_p \chi_4(p)\,f(p)\) converges, must \(\lim_{x\to\infty} \sqrt{x}\,f(x) = 0\)?
+\item \textbf{Exact equivalent form.} Assertion~2 holds if and only if \(\liminf_{x\to\infty} M(x)/\sqrt{x} > 0\). Even after GRH, neither \(M(x)/\sqrt{x}\to 0\) along a subsequence (which would refute Assertion~2) nor \(\liminf M(x)/\sqrt{x} > 0\) has been proved, as far as we found.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours (and proof of the equivalence).}
+(\(\Leftarrow\)) If \(M(x)\ge c\sqrt{x}\) for large \(x\) and \(\sum\chi_4(p)f(p)\) converges with \(f\downarrow 0\), Kronecker's lemma gives \(f(u)|\Delta(u)|\to 0\); choosing \(u^*\le x\) with \(|\Delta(u^*)| = M(x)\) gives \(c\sqrt{x}\,f(x) \le f(u^*)|\Delta(u^*)| \to 0\).
+(\(\Rightarrow\)) If \(M(x_k)/\sqrt{x_k} < 2^{-k}\) along \(x_1 < x_2 < \cdots\), put \(f(x) = x_k^{-1/2}\) on \((x_{k-1},x_k]\) (add \(x^{-2}\) and smooth away from primes for a strictly decreasing \(C^\infty\) weight); Abel summation bounds each block by \(2M(x_k)/\sqrt{x_k} < 2^{1-k}\), so \(\sum\chi_4(p)f(p)\) converges while \(\sqrt{x_k}\,f(x_k) \ge 1\).
+Contrast \(f(x)=x^{-1/2}\): \(\sum_p \chi_4(p)p^{-1/2}\) diverges unconditionally (the analytic continuation of \(\sum_p \chi_4(p)p^{-s}\) behaves as \(\frac{1}{2}\log(s-\frac{1}{2}) + O(1)\) as \(s\to\frac{1}{2}^+\), Landau \S\,198, ruling out convergence by Abel's theorem); Chebyshev asserted the same for every monotone \(f\) with \(\limsup\sqrt{x}\,f(x) > 0\); whether that holds is the open question of this page.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1891 / 1905: E.~Phragm\'en and E.~Landau proved Chebyshev's \(\sqrt{x}/\log x\) claim analytically (still no elementary proof). 1914: J.\,E.~Littlewood proved \(\Delta(x) = \Omega_\pm(\sqrt{x}\log\log\log x/\log x)\)---infinitely many sign changes, yet smaller than \(\sqrt{x}\) by \(\log x/\log\log\log x\), settling Assertion~2 in neither direction.
+\item 1918: G.\,H.~Hardy and J.\,E.~Littlewood (\emph{Acta Math.} 41, \href{https://doi.org/10.1007/bf02422942}{doi:10.1007/bf02422942}) and E.~Landau (\emph{Math.\ Z.} 1, pp.~1--24; pp.~213--219, \href{https://doi.org/10.1007/bf01203613}{doi:10.1007/bf01203613}) proved Assertion~1 equivalent to GRH for \(L(s,\chi_4)\). 1957: J.~Leech (\emph{J.\ London Math.\ Soc.} 32, \href{https://doi.org/10.1112/jlms/s1-32.1.56}{doi:10.1112/jlms/s1-32.1.56}) found the first reversal \(\Delta(x)<0\) at \(x = 26\,861\) (\(1\,473\) vs.\ \(1\,472\)).
+\item 1994 / 2006: M.~Rubinstein and P.~Sarnak (\emph{Exp.\ Math.} 3, \href{https://doi.org/10.1080/10586458.1994.10504289}{doi:10.1080/10586458.1994.10504289}) and A.~Granville and G.~Martin (\emph{Amer.\ Math.\ Monthly} 113, \href{https://doi.org/10.1080/00029890.2006.11920275}{doi:10.1080/00029890.2006.11920275}): under GRH and linear independence of zeros, \(\Delta(x)>0\) has logarithmic density \(\approx 0.9959\), while Montgomery's heuristic predicts \(|\Delta(x)| \ll \sqrt{x}(\log\log\log x)^2/\log x = o(\sqrt{x})\), making Assertion~2 false.
+\item 20 and 26 November 2026: L.~Alp\"oge with Claude (\href{https://alpo.ge/remark.pdf}{alpo.ge/remark.pdf}) proved GRH for every Dirichlet \(L\)-function in Lean, making Assertion~1 a theorem. Six days later, A.~Rigotti (\href{https://doi.org/10.5281/zenodo.24567375}{doi:10.5281/zenodo.24567375}) interpolated Riesz means \(\sum_{p\le x}\chi_4(p)\log p\,(1-p/x)^\kappa\) to the Hardy--Littlewood--Landau exponential weight (\(\kappa\to\infty\)), finding the critical order \(\kappa^* = 0.51377\) for the 3 vs.\ 1 mod~4 race.
+\end{itemize}
+
+\Part{Why it is hard even after GRH.}
+GRH yields only \(|\Delta(x)| = O(\sqrt{x}\log x)\)---too large by \(\log x\) to force \(M(x) = o(\sqrt{x})\)---and Cram\'er's dyadic \(L^2\) mean \(\frac{1}{T}\int_T^{2T} |\Delta(e^t)/e^{t/2}|^2\,dt = O(T^{-2})\). A spike of height \(c\sqrt{x}\) needs width \(\gg \sqrt{x}\log x\) (logarithmic measure \(\gg x^{-1/2}\log x\)), exponentially invisible to \(L^2\). Refuting Assertion~2 requires beating the GRH \(O(\sqrt{x}\log x)\) bound down to \(o(\sqrt{x})\) along at least one sequence of scales.
+
+\vspace{2pt}
+\begin{minipage}[t]{0.47\textwidth}
+\textbf{Our computation} (\texttt{21\_chebyshev\_race.py})\par\vspace{2pt}
+\footnotesize
+\begin{tabular}{@{}rrrrr@{}}\toprule
+\(x\) & \(\Delta(x)\) & \(M(x)\) & \(M/\sqrt{x}\) & \(M\log x/\sqrt{x}\)\\\midrule
+\(10^2\) & 2 & 4 & 0.4000 & 1.84\\
+\(10^3\) & 7 & 8 & 0.2530 & 1.75\\
+\(10^4\) & 10 & 19 & 0.1900 & 1.75\\
+\(10^5\) & 25 & 47 & 0.1486 & 1.71\\
+\(10^6\) & 147 & 157 & 0.1570 & 2.17\\
+\(10^7\) & 218 & 376 & 0.1189 & 1.92\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+\scriptsize Up to \(10^6\), \(\Delta(n)>0\) on \(99.524\,\%\) of integers (53 negative runs: at \(26\,861\) and 52 within \([616\,841, 633\,798]\)). \(E(\delta)=\sum_p\chi_4(p)e^{-p\delta}\) drops from \(-0.73\) (\(\delta=10^{-1}\)) to \(-22.67\) (\(\delta=2\cdot 10^{-5}\)) and \(-57.65\) (\(\delta=2\cdot 10^{-6}\)).
+\end{minipage}\hfill
+\begin{minipage}[t]{0.50\textwidth}\raggedright
+\textbf{A first evening:} verify Leech's crossing \(26\,861\) and track \(M(x)/\sqrt{x}\) up to \(10^6\) (script: \texttt{21\_chebyshev\_race.py}).\par\vspace{2pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+import math
+N = 1_000_000; s = bytearray([1])*(N+1); s[0]=s[1]=0
+for p in range(2, math.isqrt(N)+1):
+    if s[p]: s[p*p::p] = bytes((N-p*p)//p + 1)
+d = m = 0; first = None
+for p in range(3, N+1, 2):
+    if s[p]:
+        d += 1 if p % 4 == 3 else -1
+        if d < 0 and first is None: first = p
+        if abs(d) > m: m = abs(d)
+print(first, d, m, round(m/math.sqrt(N), 4))
+# Output: 26861 147 157 0.157
+\end{verbatim}
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex (newest first: `Chebyshev ``monotonically decreasing'' primes', `Chebyshev bias ``f(p)'' prime race', `prime number race Chebyshev Hardy Littlewood', works citing Rubinstein--Sarnak 1994, 2026 Chebyshev-bias releases, finding Rigotti 26~Nov~2026 and Suzuki Nov~2025 \href{https://doi.org/10.1007/s11139-025-01238-9}{doi:10.1007/s11139-025-01238-9}); 2026 GRH release (Alp\"oge 20~Nov~2026); Left to Solve. Nothing found proving or refuting Assertion~2. \emph{Read:} Landau \emph{Handbuch} \S\,176 pp.~646--647 and \S\S\,196--198 (scan and edition); OpenAlex abstracts of Rigotti (2026) and Suzuki (2025). \emph{Not read in full:} Chebyshev (1853) original print (quoted via Landau), Hardy--Littlewood (1918), Landau (1918), Rubinstein--Sarnak (1994), Granville--Martin (2006), Rigotti (2026) PDF.
+
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}}

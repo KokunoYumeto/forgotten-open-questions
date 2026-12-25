@@ -1,0 +1,129 @@
+% question 1 of the booklet
+% =====================================================================
+% LEFT PAGE: the author
+% =====================================================================
+{\centering
+\kicker{Forgotten open questions\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad the authors}
+\vspace{2pt}
+{\fontsize{25}{30}\selectfont \zh{今有五家共井}}\par
+\vspace{2pt}
+{\large `Suppose there are five households sharing a well'}\par}
+\vspace{6pt}
+\emph{The Nine Chapters on the Mathematical Art} (\zh{九章算術}, \emph{Jiuzhang suanshu}, compiled by the 1st century~AD), chapter~8 (\zh{方程}, \emph{Fangcheng}, Rectangular Arrays), problem~13, together with the commentary of Liu Hui (\zh{劉徽}, AD~263). It is the earliest surviving indeterminate system of linear equations in mathematics.
+
+\who{The Nine Chapters, Chapter 8, Problem 13}
+\begin{paracol}{2}\small\raggedright
+\zh{今有五家共井，甲二綆不足如乙一綆，乙三綆不足如丙一綆，丙四綆不足如丁一綆，丁五綆不足如戊一綆，戊六綆不足如甲一綆。各得所不足一綆，皆逮。問井深、綆長各幾何？}
+
+\zh{荅曰：井深七丈二尺一寸，甲綆長二丈六尺五寸，乙綆長一丈九尺一寸，丙綆長一丈四尺八寸，丁綆長一丈二尺九寸，戊綆長七尺六寸。}
+\switchcolumn
+Suppose there are 5 households sharing a well. 2 lengths of A's rope fall short by 1 length of B's, 3 lengths of B's fall short by 1 length of C's, 4 lengths of C's fall short by 1 length of D's, 5 lengths of D's fall short by 1 length of E's, and 6 lengths of E's fall short by 1 length of A's. When each gets the 1 length it lacks, they all reach. Question: How deep is the well, and how long is each rope?
+
+Answer: The well is 7 \emph{zhang} 2 \emph{chi} 1 \emph{cun} deep. A's rope is 2 \emph{zhang} 6 \emph{chi} 5 \emph{cun} long, B's is 1 \emph{zhang} 9 \emph{chi} 1 \emph{cun}, C's is 1 \emph{zhang} 4 \emph{chi} 8 \emph{cun}, D's is 1 \emph{zhang} 2 \emph{chi} 9 \emph{cun}, and E's is 7 \emph{chi} 6 \emph{cun}.
+\end{paracol}
+
+\who{Method, with the commentary of Liu Hui (AD~263)}
+\begin{paracol}{2}\small\raggedright
+\zh{術曰：如方程，以正負術入之。}
+
+\zh{【劉徽注】此率初如方程為之，名各一逮井。其後法得七百二十一，實七十六，是為七百二十一綆而七十六逮井，而戊一綆逮之數定，逮七百二十一分之七十六。是故七百二十一為井深，七十六為戊綆之長，舉率以言之。}
+\switchcolumn
+Method: As in rectangular arrays. Enter them by the method for positives and negatives.
+
+[Liu Hui: Work with these rates at first as in rectangular arrays, calling each 1 reach of the well. The divisor then comes to 721 and the dividend to 76. That makes 721 lengths of rope for 76 reaches of the well. This fixes how far 1 length of E's rope reaches: it reaches \(\tfrac{76}{721}\) of the well. So 721 is the depth of the well and 76 is the length of E's rope. That is to state it in terms of the rate.]
+\end{paracol}
+
+\vspace{4pt}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!55,boxrule=0.4pt,arc=1pt,left=4pt,right=4pt,top=3pt,bottom=3pt,fontupper=\footnotesize]
+\textbf{The text's words, as it uses them.}\enskip
+\textbf{\zh{丈、尺、寸}} (\emph{zhang, chi, cun}): decimal length units, \(1\text{ zhang} = 10\text{ chi} = 100\text{ cun}\), so the answer reads \(721, 265, 191, 148, 129, 76\text{ cun}\).\enskip
+\textbf{\zh{方程}} (\emph{fangcheng}, `rectangular array'): Gaussian elimination on a counting board, columns holding the equations.\enskip
+\textbf{\zh{正負術}} (`method for positives and negatives'): signed-number elimination rules introduced earlier in chapter~8.\enskip
+\textbf{\zh{法}} (\emph{fa}, `divisor' \(= 721\)) and \textbf{\zh{實}} (\emph{shi}, `dividend' \(= 76\)): the last two nonzero entries after eliminating four of the five ropes.\enskip
+\textbf{\zh{舉率以言之}} (`to state it in terms of the rate'): since there are five equations in six unknowns (five ropes and the well depth), the solution is unique only up to a common multiple; Liu Hui explains why the text takes the smallest whole-number depth, \(721\).
+\end{tcolorbox}
+
+\vspace{6pt}
+\textbf{Checking the five households' ropes (in \emph{cun}).}\enskip
+Notice that \(721 = 6! + 1\), while A's rope \(265 = D(6)\) is the number of \emph{derangements} of 6 objects (permutations with no fixed point):
+\[\begin{aligned}
+2\cdot 265 + 191 &= 721, &\qquad 3\cdot 191 + 148 &= 721, &\qquad 4\cdot 148 + 129 &= 721,\\
+5\cdot 129 + 76 &= 721, &\qquad 6\cdot 76 + 265 &= 721.
+\end{aligned}\]
+Why did \(721\) and \(265\) share no common factor, so that no shallower integer well exists? What happens if we add more households around the well?
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\newpage \normalsize\setlength{\parskip}{4pt}
+{\centering
+\kicker{Forgotten open questions\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad today}
+\vspace{1pt}
+{\fontsize{18.5}{22}\selectfont When does the \(m\)-family well reduce---and Kurepa's conjecture?}\par}
+\vspace{4pt}
+\begin{tcolorbox}[colback=ink!4,colframe=ink!70,boxrule=0.5pt,arc=1pt,left=5pt,right=5pt,top=3pt,bottom=3pt]
+\textbf{The question} (Brown and Crawford 2018; Kurepa link noted here). Generalize problem~13 to \(m-1\) households (\(m \ge 2\), with cyclic index \(x_m := x_1\) so \(m=2\) gives \(3x_1 = W\)) whose ropes \(x_1, \dots, x_{m-1}\) and well depth \(W\) satisfy
+\[2x_1 + x_2 = W,\quad 3x_2 + x_3 = W,\quad \dots,\quad m x_{m-1} + x_1 = W.\]
+Eliminating \(x_2, \dots, x_{m-1}\) yields the determinant \(W_m = m! + (-1)^m\) and first rope \(x_1 = D(m) = m!\sum_{k=0}^m (-1)^k/k!\) (the \(m\)-th derangement number, OEIS \href{https://oeis.org/A000166}{A000166}); the \emph{Nine Chapters} is \(m = 6\) (\(W_6 = 721, x_1 = 265\)). The smallest integer well depth is \(W_m / \gcd(W_m, D(m))\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item \textbf{Is \(m = 9\) the only reducible well?} At \(m = 9\), \(\gcd(9! - 1, D(9)) = \gcd(362\,879, 133\,496) = 11\), reducing the depth to \(32\,989\). Is \(\gcd(m! + (-1)^m, D(m)) = 1\) for every other integer \(m \ge 2\)?
+\item \textbf{Consequence for Kurepa's conjecture (1971):} A `yes' to question~1 would prove Kurepa's conjecture that the left factorial \(!p = 0! + 1! + \dots + (p-1)!\) is never divisible by an odd prime \(p\).
+\end{enumerate}
+\end{tcolorbox}
+
+\textbf{Why `yes' implies Kurepa's conjecture (our 4-line observation).} Take any odd prime \(p\) and set \(m = p - 1\) (even). By Wilson's theorem, \((p-1)! \equiv -1 \pmod p\), so \(W_{p-1} = (p-1)! + 1 \equiv 0 \pmod p\). Meanwhile, \(k!(p-1-k)! \equiv (-1)^{k+1} \pmod p\) for \(0 \le k \le p-1\), hence \((-1)^k\frac{(p-1)!}{k!} \equiv (-1)^k(-1)(-1)^{k+1}(p-1-k)! = (p-1-k)! \pmod p\), giving
+\[D(p-1) = \sum_{k=0}^{p-1} (-1)^k \frac{(p-1)!}{k!} \equiv \sum_{k=0}^{p-1} (p-1-k)! =\,{!}p \pmod p.\]
+Hence \(p\) divides \(\gcd(W_{p-1}, D(p-1))\) if and only if \(p \mid {!}p\). (At the sole known exception \(m = 9\), \(p = 11\) divides \(9! - 1\) with \(m = p - 2\), not \(p - 1\).)
+
+\textbf{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1971: \DJ.~Kurepa posed the left-factorial conjecture \(\gcd(!n, n!) = 2\) for all \(n \ge 2\), equivalent to \(p \nmid {!}p\) for all odd primes \(p\).
+\item 2016: V.~Andreji\'c and M.~Tatarevi\'c (\emph{Math.\ Comp.} 85) verified Kurepa's conjecture for all primes \(p < 2^{34}\), later extended with A.~Bostan to \(p < 2^{40}\).
+\item 2018: E.~Brown and M.~Crawford, \emph{Five Families Around a Well}, \emph{College Math.\ J.} 49, 162--168, discovered that the \emph{Nine Chapters} depth and first rope are \(m! + (-1)^m\) and \(D(m)\), tested \(\gcd(W_m, D(m))\) up to \(m = 10^5\) finding only \(m = 9\) (\(\gcd = 11\)), and wrote: `No one knows.' Their article does not mention Kurepa's conjecture.
+\item 2022--2026: A claimed proof of Kurepa's conjecture (\href{https://arxiv.org/abs/2209.12677}{arXiv:2209.12677}, V.\,M.~Abramov, Sep~2022) was formally withdrawn by its author (`The idea itself was mistaken'). \emph{Axioms} 12(8):785 (\href{https://www.mdpi.com/2075-1680/12/8/785}{2023}) records derangement equivalents and confirms Kurepa's conjecture remains open; partial results by Yi~Yu appeared in a Zenodo preprint on 3~December 2026.
+\end{itemize}
+
+\vspace{2pt}
+\begin{minipage}[t]{0.46\textwidth}
+\textbf{The first eleven wells (\(m = 2\text{ to }12\))}\par\vspace{2pt}
+\footnotesize
+\begin{tabular}{@{}rrrr@{}}\toprule
+\(m\) & depth \(m!+(-1)^m\) & \(D(m)\) & \(\gcd\)\\\midrule
+2 & 3 & 1 & 1\\
+3 & 5 & 2 & 1\\
+4 & 25 & 9 & 1\\
+5 & 119 & 44 & 1\\
+\textbf{6} & \textbf{721} & \textbf{265} & \textbf{1}\\
+7 & 5\,039 & 1\,854 & 1\\
+8 & 40\,321 & 14\,833 & 1\\
+\textbf{9} & \textbf{362\,879} & \textbf{133\,496} & \textbf{11}\\
+10 & 3\,628\,801 & 1\,334\,961 & 1\\
+11 & 39\,916\,799 & 14\,684\,570 & 1\\
+12 & 479\,001\,601 & 176\,214\,841 & 1\\\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\textwidth}\raggedright
+\textbf{To begin with, in an evening:} test \(m \le 500\) and verify \(D(p-1) \equiv {!}p \pmod p\) in ten lines of Python (\texttt{compute/five\_families\_well/well\_kurepa.py}).\par\vspace{2pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+from math import factorial, gcd
+
+d = 1
+for m in range(1, 501):
+    d = m * d + (-1 if m % 2 else 1)   # D(m)
+    w = factorial(m) + (-1)**m
+    g = gcd(w, d)
+    if m >= 2 and g > 1:
+        print(f"m={m}: gcd={g}")       # prints only m=9: gcd=11
+\end{verbatim}
+\end{tcolorbox}
+\footnotesize \emph{Next step:} search for prime factors \(p \mid \gcd(m!+(-1)^m, D(m))\) with \(m < p - 1\) (like \(m=9, p=11\)); a prime \(p\) divides \(D(m)\) and \(m!+(-1)^m\) simultaneously with heuristic probability \(\sim 1/p^2\) per \(m\), so summing over \(m < p - 1\) gives \(\sum_{p \le M} (p-3)/p^2 \sim \ln\ln M\), diverging so slowly that non-Wilson hits beyond \(m = 9\) are heuristically infinite yet extraordinarily rare.
+\end{minipage}
+
+\vspace{4pt}
+\textbf{Where we looked} (24 December 2026). OpenAlex (newest first: `Kurepa left factorial', `Five Families Around a Well', `derangement gcd factorial'); live Google search confirming \href{https://arxiv.org/abs/2209.12677}{arXiv:2209.12677} was withdrawn and \emph{Axioms} 12(8):785 (2023) confirms open status; 2026 releases; Left to Solve. \emph{Not read in full:} Brown--Crawford (2018, paywalled).
+
+\vfill
+{\footnotesize\textbf{Solved it, or know who did?} Tell us at \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{GitHub Issues}; the answer goes under the question, with your name. Edition: \href{https://github.com/KokunoYumeto/chinese-mathematical-classics}{The Nine Chapters on the Mathematical Art}.\par
+Kurepa link found and checked by Claude Opus 5.6 (Anthropic) at effort max; drafted by Gemini 4 Neon (Google) at extra high effort and independently second-read against primary sources and code by a fresh Gemini 4 Neon session, 24 December 2026. No mathematician has checked this page.\par}

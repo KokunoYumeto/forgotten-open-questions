@@ -1,0 +1,138 @@
+% question 18 of the booklet
+% Question 19: Steinitz 1913, reordering a closed walk. Example, search and drawing: 19_walk.py. Claude Opus 5.6 (Anthropic), 24 December 2026.
+\LeftPage{Man kann noch weitergehen}{One can go still further}{Ernst Steinitz, professor in Breslau, in the first part of \emph{Bedingt konvergente Reihen und konvexe Systeme} (Conditionally convergent series and convex systems), \emph{Journal f\"ur die reine und angewandte Mathematik} 143 (1913), 128--175. A series of vectors is put into another order: which sums can it have?}
+
+\who{Steinitz, 1913. From the introduction}
+\begin{Speak}{ngerman}
+Es liegt nahe, die Frage nach dem Summenbereich im komplexen Gebiete aufzuwerfen. \om{} Bei Ausdehnung der Untersuchung auf komplexe Zahlen mit \(n\) Einheiten, die man in \"ublicher Weise als Punkte eines \(n\)-dimensionalen Raumes deutet, ergibt sich das analoge Resultat: \emph{Der Summenbereich einer bedingt konvergenten Reihe ist stets eine lineare Mannigfaltigkeit}.
+
+Zu diesem Ergebnis bin ich vor sieben Jahren gelangt und habe es damals Herrn E.~Landau mitgeteilt, der mich bald darauf auf eine damals gerade erschienene Arbeit von P.~L\'evy hinwies, in welcher derselbe Gegenstand behandelt ist. \om{} Sie ist sehr knapp, ja sprunghaft gehalten und im Ausdruck oft unklar. Wer die L\"osung nicht bereits kennt, wird stellenweise kaum erraten k\"onnen, was gemeint ist.
+\switchcolumn\selectlanguage{english}
+It is natural to raise the question of the range of sums in the complex domain. \om{} Extending the investigation to complex numbers with \(n\) units, which are interpreted in the usual way as points of an \(n\)-dimensional space, gives the analogous result: \emph{The range of sums of a conditionally convergent series is always a linear manifold}.
+
+I arrived at this result seven years ago and communicated it at that time to E.~Landau, who soon afterward pointed me to a then newly published paper of P.~L\'evy, in which the same subject is treated. \om{} It is very concise, indeed abrupt, and often unclear in expression. A reader who does not already know the solution will scarcely be able in places to guess what is meant.
+\end{Speak}
+
+\who{\S\,15, Theorem I, with its footnote}
+\begin{Speak}{ngerman}
+I. \emph{Ist \(\mathrm A\) ein endliches oder unendliches System komplexer Zahlen, deren absolute Werte die positive Zahl \(m\) nicht \"uberschreiten, so gibt es zu jeder Zahl \(\gamma\) aus \(\overline{\mathrm A}_*\) wenigstens eine Zahl \(\sigma\) aus \(\mathrm A_*\), f\"ur welche \(|\gamma-\sigma|\leqq nm\) wird.}
+
+[Fu\ss note:] \textbf{Man kann noch weitergehen} und die angegebene Zahl \(nm\) durch \(\frac12\sqrt n\cdot m\) ersetzen. Dies ist die kleinste Zahl, f\"ur welche der obige Satz noch allgemein richtig ist.
+\switchcolumn\selectlanguage{english}
+I. \emph{If \(\mathrm A\) is a finite or infinite system of complex numbers whose absolute values do not exceed the positive number \(m\), then for every number \(\gamma\) of \(\overline{\mathrm A}_*\) there is at least one number \(\sigma\) of \(\mathrm A_*\) for which \(|\gamma-\sigma|\leqq nm\) holds.}
+
+[Footnote:] \textbf{One can go still further} and replace the given number \(nm\) by \(\frac12\sqrt n\cdot m\). This is the smallest number for which the above theorem is still generally correct.
+\end{Speak}
+
+\who{\S\,15, Theorem 4, on the next page}
+\begin{Speak}{ngerman}
+4. \emph{Hat man eine endliche Anzahl komplexer Zahlen, deren absolute Werte \(\leqq m\) sind und deren Summe 0 ist, so lassen dieselben eine solche Anordnung
+\[\alpha_1,\ldots \alpha_p\]
+zu, da\ss{} die absoluten Werte der Zahlen
+\[\alpha_1+\alpha_2+\cdots+\alpha_k=\sigma_k\quad(k=1,\ldots p)\tag*{(33.)}\]
+s\"amtlich \(\leqq 2nm\) sind.}
+
+\om{} Nach diesem Satze [2.] k\"onnen wir daher aus den gegebenen Zahlen nacheinander erst eine Zahl --- sie hei\ss e \(\alpha_p\) ---, dann eine zweite Zahl --- sie hei\ss e \(\alpha_{p-1}\) --- usf.\ fortlassen in der Weise, da\ss{} jedesmal zwischen den noch \"ubrigen Zahlen \(\alpha_1,\ldots \alpha_k\) wieder eine Relation besteht, deren Koeffizienten den Bedingungen 1) und 2) gen\"ugen. Ziehen wir diese \om{} Relation von der Gleichung (33.) ab, so erhalten wir rechts \(\sigma_k\), w\"ahrend auf der linken Seite h\"ochstens \(2n\) Glieder (mit nicht verschwindenden Koeffizienten) \"ubrig bleiben. Jedes dieser Glieder hat die Form \(c_i\alpha_i\), wo \(0<c_i\leqq1\), \(|\alpha_i|\leqq m\) ist. Hieraus folgt \(|\sigma_k|\leqq2nm\), wie behauptet wurde.
+\switchcolumn\selectlanguage{english}
+4. \emph{If one has a finite number of complex numbers whose absolute values are \(\leqq m\) and whose sum is 0, then these admit an ordering
+\[\alpha_1,\ldots \alpha_p\]
+such that the absolute values of the numbers
+\[\alpha_1+\alpha_2+\cdots+\alpha_k=\sigma_k\quad(k=1,\ldots p)\tag*{(33.)}\]
+are all \(\leqq 2nm\).}
+
+\om{} By this theorem [2] we can therefore omit from the given numbers, one after another, first one number --- let it be called \(\alpha_p\) ---, then a second number --- let it be called \(\alpha_{p-1}\) --- and so on, in such a way that each time there is again between the numbers \(\alpha_1,\ldots \alpha_k\) still remaining a relation whose coefficients satisfy the conditions 1) and 2). If we subtract this relation \om{} from the equation (33.), we obtain \(\sigma_k\) on the right, while on the left side at most \(2n\) terms (with non-vanishing coefficients) are left over. Each of these terms has the form \(c_i\alpha_i\), where \(0<c_i\leqq1\), \(|\alpha_i|\leqq m\). From this it follows that \(|\sigma_k|\leqq2nm\), as was asserted.
+\end{Speak}
+
+\vspace{4pt}
+\begin{minipage}[c]{0.5\textwidth}
+\begin{Words}
+\emph{komplexe Zahl}: an expression \(c_1\varepsilon_1+\cdots+c_n\varepsilon_n\) with real \(c_i\) (\S\,1), so a vector of \(\mathbf R^n\); its \emph{absoluter Wert} is the Euclidean length.\enskip
+\emph{Partialsumme} of a system: `die Summe eines jeden endlichen Teilsystems', the sum of any finite part of it, in no order (\S\,12). \(\mathrm A_*\) is the set of all of them, \(\overline{\mathrm A}_*\) the smallest convex set that contains it.\enskip
+\emph{Summenbereich}: all the sums that a series can take when it is reordered.\enskip
+\emph{Bedingungen} 1), 2): all coefficients lie between 0 and 1, and at most \(2n\) of them are different from 1.
+\end{Words}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.47\textwidth}\centering
+\begin{tikzpicture}[scale=1.25]
+\draw[black!40] (0,0) circle(1.118) (2.9,0) circle(1.118);
+% as they came: greatest distance 2.3330
+\draw[ink,line width=.6pt,line join=round] (0.000,0.000)--(-0.264,-0.796)--(-0.930,-0.794)--(-0.402,-0.160)--(-1.074,0.154)--(-1.673,-0.618)--(-2.295,-0.422)--(-1.826,0.160)--(-1.174,0.553)--(-0.937,-0.083)--(-1.680,-0.415)--(-1.051,0.286)--(-0.665,1.075)--(-0.010,1.571)--(0.275,0.870)--cycle;
+\fill[ink] (-0.264,-0.796) circle(1pt);
+\fill[ink] (-0.930,-0.794) circle(1pt);
+\fill[ink] (-0.402,-0.160) circle(1pt);
+\fill[ink] (-1.074,0.154) circle(1pt);
+\fill[ink] (-1.673,-0.618) circle(1pt);
+\fill[ink] (-2.295,-0.422) circle(1pt);
+\fill[ink] (-1.826,0.160) circle(1pt);
+\fill[ink] (-1.174,0.553) circle(1pt);
+\fill[ink] (-0.937,-0.083) circle(1pt);
+\fill[ink] (-1.680,-0.415) circle(1pt);
+\fill[ink] (-1.051,0.286) circle(1pt);
+\fill[ink] (-0.665,1.075) circle(1pt);
+\fill[ink] (-0.010,1.571) circle(1pt);
+\fill[ink] (0.275,0.870) circle(1pt);
+% in the best order: greatest distance 0.6663
+\draw[ink,line width=.6pt,line join=round] (2.900,0.000)--(2.278,0.196)--(2.563,-0.504)--(2.949,0.286)--(2.674,-0.585)--(3.329,-0.089)--(2.586,-0.422)--(3.238,-0.029)--(2.565,0.285)--(2.802,-0.350)--(3.431,0.351)--(2.833,-0.421)--(3.302,0.160)--(3.038,-0.636)--(3.566,-0.002)--cycle;
+\fill[ink] (2.278,0.196) circle(1pt);
+\fill[ink] (2.563,-0.504) circle(1pt);
+\fill[ink] (2.949,0.286) circle(1pt);
+\fill[ink] (2.674,-0.585) circle(1pt);
+\fill[ink] (3.329,-0.089) circle(1pt);
+\fill[ink] (2.586,-0.422) circle(1pt);
+\fill[ink] (3.238,-0.029) circle(1pt);
+\fill[ink] (2.565,0.285) circle(1pt);
+\fill[ink] (2.802,-0.350) circle(1pt);
+\fill[ink] (3.431,0.351) circle(1pt);
+\fill[ink] (2.833,-0.421) circle(1pt);
+\fill[ink] (3.302,0.160) circle(1pt);
+\fill[ink] (3.038,-0.636) circle(1pt);
+\fill[ink] (3.566,-0.002) circle(1pt);
+\fill (0,0) circle(1.6pt) (2.9,0) circle(1.6pt);
+\end{tikzpicture}\par
+{\scriptsize Fifteen steps in the plane with sum 0, as they came and in their best order. The circle has the radius \(\sqrt5/2\).\par}
+\end{minipage}
+
+\RightPage{How far from home must a closed walk in space go?}
+\begin{Question}
+Finitely many vectors of length at most 1 in Euclidean space \(\mathbf R^n\) have the sum 0: the steps of a walk that ends where it began. They may be put into any order. \(S(n)\) is the least number such that every such family, however many vectors it has, can be ordered so that all partial sums \(v_1+\cdots+v_k\) have length at most \(S(n)\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item What is \(S(3)\)? Is it \(\sqrt6/2=1.2247\ldots\)?
+\item What is proved is \(\sqrt6/2\le S(3)\le 7/3\). Can one of the two bounds be improved?
+\item Is \(S(n)=\frac12\sqrt{n+3}\) for every \(n\), as it is for \(n=1\) and \(n=2\)?
+\item \textbf{Prescribed ends.} Let the first and the last step be given, and only the others be free. The constant is then \(c(1)=1\), \(c(2)=\sqrt2\), and \(\frac32\le c(3)\le\sqrt{5+2\sqrt3}=2.909\ldots\) Is \(c(3)=\frac32\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Steinitz's complex numbers with \(n\) units are vectors, and his Theorem 4 says \(S(n)\le 2n\). The footnote belongs to the neighbouring Theorem I. There he knew the best constant, \(\frac12\sqrt n\), and gave no proof. (Today: at most \(n\) coefficients of \(\gamma\) are not 0 or 1; round each of them, \(c_i\), independently up with probability \(c_i\) and down otherwise; the mean square of the error is \(\sum c_i(1-c_i)|\alpha_i|^2\le nm^2/4\).) For Theorem 4 he does not say what the best constant is.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1931: V.~Bergstr\"om puts every such polygon of the plane into some circle of radius \(\sqrt5/2\), and conjectures \(S(n)=O(\sqrt n)\). 1990: W.~Banaszczyk proves \(S(2)=\sqrt5/2\).
+\item 1950: I.~Damsteeg and I.~Halperin, \(S(n)\ge\frac12\sqrt{n+3}\) and \(c(n)\ge\frac12\sqrt{n+6}\) (\(n\ge2\)). 1954: F.\,A.~Behrend, \href{https://doi.org/10.4153/CJM-1954-013-0}{\emph{Canad.\ J.\ Math.}\ 6, 108--124}, the upper bound for \(c(3)\), and the remark that for \(n\ge3\) the exact values of \(c(n)\) are not known.
+\item 1980: V.\,S.~Grinberg and S.\,V.~Sevastyanov, \(S(n)\le n\), and the same with \href{https://doi.org/10.1007/BF01086559}{any other norm} in place of the length. 1991: Sevastyanov, \(S(n)\le n-1+\frac1n\), again for every symmetric norm. This gives 7/3.
+\item 2026: OpenAI, \href{https://github.com/openai/math/tree/main/preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026}{\emph{The Euclidean Steinitz--Bergstr\"om theorem}}, \(S(n)\le C\sqrt n\) with a constant \(C\) for all \(n\). This settles the growth. No value of \(C\) is given, so it says nothing about \(n=3\). The history by \href{https://arxiv.org/abs/2505.09465}{G.~Ambrus and R.~Heck} (2026) has no value for \(n=3\) either.
+\end{itemize}
+
+\Part{Why it is hard.} At a place \(p\) the remaining steps have the sum \(-p\), so one of them, \(v\), does not lead away: \(p\cdot v\le0\). Take it, and \(|p+v|^2\le|p|^2+1\). But after \(N\) steps this only gives \(\sqrt N\). Steinitz's way out is linear algebra: every partial sum is a combination of at most \(2n\) of the steps, with coefficients between 0 and 1. Then the lengths are added, as if all these steps pointed the same way. The angles between them are not used, and that is the loss. The proof of 2026 gains on this for large \(n\), up to a constant that it does not compute.
+
+\Part{A first evening.} The lower bound fits into a few lines. Let \(m\) be odd, \(t=\frac1{2m}\), \(a=\sqrt{1-2t^2}\). Take \(m\) steps \((a,-t,-t)\), \(m\) steps \((-a,-t,-t)\), and the two steps \((0,1,0)\) and \((0,0,1)\). All have length 1, and the sum is 0. In whatever order they come, stop when \(m\) of the \(2m\) steps of the first two kinds are done. As \(m\) is odd, the first coordinate is at least \(a\) in absolute value. The other two are \(\pm\frac12\), whether or not the step \((0,1,0)\) or \((0,0,1)\) has been taken. So the walk is at least \(\sqrt{a^2+\frac12}=\sqrt{\frac32-\frac1{2m^2}}\) from home: eight steps force 1.20185, and \(m\to\infty\) gives \(\sqrt6/2\). Now look for a worse walk:
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=0pt,bottom=0pt]
+\footnotesize
+\begin{verbatim}
+from math import sqrt, hypot; from functools import cache
+def home(steps, copies):      # steps[j] is taken copies[j] times: the least possible greatest distance
+    @cache
+    def best(n):
+        if not any(n): return 0.0
+        here = hypot(*(sum(k*v[i] for k, v in zip(n, steps)) for i in range(3)))
+        return max(here, min(best(n[:j] + (n[j]-1,) + n[j+1:]) for j in range(len(n)) if n[j]))
+    return best(tuple(copies))
+for m in (3, 5, 9, 15):       # prints 1.20185, 1.21655, 1.22222, 1.22384
+    t = 1/(2*m); a = sqrt(1-2*t*t); print(m, home([(a,-t,-t), (-a,-t,-t), (0,1,0), (0,0,1)], (m,m,1,1)))
+\end{verbatim}
+\end{tcolorbox}
+We let a computer climb from random beginnings, with three to eight different steps, each taken up to twenty times. In 20\,000 climbs in space it found nothing above 1.2242, and in 20\,000 with prescribed ends nothing above 1.4995. In four dimensions 5\,000 climbs found nothing above 1.3216, where \(\frac12\sqrt7=1.3228\ldots\) This proves nothing, but it speaks for \(\sqrt6/2\), for \(\frac32\), and for a yes to question 3.
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex: by title and abstract, and the works citing Bergstr\"om 1931, Behrend 1954, Grinberg--Sevastyanov 1980 and Banaszczyk 1987, by their titles; the web; titles and abstracts of Hexagon. \emph{Read:} Ambrus--Heck; I.~B\'ar\'any's \href{https://www.renyi.hu/~barany/cikkek/steinitz.pdf}{survey} (it credits \(S(2)\) to Bergstr\"om); the introductions of Behrend and OpenAI. \emph{Not read}, and cited after these: Bergstr\"om, Damsteeg--Halperin, Grinberg--Sevastyanov, Banaszczyk 1990, Sevastyanov 1991. Steinitz: \href{https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steinitz}{our edition of his papers} (23 papers), pp.~245--246, 269--270 (German) and 706--707, 729--730 (English).\par
+\textbf{Solved it, or know who did?} Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

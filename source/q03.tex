@@ -1,0 +1,99 @@
+% question 3 of the booklet
+% Question 08: Qin Jiushao (1247), Shushu jiuzhang, Vol. 9 Part 1, Problem 74 (Bamboo Girths and Reed Bundles).
+% Verification and figure: 08_canes.py, 08_canes.png.
+\LeftPage{\textup{\zh{每把外圍三十六竿}}}{each with 36 canes around the outside}{Qin Jiushao (\zh{秦九韶}, c.~1202--1261), in his \emph{Mathematical Treatise in Nine Sections} (\zh{數書九章}, \emph{Shushu jiuzhang}, completed in 1247), volume~9, part~1 (`Market Exchange', \zh{市易}), problem~74 (`Bamboo Girths and Reed Bundles', \zh{竹圍蘆束}). In the same depot delivery he counts bamboo canes by their outer ring and reeds by the square of their girth.}
+
+\who{Qin Jiushao, 1247: problem and answer (60.9--60.10)}
+\begin{Speak}{english}
+\zh{竹圍蘆束。問：受給場交收竹二千三百七十四把，內筀竹一千一百五十一把，}{\color{ink}\zh{每把外圍三十六竿}}\zh{；水竹一千二百二十三把，}{\color{ink}\zh{每把外圍四十二竿}}\zh{；蘆三千六十五束，每束圍五尺。其蘆原樣五尺五寸，今納到圍小。合準原蘆幾束？及水、筀竹各幾何？}
+
+\zh{荅曰：筀竹一十四萬六千一百七十七竿，水竹二十萬六千六百八十七竿，合準原蘆二千五百三十三束一百二十一分束之七。}
+\switchcolumn\selectlanguage{english}
+Bamboo Girths and Reed Bundles. Question: The receiving and issuing depot takes delivery of 2,374 bundles of bamboo. They include 1,151 bundles of \emph{gui} bamboo, \textbf{each with 36 canes around the outside}, and 1,223 bundles of water bamboo, \textbf{each with 42 canes around the outside}. There are also 3,065 bundles of reeds, each 5~\emph{chi} around. The original standard for the reeds was 5~\emph{chi} 5~\emph{cun} around, but the bundles now delivered are smaller around. How many bundles of the original size should they count as? And how many canes are there of each, water bamboo and \emph{gui} bamboo?
+
+Answer: 146,177 canes of \emph{gui} bamboo and 206,687 canes of water bamboo. The reeds count as 2,533 bundles (and \(\tfrac{7}{121}\) of a bundle) at the original standard.
+\end{Speak}
+
+\who{Method (60.11)}
+\begin{Speak}{english}
+\zh{術曰：以方田及圓率求之。置原束差，併竹外圍竹數，以乘外圍，又乘把數，為竹實；倍圓束差，為竹法，除之，各得二竹數，皆以把數為心加入，各得竹條數。置蘆圍尺數自乘，以乘蘆束，為蘆實；以蘆原尺數自乘，為蘆法，除實，得所準蘆束數。}
+\switchcolumn\selectlanguage{english}
+Method: Seek it by Rectangular Fields and the circle rate. Set out the original bundle difference and add the number of canes around the outside. Multiply by that outside count and again by the number of bundles for the bamboo dividend. Double the circular-bundle difference for the bamboo divisor. Divide by it to get the count for each of the 2 kinds of bamboo. In each case add the number of bundles for the centers to get the number of canes. Set out the girth of the reeds in \emph{chi} and square it. Multiply by the number of reed bundles for the reed dividend. Square the original reed girth in \emph{chi} for the reed divisor. Divide the dividend by it to get the equivalent number of reed bundles.
+\end{Speak}
+
+\who{Working for the two kinds of bamboo (60.12)}
+\begin{Speak}{english}
+\zh{草曰：置圍束差六，併筀竹外圍三十六竿，得四十二竿，以乘外圍三十六竿，得一千五百一十二竿，又乘筀竹一千一百五十一把，得一百七十四萬三百一十二竿，為筀竹實；倍圓束差六，得一十二，為竹法，除實，得一十四萬五千二十六竿，以把數一千一百五十一併之，得一十四萬六千一百七十七竿，為筀竹。又置原差六，併水竹外圍四十二竿，得四十八竿，以乘水外圍四十二竿，得二千一十六竿，又乘水竹一千二百二十三把，得二百四十六萬五千五百六十八竿，為水竹實；亦以竹法一十二除之，得二十萬五千四百六十四竿，以水竹把數一千二百二十三併之，得二十萬六千六百八十七竿，為水竹數。} \om
+\switchcolumn\selectlanguage{english}
+Working: Set out the bundle-girth difference of 6 and add the 36 canes around the outside of a bundle of \emph{gui} bamboo to get 42 canes. Multiply by the 36 canes around the outside to get 1,512 canes, and then by the 1,151 bundles of \emph{gui} bamboo to get 1,740,312 canes for the \emph{gui} bamboo dividend. Double the circular-bundle difference of 6 to get 12 for the bamboo divisor. Divide the dividend by it to get 145,026 canes. Add the bundle count of 1,151 to get 146,177 canes of \emph{gui} bamboo. Now set out the original difference of 6 and add the 42 canes around the outside of a bundle of water bamboo to get 48 canes. Multiply by the 42 canes around the outside to get 2,016 canes, and then by the 1,223 bundles of water bamboo to get 2,465,568 canes for the water bamboo dividend. Divide this dividend too by the bamboo divisor of 12 to get 205,464 canes. Add the 1,223 bundles of water bamboo to get 206,687 canes of water bamboo. \om
+\end{Speak}
+
+\vspace{4pt}
+\begin{minipage}[c]{0.60\textwidth}
+\begin{Words}
+\zh{外圍} (\emph{waiwei}, `outside count'): the number \(c\) of canes in the outermost ring of one bundle (36 for \emph{gui} bamboo, 42 for water bamboo).\enskip
+\zh{圓束差} / \zh{原束差} (`circular-bundle difference' \(=6\)): each concentric ring around a central cane holds 6 more canes than the previous ring, so \(k\) rings around 1 centre contain \(1 + 6 + 12 + \dots + 6k = 1 + c(c+6)/12\) canes---127 per \emph{gui}-bamboo bundle (\(k=6\)) and 169 per water-bamboo bundle (\(k=7\)).\enskip
+\zh{以把數為心加入} (`add the number of bundles for the centers'): restores the single central cane of each bundle.\enskip
+\zh{方田} (`Rectangular Fields', ch.~1 of the \emph{Nine Chapters}) and \zh{圓率} (`circle rate'): for reeds, count scales as \(\text{girth}^2\) (\zh{蘆圍尺數自乘}), cancelling the circle rate.\enskip
+\zh{尺、寸} (\emph{chi, cun}): \(1\text{ chi} = 10\text{ cun}\); \zh{實} (\emph{shi}): dividend; \zh{法} (\emph{fa}): divisor.
+\end{Words}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.37\textwidth}\centering
+\begin{tikzpicture}[scale=0.51]
+\pgfmathsetmacro{\s}{0.8660254}
+\draw[ink,line width=1.15pt]
+  ({3 + 0.5*cos(-30)},{0.5*sin(-30)}) arc (-30:30:0.5)
+  -- ({3*cos(60)+0.5*cos(30)},{3*sin(60)+0.5*sin(30)}) arc (30:90:0.5)
+  -- ({3*cos(120)+0.5*cos(90)},{3*sin(120)+0.5*sin(90)}) arc (90:150:0.5)
+  -- ({3*cos(180)+0.5*cos(150)},{3*sin(180)+0.5*sin(150)}) arc (150:210:0.5)
+  -- ({3*cos(240)+0.5*cos(210)},{3*sin(240)+0.5*sin(210)}) arc (210:270:0.5)
+  -- ({3*cos(300)+0.5*cos(270)},{3*sin(300)+0.5*sin(270)}) arc (270:330:0.5) -- cycle;
+\foreach \i in {-3,...,3}{
+  \foreach \j in {-3,...,3}{
+    \pgfmathtruncatemacro{\k}{max(abs(\i),max(abs(\j),abs(\i+\j)))}
+    \ifnum\k<4
+      \pgfmathsetmacro{\x}{\i + 0.5*\j}
+      \pgfmathsetmacro{\y}{\s*\j}
+      \ifnum\k=0 \filldraw[fill=ink!55,draw=black!65,line width=0.4pt] (\x,\y) circle (0.47); \fi
+      \ifnum\k=1 \filldraw[fill=ink!24,draw=black!55,line width=0.4pt] (\x,\y) circle (0.47); \fi
+      \ifnum\k=2 \filldraw[fill=orange!22!white,draw=black!55,line width=0.4pt] (\x,\y) circle (0.47); \fi
+      \ifnum\k=3 \filldraw[fill=orange!8!white,draw=black!55,line width=0.4pt] (\x,\y) circle (0.47); \fi
+    \fi
+  }
+}
+\end{tikzpicture}\par\vspace{2pt}
+{\scriptsize Qin's hexagonal shells (\(k = 3\)): 1 centre plus rings of 6, 12, and 18 canes give 37 canes inside a taut string of length \(\pi + 18\) diameters.\par}
+\end{minipage}
+
+\RightPage{What is the shortest string around \(n\) equal round canes?}
+
+\begin{Question}
+Let \(D_1, \dots, D_n \subset \mathbf{R}^2\) be non-overlapping closed unit-diameter disks (radius \(\tfrac12\)) with centres \(c = (c_1, \dots, c_n)\), so \(\|c_i - c_j\| \ge 1\) (\(i \ne j\)). Put \(H(c) = \operatorname{conv}\bigl(\bigcup_{i=1}^n D_i\bigr)\) and \(P(c) = \operatorname{conv}\{c_1, \dots, c_n\}\); by Steiner's formula, the taut string has length \(L(c) = \operatorname{Per}(H(c)) = \operatorname{Per}(P(c)) + \pi\). Set \(L_{\min}(n) = \min_c L(c)\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item \textbf{General \(n \ge 6\):} What is \(L_{\min}(n)\), and which packings attain it? For \(n = 6\), is \(L_{\min}(6) = \pi + 4 + \sqrt{3} \approx 8.874\) (7-cane hexagon minus one corner)?
+\item \textbf{Hexagonal bundles (\(n = 3k(k+1)+1\)):} Does the regular hexagon (\(L = \pi + 6k\)) attain \(L_{\min}(n)\) over \emph{all} arrangements (including off-lattice ones) for \(k = 1, 2, 3\) (\(n = 7, 19, 37\))? For \(k \ge 4\) (\(n \ge 61\)), it already fails on the triangular lattice.
+\item \textbf{Qin's two bundles (\(n = 127, 169\)):} What are \(L_{\min}(127)\) and \(L_{\min}(169)\)? Corner-clipped lattice bundles beat the regular hexagons (\(\pi + 35.392 < \pi + 36\) and \(\pi + 41.234 < \pi + 42\)), but the unconstrained minima are unknown.
+\end{enumerate}
+\end{Question}
+
+\Part{From his words to ours.} Qin assumes each bamboo bundle is a full regular hexagon of \(n = 3k(k+1)+1\) canes (\(6k\) outside, string \(\pi + 6k\) diameters), while in the same problem counting reeds by \(\text{girth}^2\) as if a tied bundle were round. Asking when a taut string actually prefers the hexagon yields the minimum-perimeter disk-packing problem.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1960--1969: H.~Groemer (\emph{Math.\ Z.}\ 73, 285--294), N.~Oler (\emph{Acta Math.}\ 105, 19--48; \href{https://doi.org/10.4153/CMB-1961-018-7}{\emph{Canad.\ Math.\ Bull.}\ 4, 153--155}), and J.\,H.~Folkman \& R.\,L.~Graham (\href{https://doi.org/10.4153/CMB-1969-096-7}{\emph{Canad.\ Math.\ Bull.}\ 12, 745--752}) proved \(n \le \frac{2}{\sqrt{3}}\,\operatorname{Area}(P) + \frac{1}{2}\,\operatorname{Per}(P) + 1\). With \(\operatorname{Area}(P) \le \operatorname{Per}(P)^2/(4\pi)\), this yields \(\operatorname{Per}(P) \ge \sqrt{2\pi\sqrt{3}\,(n-1) + \frac{3}{4}\pi^2} - \frac{\pi\sqrt{3}}{2} \sim 3.2989\sqrt{n}\), against \(2\sqrt{3}\sqrt{n} \approx 3.4641\sqrt{n}\) for regular hexagons (\(5.0\,\%\) longer).
+\item 1986 \& 2002: G.~Wegner (\emph{Studia Sci.\ Math.\ Hungar.}\ 21, 1--28) studied minimum-\emph{area} hulls of finite disk packings. A.~Sch\"urmann (\href{https://doi.org/10.1007/s00454-002-0747-6}{\emph{Discrete Comput.\ Geom.}\ 28, 389--403}) formulated the minimum-perimeter problem, proved structural restrictions on extremizers, and showed that large extremal packings need not lie on a lattice.
+\item 2021: J.~Kallrath, J.~Ryu, C.~Song, M.~Lee, and D.-S.~Kim (\href{https://doi.org/10.1007/s10898-021-01002-5}{\emph{J.\ Global Optim.}\ 80, 551--594}) computed numerical minimal hulls via Voronoi and nonlinear-programming models; exact proofs stopped at \(n = 4\).
+\item August 2026: J.~Ayala Hoffmann and F.~Henry Vilaxa (\href{https://arxiv.org/abs/2608.06513}{arXiv:2608.06513}, Thm~6.1) built a first- and second-order calculus on contact-and-hull classes and settled \(n = 5\): \(L_{\min}(5) = \pi + 5\) (\(2\pi + 10\) for unit-radius disks), achieved by three of the 13 connected penny graphs on 5 vertices (OEIS \href{https://oeis.org/A085632}{A085632})---a rigid trapezoid and two flexible pentagon families (1- and 2-dim). All \(n \ge 6\) are open.
+\end{itemize}
+
+\vspace{2pt}
+{\centering\includegraphics[width=0.73\linewidth]{q03_canes.png}\par}\vspace{1pt}
+{\scriptsize Qin's 127-cane hexagon (\(\pi + 36\)) beside the 133-cane bundle of sides \((6,6,7,5,7,6)\) with its six corner canes clipped (dashed), giving \(\pi + 25 + 6\sqrt{3} \approx \pi + 35.392\). For \(n = 37, 61, 91, 127, 169\), lattice hulls reach \(\operatorname{Per}(P) = 18\) (unclipped), \(17+4\sqrt{3} \approx 23.928\), \(21+5\sqrt{3} \approx 29.660\), \(25+6\sqrt{3} \approx 35.392\), and \(23+9\sqrt{3}+\sqrt{7} \approx 41.234\) (hexagons: \(18, 24, 30, 36, 42\); Oler--isoperimetric bounds: \(17.259, 22.977, 28.694, 34.409, 40.125\)).\par}
+
+\Part{Why it is hard.} Two discrete structures jump independently as canes move: the contact graph and the cyclic hull order. Connected penny graphs grow fast (13 for \(n=5\), 46 for \(n=6\), 162 for \(n=7\), 715 for \(n=8\)), minimizers can flex (already at \(n=4, 5\)), and large optimal clusters leave the lattice. String length also fights enclosed area: clipping six corners off the 133-cane hexagon cuts \(0.608\) diameters of string while \emph{raising} the enclosed area by \(1.861\) square diameters.
+
+\Part{A first evening.} Tie a string around six equal coins on a table: five around one give \(\pi + 4 + \sqrt{3} \approx 8.874\), beating the ring of six and the triangle (both \(\pi + 6\)); can any shift beat \(4 + \sqrt{3}\)? Then run \texttt{08\_canes.py} to check \(n = 37, 61, 91, 127, 169\), or relax the 127-cane bundle off the lattice to see whether any non-lattice packing beats \(\pi + 25 + 6\sqrt{3}\).
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex (minimum-perimeter convex hull of disks/circles; works citing Sch\"urmann 2002 and Ayala Hoffmann--Henry Vilaxa 2026), arXiv (including 2026 preprints), and live web search. \emph{Read:} Ayala Hoffmann--Henry Vilaxa (2026), Folkman--Graham (1969), Oler (1961, \emph{Canad.\ Math.\ Bull.}). \emph{Not read in full:} Groemer (1960), Oler (1961, \emph{Acta Math.}), Wegner (1986), Sch\"urmann (2002), Kallrath et al.\ (2021). \href{https://github.com/KokunoYumeto/chinese-mathematical-classics}{Our edition of Qin Jiushao, \emph{Mathematical Treatise in Nine Sections}}, vol.~9, part~1, prob.~74 (60.9--60.12).\par
+\textbf{Solved it, or know who did?} Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

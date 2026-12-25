@@ -1,0 +1,94 @@
+% question 5 of the booklet
+% Question 09: Gauss (1801, Disquisitiones arithmeticae, Art. 306 VIII) — irregular negative determinants
+\LeftPage{ad rationem constantem appropinquare}{to approach a constant ratio}{Carl Friedrich Gauss, at the close of the fifth section of the \emph{Disquisitiones arithmeticae} (Leipzig 1801), article~306 (\href{https://github.com/KokunoYumeto/gauss-collected-works}{our edition of Gauss, \emph{Werke} I}, pp.~372--374), where he investigates the finite abelian group formed by the classes in the principal genus of binary quadratic forms and discovers that it need not be cyclic.}
+
+\who{Gauss, 1801. Article 306, paragraphs VI--VII: regular and irregular determinants}
+\begin{Speak}{latin}
+Quamquam vero tum analogia cum Sect.~III, tum inductio circa plures quam 200 determinantes negativos, longeque adhuc plures positivos non-quadratos instituta maximam probabilitatem afferre videantur, illam suppositionem pro \emph{omnibus} determinantibus locum habere: talis conclusio nihilominus falsa foret, et per tabulae classificationum continuationem refelleretur. Liceat, brevitatis caussa, eos determinantes, pro quibus totum genus principale unicae periodo includi potest, \emph{regulares} vocare, reliquos vero, pro quibus hoc fieri nequit, \emph{irregulares}. \om{} Quotiens e divisione numeri \(n\) per multitudinem classium in periodo maxima, qui pro determinantibus regularibus est 1, pro irregularibus semper fit integer maior quam 1, et pro his imprimis commodus est ad diversas irregularitatis species exprimendas; quamobrem \emph{exponens irregularitatis} dici poterit.
+\switchcolumn
+\selectlanguage{english}
+The analogy with Section~III, together with examination of more than 200 negative determinants and far more positive nonsquare ones, may seem to make it highly probable that this assumption holds for \emph{all} determinants. Yet that conclusion would be false, and extending the table of classifications would refute it. For brevity, let us call determinants for which the whole principal genus can be included in a single period \emph{regular}, and the others, for which this is impossible, \emph{irregular}. \om{} The quotient of \(n\) by the number of classes in the largest period is 1 for regular determinants, but for irregular ones is always an integer greater than 1. For the latter it is particularly convenient for expressing the different kinds of irregularity, and may therefore be called the \emph{irregularity exponent}.
+\end{Speak}
+
+\who{Article 306, paragraph VIII: the tables and the constant ratio}
+\begin{Speak}{latin}
+Hactenus regula generalis non habetur, per quam determinantes regulares ab irregularibus a priori distingui possent, praesertim quum inter posteriores numeri tum primi tum compositi reperiantur; \om{} Pro dett.\ negg., irregulares continuo frequentiores evadunt, quo maiores fiunt determinantes; \emph{e.\,g.} in tota milliade prima tredecim irregulares reperiuntur, (signo negativo omisso) 576, 580, 820, 884, 900, quorum exp.\ irr.\ est 2, atque 243, 307, 339, 459, 675, 755, 891, 974, quorum exp.\ irr.\ 3; in milliade secunda reperti sunt 13, quorum exp.\ irr.\ 2, atque 15, quorum exp.\ irr.\ 3; in milliade decima 31 cum exp.\ irr.\ 2 atque 32 cum exp.\ irr.\ 3. Num determinantes cum exp.\ irr.\ maiori quam 3 infra \(-10000\) occurrant, decidere nondum licet; ultra hunc limitem exponentes quicunque dati provenire possunt. \textbf{Frequentiam determinantium negativorum irregularium ad frequentiam regularium continuo magis, dett.\ crescentibus, ad rationem constantem appropinquare valde probabile est, cuius determinatio geometrarum sagacitate magnopere digna foret.}
+\switchcolumn
+\selectlanguage{english}
+So far there is no general rule for distinguishing regular from irregular determinants in advance, especially since the latter include both primes and composite numbers. \om{} Among negative determinants, irregular ones grow steadily more frequent as the determinants grow. \emph{For example}, in the whole first thousand there are thirteen irregular ones: omitting the negative sign, 576, 580, 820, 884, 900, whose irregularity exponent is 2, and 243, 307, 339, 459, 675, 755, 891, 974, whose irregularity exponent is 3. In the second thousand we have found 13 with exponent 2 and 15 with exponent 3; in the tenth thousand, 31 with exponent 2 and 32 with exponent 3. We cannot yet decide whether determinants with irregularity exponent greater than 3 occur below \(-10000\). Beyond this limit any given exponent can occur. \textbf{It is highly probable that, as the determinants grow, the frequency of irregular negative determinants relative to regular ones approaches a constant ratio ever more closely. Determining that ratio would be very worthy of mathematicians' ingenuity.}
+\end{Speak}
+{\footnotesize Gauss's hand-computed table (continuous to \(-3000\) plus the tenth thousand, art.~303) actually missed five irregular determinants below 1\,000: 468 and 544 (exponent~2) and 547, 931, 972 (exponent~3), as well as seven in the second thousand and four in the tenth; eight with exponent \(>3\) occur between \(-3000\) and \(-9000\), starting at \(-3299\) (exponent~9).\par}
+
+\begin{Words}
+\emph{forma} \((a,b,c)\): \(axx + 2bxy + cyy\) of \emph{determinans} \(bb - ac\) (artt.~153--154); for a negative determinant \(-D\), Gauss restricts to properly primitive positive-definite classes (\(\gcd(a,2b,c)=1\), \(a>0\), art.~226).\enskip
+\emph{genus principale} (`principal genus'): the subgroup of classes obtained by duplicating (squaring) a class, of size \(n\) (artt.~247, 286, 305).\enskip
+\emph{periodus} \(\mathfrak{C}\) of a class \(C\): \foreignlanguage{latin}{`Complexum classium \(K, C, 2C\dots(m-1)C\)'} where \(mC = K\) is the first multiple equal to the principal class \(K\), i.e.\ the cyclic subgroup \(\langle C\rangle\) of order \(m \mid n\) (artt.~305, 306~I--II).\enskip
+\emph{regularis} / \emph{irregularis}: whether a single period exhausts the whole principal genus (\(m=n\)) or not (art.~306~VI).\enskip
+\emph{exponens irregularitatis}: \(n / m_{\max}\), the size of the principal genus divided by its largest period length (art.~306~VII).
+\end{Words}
+
+\vspace{-2pt}
+\begin{center}
+\includegraphics[width=0.78\linewidth]{q05_gauss_irregular_strip.png}\par\vspace{1pt}
+{\scriptsize Gauss, \emph{Werke} I (G\"ottingen), p.~374 (art.~306~VIII). Scan: Internet Archive.}
+\end{center}
+
+\RightPage{What fraction of negative determinants are irregular?}
+
+\begin{Question}
+For an integer \(D > 0\), let \(\mathrm{Cl}(-4D)\) be the class group of properly primitive positive-definite forms \(ax^2 + 2bxy + cy^2\) of determinant \(-D\) (discriminant \(-4D\)), with principal genus \(G_0(-D) = \mathrm{Cl}(-4D)^2\). Call \(-D\) \emph{irregular} if \(G_0(-D)\) is non-cyclic, with exponent \(e(-D) = |G_0(-D)| / \exp(G_0(-D)) > 1\). Write \(I(X) = \#\{1 \le D \le X : e(-D) > 1\}\) for Gauss's all-\(D\) count, and \(I_{\mathrm{fund}}(X)\) over fundamental negative discriminants \(-X \le \Delta < 0\) (maximal orders \(\mathcal{O}_K\)). Let \(\eta_\infty(p) = \prod_{k=1}^\infty (1 - p^{-k})\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Gauss's ratio (all negative determinants):} Does \(\lim_{X\to\infty} I(X)/X\) exist, and what is its value?
+\item \textbf{Odd-part irregularity (Cohen--Lenstra 1984):} Among fundamental negative discriminants \(\Delta < 0\), does the share with non-cyclic odd class group \(\mathrm{Cl}(\Delta)_{\mathrm{odd}}\) tend to \(1 - \prod_{p \ge 3} \eta_\infty(p)(1 + p/(p-1)^2) \approx 2.2425\,\%\) (of which \(p=3\) gives \(1.9779\,\%\))? Even existence of this limit (or of the \(3\)-part limit alone) is open.
+\item \textbf{Combined fundamental density:} Alongside the proved \(2\)-part density \(1 - 3\eta_\infty(2) \approx 13.3636\,\%\), does \(I_{\mathrm{fund}}(X)/\#\{\Delta\}\) converge to \(1 - \prod_{p\ge 2}\eta_\infty(p)(1 + p/(p-1)^2) \approx 15.3064\,\%\) (irregular/regular ratio \(\approx 0.1807\))?
+\end{enumerate}
+\end{Question}
+
+\Part{From his words to ours.} Gauss's principal genus \(G_0(-D) = \mathrm{Cl}(\mathbf{Z}[\sqrt{-D}])^2\) is cyclic iff its \(2\)-part is cyclic (\(4\)-rank \(r_4 \le 1\), where \(r_4 = \dim_{\mathbf{F}_2}(G_0/G_0^2)\)) and its odd part \(\mathrm{Cl}(-4D)_{\mathrm{odd}}\) is cyclic. Gauss averages over \emph{all} \(D \ge 1\): \(39.2\,\%\) are non-squarefree (\(D = f^2 D_0\)), and squarefree \(D \equiv 3 \pmod 8\) (\(D > 3\)) still have conductor~\(2\) in \(\mathcal{O}_K\), placing a \(\mathbf{Z}/3\mathbf{Z}\) kernel in \(\mathrm{Cl}(-4D) \twoheadrightarrow \mathrm{Cl}(-D)\). Thus 17 of the 18 irregular determinants below 1\,000 come from non-maximal orders (only \(-974\), \(\Delta = -3896\), is fundamental), pushing Gauss's all-\(D\) limit above \(15.31\,\%\) while leaving existence equally tied to the open odd-part problem.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1862--1976: A.~Cayley (1862), J.~Perott (1888), L.\,I.~Hewes, and T.~Gosset extended Gauss's tables and corrected his five omissions below 1\,000 (468, 544, 547, 931, 972); D.\,A.~Buell (1976, \emph{Math.\ Comp.} 30, \href{https://doi.org/10.1090/S0025-5718-1976-0404205-X}{doi:10.1090/\allowbreak S0025-5718-1976-0404205-X}) tabulated class groups up to \(4\cdot 10^6\).
+\item 1971: H.~Davenport and H.~Heilbronn (\emph{Proc.\ R.\ Soc.\ A} 322, \href{https://doi.org/10.1098/rspa.1971.0075}{doi:10.1098/\allowbreak rspa.1971.0075}) proved the \(3\)-torsion average \(\mathbf{E}[\#\mathrm{Cl}(\Delta)[3]] = 2\) for fundamental \(\Delta < 0\) (giving only a Markov bound \(\le 1/8\) on non-cyclic \(3\)-parts).
+\item 1984: H.~Cohen and H.\,W.~Lenstra, Jr.\ (\emph{LNM} 1068, \href{https://doi.org/10.1007/BFb0099440}{doi:10.1007/\allowbreak BFb0099440}) gave the random-group heuristics (weight \(1/|\mathrm{Aut}(G)|\)), predicting \(2.2425\,\%\) odd irregularity; F.~Gerth~III (\emph{Invent.\ Math.} 77, \href{https://doi.org/10.1007/BF01388835}{doi:10.1007/\allowbreak BF01388835}; 1987) extended them to \(4\)-ranks.
+\item 2007: \'E.~Fouvry and J.~Kl\"uners (\emph{Invent.\ Math.} 167, pp.~455--513, \href{https://doi.org/10.1007/s00222-006-0021-2}{doi:10.1007/\allowbreak s00222-006-0021-2}) proved all moments of \(2^{r_4}\) and the limiting law \(\Pr(r_4 = k) = 2^{-k^2}\eta_\infty(2)/\prod_{j=1}^k(1-2^{-j})^2\), settling even irregularity at \(1 - 3\eta_\infty(2) \approx 13.3636\,\%\) for fundamental \(\Delta < 0\).
+\item 2017--2022: A.~Smith (\href{https://arxiv.org/abs/1702.02325}{arXiv:1702.02325}; \href{https://arxiv.org/abs/2207.05674}{arXiv:2207.05674}) proved the full \(2^\infty\)-class-group distribution for imaginary quadratic fields, fixing the limiting density of every \(2\)-power irregularity exponent.
+\item December 2026: C.~Pagano (3~Dec, with Google DeepMind's Superhuman Reasoning team, \href{https://github.com/google-deepmind/superhuman}{github.com/google-deepmind/\allowbreak superhuman}) proved \(\mathbf{E}[\#\mathrm{Cl}(\Delta)[5]] = 2\) and an \(O(X)\) bound on the \(3\)-torsion second moment in Lean. On 16~December 2026, M.~Bhargava (\href{https://hexagonmath.org/2612.02815}{hexagon:2612.02815}) proved the exact second moment \(\mathbf{E}[\#\mathrm{Cl}(\Delta)[3]^2] = 6\) for imaginary quadratic fields (tightening the Markov bound on \(r_3 \ge 2\) to \(\le 1/48 \approx 2.083\,\%\)); odd-part non-cyclicity density remains open.
+\end{itemize}
+
+\Part{Why it is hard.} For \(p=2\), genus theory gives an explicit \(2\)-torsion basis from the prime divisors of \(\Delta\), turning \(4\)-ranks into bilinear R\'edei sums; no such handle exists for odd primes. Even exact moments \(\mathbf{E}[3^{r_3}] = 2\) and \(\mathbf{E}[3^{2r_3}] = 6\) yield \(\mathbf{E}[(3^{r_3}-1)(3^{r_3}-3)] = 1\) and \(\Pr(r_3\ge 2)\le 1/48\), yet still cannot force a positive lower density: putting mass \(p_m = ((3^m-1)(3^m-3))^{-1}\) at large \(r_3 = m\) matches both moments with \(p_m \to 0\). Worse, \(r_4 \le \omega(\Delta) \sim \log\log|\Delta|\) converges glacially: up to \(20\,000\), even irregularity among fundamental discriminants reaches only \(0.86\,\%\) against its proved \(13.36\,\%\) limit.
+
+\vspace{2pt}
+\begin{minipage}[t]{0.49\textwidth}\raggedright
+\textbf{Our own count} (all negative determinants \(-D\), \(1 \le D \le X\); exact in 2\,s via \texttt{09\_irregular\_density.py})\par\vspace{2pt}
+\footnotesize
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+\(X\) & irreg & share & \(2\mid e\) & odd\,pt & \(e>3\)\\\midrule
+1\,000 & 18 & 1.80\,\% & 7 & 11 & 0\\
+2\,000 & 53 & 2.65\,\% & 25 & 28 & 0\\
+5\,000 & 199 & 3.98\,\% & 101 & 98 & 3\\
+10\,000 & 530 & 5.30\,\% & 269 & 261 & 8\\
+20\,000 & 1\,230 & 6.15\,\% & 645 & 588 & 37\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize Three \(e=6\) determinants appear in both \(2\mid e\) and odd\,pt at \(20\,000\). Fundamental \(-\Delta \le 20\,000\) (6\,079 fields): 77 irreg (1.27\,\%; 52 even, 25 odd), starting at \(-2379\) (even) and \(-3299\) (odd).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}\raggedright
+\textbf{A first evening:} compute the exact Fouvry--Kl\"uners and Cohen--Lenstra limits in 7 lines of Python (full verifier to \(D = 20\,000\): \texttt{09\_irregular\_density.py}).\par\vspace{2pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+import math
+eta=lambda p:math.prod(1-p**-k for k in range(1,60))
+P = [p for p in range(3, 2000)
+     if all(p%d for d in range(2, math.isqrt(p)+1))]
+p2 = 1 - 3 * eta(2)                       # 13.3636%
+po = 1 - math.prod(eta(p)*(1+p/(p-1)**2) for p in P)
+print(f"{p2:.4%}, {po:.4%}, {1-(1-p2)*(1-po):.4%}")
+\end{verbatim}
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex (newest first: ``irregular determinants'' quadratic forms, irregular negative determinants Gauss, class group non-cyclic negative discriminant density); CrossRef and arXiv checks of Fouvry--Kl\"uners (2007), Smith (2017/2022), Cohen--Lenstra (1984), Gerth (1984), Davenport--Heilbronn (1971), Buell (1976); Dec 2026 releases (C.~Pagano's 5-torsion first moment; M.~Bhargava's 16~Dec 2026 exact 3-torsion second moment \href{https://hexagonmath.org/2612.02815}{hexagon:2612.02815}, leaving odd-part density open); Left to Solve. \emph{Read:} Gauss \emph{Werke} I art.~306 (TeX and scan), abstracts/metadata of cited works. \emph{Not read in full:} Fouvry--Kl\"uners, Smith, Cohen--Lenstra, Pagano, Bhargava PDFs.
+
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}}

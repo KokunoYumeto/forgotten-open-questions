@@ -1,0 +1,135 @@
+% question 17 of the booklet
+% Question 11: Frobenius (1910c, § 16, pp. 843–844) on Mirimanoff (1905) — finite polylogarithms at n >= 4
+\providecommand{\fpl}{\text{\pounds}}
+\LeftPage{leider noch nicht gelungen ist}{unfortunately no one has yet succeeded}{Ferdinand Georg Frobenius, professor in Berlin, in \emph{\"Uber die Bernoullischen Zahlen und die Eulerschen Polynome} (`On the Bernoulli numbers and the Euler polynomials'), communicated on 14 July 1910 to the \emph{Sitzungsberichte der K\"oniglich Preu\ss ischen Akademie der Wissenschaften zu Berlin} (1910, pp.~809--847; \href{https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius}{our edition of Frobenius}, \S\,16, pp.~843--844), reporting on three modulo-\(p\) congruences derived by Dimitry Mirimanoff (\emph{Crelle's Journal} 128, 1905, p.~59) in his work on Kummer's criteria for the first case of Fermat's Last Theorem.}
+
+\who{Frobenius, 1910 (\S\,16, p.~843): Eulerian polynomials modulo a prime \(p\)}
+\begin{Speak}{ngerman}
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+\om{} Ist aber \(n<p\), so ist nach (11.) \S\,9
+\((1-x)^{p-1-n} x R_n(x) \equiv D^n_{l(x)} \frac{1-x^p}{1-x}\),
+weil die Abteilungen von \((1-x)^p \equiv 1-x^p\) kongruent \(0\) sind. Folglich ist
+\[(1-x)^{p-1-n} R_n(x) \equiv \sum_{r=1}^{p-1} r^n x^{r-1} \text{ (mod.\ }p\text{)},\;(0<n<p) \tag{1.}\]
+und speziell \((1-x)\,R_{p-2}(x) \equiv 1+\frac{1}{2}x+\cdots+\frac{1}{p-1}x^{p-2}\). \om{}
+so ist folglich
+\[R_{p-1-n}(1-x)-\tfrac{1}{n!}(x-1)^{n-1} R_{p-2}(x)^n \text{ (mod.\ }p\text{)} \tag{3.}\]
+durch \(x^{p-n}\) teilbar, und der Koeffizient von \(x^{p-n}\) ist, falls \(n>1\) ist, \(-\frac{1}{n}h^n\).
+\switchcolumn
+\selectlanguage{english}
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+\om{} But if \(n<p\), then by (11.) \S\,9
+\((1-x)^{p-1-n} x R_n(x) \equiv D^n_{l(x)} \frac{1-x^p}{1-x}\),
+because the derivatives of \((1-x)^p \equiv 1-x^p\) are congruent to \(0\). Consequently
+\[(1-x)^{p-1-n} R_n(x) \equiv \sum_{r=1}^{p-1} r^n x^{r-1} \text{ (mod.\ }p\text{)},\;(0<n<p) \tag{1.}\]
+and in particular \((1-x)\,R_{p-2}(x) \equiv 1+\frac{1}{2}x+\cdots+\frac{1}{p-1}x^{p-2}\). \om{}
+it follows that
+\[R_{p-1-n}(1-x)-\tfrac{1}{n!}(x-1)^{n-1} R_{p-2}(x)^n \text{ (mod.\ }p\text{)} \tag{3.}\]
+is divisible by \(x^{p-n}\), and the coefficient of \(x^{p-n}\) is, if \(n>1\), \(\frac{1}{n}(-h)^{p-n}\).
+\end{Speak}
+
+\who{Mirimanoff's three formulas (\S\,16, pp.~843--844)}
+\begin{Speak}{ngerman}
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+Daraus hat Hr.~\textsc{Mirimanoff} (\emph{Crelles Journ.\ Bd.~128, S.~59}) drei merkw\"urdige Formeln abgeleitet, \textbf{die fortzusetzen oder zu verallgemeinern leider noch nicht gelungen ist}. F\"ur \(n = 1\) ergibt sich
+\[R_{p-2}(1-x) \equiv R_{p-2}(x). \tag{4.}\]
+Ersetzt man f\"ur \(n = 2\) noch \(x\) durch \(1-x\), so erh\"alt man durch Kombination der neuen Formel mit der urspr\"unglichen
+\[x^{p-1} R_{p-3}(x)+(1-x)^{p-1} R_{p-3}(1-x) \equiv -\tfrac{1}{2} R_{p-2}(x)^2, \tag{5.}\]
+weil die Differenz durch \(x^{p-2}(1-x)^{p-2}\) teilbar ist. Das letztere gilt auch f\"ur \(n>2\). Ersetzt man dann f\"ur \(n = 3\) auch noch \(x\) durch \(1-\frac{1}{x}\), und benutzt die zu Formel (9.) \S\,11 gemachte Bemerkung, so findet man
+\[\begin{aligned}
+&x^{p-2} R_{p-4}(x)+(1-x)^{p-2} R_{p-4}(1-x) \\
+&\quad -x^{p-2}(1-x)^{p-2} x^{p-5} R_{p-4}\!\left(1-\tfrac{1}{x}\right) \\
+&\equiv \tfrac{1}{6} R_{p-2}(x)^3+\tfrac{1}{18} h^{p-3} x^{p-3}(1-x)^{p-3}.
+\end{aligned}\tag{6.}\]
+\switchcolumn
+\selectlanguage{english}
+\setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}
+From this Mr.~\textsc{Mirimanoff} (\emph{Crelle's Journal, vol.~128, p.~59}) derived three remarkable formulas, \textbf{which unfortunately no one has yet succeeded in continuing or generalizing}. For \(n = 1\) we get
+\[R_{p-2}(1-x) \equiv R_{p-2}(x). \tag{4.}\]
+If for \(n = 2\) we also replace \(x\) by \(1-x\), then by combining the new formula with the original one we get
+\[x^{p-1} R_{p-3}(x)+(1-x)^{p-1} R_{p-3}(1-x) \equiv -\tfrac{1}{2} R_{p-2}(x)^2, \tag{5.}\]
+because the difference is divisible by \(x^{p-2}(1-x)^{p-2}\). The latter holds for \(n>2\) too. If then for \(n = 3\) we also replace \(x\) by \(1-\frac{1}{x}\), and use the remark made on formula (9.) \S\,11, we find
+\[\begin{aligned}
+&x^{p-2} R_{p-4}(x)+(1-x)^{p-2} R_{p-4}(1-x) \\
+&\quad -x^{p-2}(1-x)^{p-2} x^{p-5} R_{p-4}\!\left(1-\tfrac{1}{x}\right) \\
+&\equiv \tfrac{1}{6} R_{p-2}(x)^3+\tfrac{1}{3} h^{p-3} x^{p-3}(1-x)^{p-3}.
+\end{aligned}\tag{6.}\]
+\end{Speak}
+{\footnotesize Three misprints in the 1910 original (kept on the left, corrected on the right and in our edition): \emph{Abteilungen} for \emph{Ableitungen} (`derivatives'); \(-\frac{1}{n}h^n\) for \(\frac{1}{n}(-h)^{p-n}\) in the \(x^{p-n}\) coefficient of (3.); and \(\frac{1}{18}h^{p-3}\) for \(\frac{1}{3}h^{p-3}\) in (6.).\par}
+
+\begin{Words}
+\emph{Bernoullische Zahlen} \(h^n\) (\S\,1, pp.~811--812): umbral powers defined from \(S_n(x) = 1^n + \cdots + (x-1)^n\) by \(S'_n(0) = h^n\) and \((h+1)^n = h^n\) (\(n>1\))---the Bernoulli numbers \(B_n\) (\(h^0=1, h^1=-\frac{1}{2}, h^2=\frac{1}{6}, h^3=0, h^4=-\frac{1}{30},\dots\)).\enskip
+\emph{Eulersche Polynome} \(R_n(x)\) (\S\,9, pp.~828--830): defined via \(f(H+1) = x f(H) + f(0)(1-x)\) as \(R_n(x) = (x-1)^n H^n(x)\), with \(\tfrac{xR_n(x)}{(1-x)^{n+1}} = D^n_{l(x)}\tfrac{1}{1-x}\) and \(R_{n+1}(x) = (nx+1)R_n(x)+x(1-x)R'_n(x)\) (\(R_1=1, R_2=1+x, R_3=1+4x+x^2\))---modern \emph{Eulerian polynomials} \(A_n(x)\), not Euler polynomials \(E_n(x)\).\enskip
+\(D_{l(x)}\) (\S\,7, p.~825): \(x\tfrac{d}{dx}\).\enskip
+\emph{Formel (9.) \S\,11} (p.~833): gives the coefficient \(-\tfrac{1}{m}(-h)^m\) of \(x^m\), yielding the \(h^{p-3}\) term in (6.) at \(m=p-n\).
+\end{Words}
+
+\vspace{2pt}
+\begin{center}
+\includegraphics[width=0.76\linewidth]{q17_frobenius_strip.png}\par\vspace{1pt}
+{\scriptsize Frobenius, \emph{Sitzungsberichte der Kgl.\ Preu\ss.\ Akademie der Wissenschaften zu Berlin} (1910), pp.~843--844 (excerpts omitting (5.); showing the printed \(\frac{1}{18}\) in (6.)). Scan: Internet Archive.}
+\end{center}
+
+\RightPage{Which functional equations hold for finite polylogarithms at \(n \ge 4\)?}
+
+\begin{Question}
+For an odd prime \(p\) and \(n \ge 1\), define the \emph{finite \(n\)-th polylogarithm} \(\fpl_n(x) := \sum_{k=1}^{p-1} x^k/k^n \in \mathbf{F}_p[x]\) (studied uniformly across primes in \(\mathcal{A} = \prod_p (\mathbf{Z}/p\mathbf{Z}) \big/ \bigoplus_p (\mathbf{Z}/p\mathbf{Z})\)). By Frobenius's (1.), \((1-x)^n R_{p-1-n}(x) \equiv x^{-1}\fpl_n(x) \pmod p\) (\(1 \le n \le p-2\)). Inversion \(x^p\fpl_n(1/x) \equiv (-1)^n \fpl_n(x)\) holds for all \(n\), while Mirimanoff's (4.)--(6.) become single-variable \(S_3\)-orbit congruences in \(\mathbf{F}_p[x]\) for \(n=1,2,3\):
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1.5pt]
+\item \(n=1\):\enskip \(\fpl_1(1-x) \equiv \fpl_1(x)\);\qquad \(n=2\):\enskip \(x^p\fpl_2(x) + (1-x)^p\fpl_2(1-x) \equiv -\tfrac{1}{2}\fpl_1(x)^2\);
+\item \(n=3\):\enskip \(x^p\fpl_3(x) + (1-x)^p\fpl_3(1-x) + x^{2p}(1-x)^p\fpl_3(1-\tfrac{1}{x}) \equiv \tfrac{1}{6}\fpl_1(x)^3 + \tfrac{1}{3}B_{p-3}\,x^p(1-x)^p\).
+\end{itemize}
+Three questions remain open beyond \(n = 3\):
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=1.5pt]
+\item \textbf{Single-variable \(S_3\)-orbit barrier at \(n \ge 4\):} Our \(\mathbf{F}_p\) rank checks find no \(S_3\)-orbit congruence involving \(\fpl_4\) (even with lower-weight products). Prove no pure single-variable \(S_3\)-orbit congruence exists for \(\fpl_n\) at \(n \ge 4\) beyond inversion, or find one.
+\item \textbf{Multi-variable functional equations at \(n \ge 4\) (Kontsevich's question):} Elbaz-Vincent--Gangl (2002) and Besser (2002) gave a 4-term equation for \(\fpl_1\) and a 22-term equation for \(\fpl_2\) from differentials of \(\mathrm{Li}_2\) and \(\mathrm{Li}_3\). Find explicit multi-variable functional equations for \(\fpl_n\) at \(n \ge 4\), and decide whether all functional equations of \(\fpl_n\) come from classical or \(p\)-adic \(\mathrm{Li}_{n+1}\).
+\item \textbf{Finite multiple polylogarithms:} Sakugawa--Seki (2017) and M.~Ono (2020) continued Mirimanoff's single-variable congruences to every \(n \ge 1\) inside the algebra of \emph{finite multiple polylogarithms} \(\fpl_{k_1,\dots,k_r}(x)\). Do those generalized \(S_3\)-orbit and shuffle relations generate all functional equations at \(n \ge 4\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From his words to ours.} Frobenius's \(R_n(x)\) are Eulerian polynomials \(A_n(x)\) (not modern Euler polynomials \(E_n\)), and \(h^{p-3} = B_{p-3}\). On \(\mathbf{F}_p\setminus\{0,1\}\), \(x^p = x\) and \((1-x)^p = 1-x\). Mirimanoff (1905) evaluated (4.)--(6.) on the six \(S_3\)-orbit ratios \(\{-a/b,\dots\}\) of a first-case Fermat solution \(a^p+b^p+c^p=0\) to extend Kummer's criteria \(B_{p-1-k} R_k(t) \equiv 0 \pmod p\) to \(B_{p-7}\) and \(B_{p-9}\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1905 / 1910--1914: D.~Mirimanoff (\emph{Crelle's Journal} 128, pp.~45--68, p.~59) proved (4.)--(6.); Frobenius (1910c, \S\,16; 1914c, \emph{\"Uber den Fermatschen Satz III}) simplified the proofs without extending them past \(n=3\).
+\item 1995 / 2002: M.~Kontsevich (appendix to Elbaz-Vincent--Gangl) defined \(\fpl_1(x)\), proved its 4-term equation \(\fpl_1(x) - \fpl_1(y) + x\fpl_1(y/x) + (1-x)\fpl_1((1-y)/(1-x)) \equiv 0 \pmod p\), and asked for higher functional equations. P.~Elbaz-Vincent and H.~Gangl (\emph{Compositio Math.} 130, 2002, pp.~161--214, \href{https://arxiv.org/abs/math/0008089}{arXiv:math/0008089}) proved a 22-term equation for \(\fpl_2\) via Cathelineau's infinitesimal polylogarithms; in the companion paper A.~Besser (\emph{Compositio Math.} 130, 2002, pp.~215--223, \href{https://arxiv.org/abs/math/0006051}{arXiv:math/0006051}) tied \(\fpl_n\) to Coleman's \(p\)-adic polylogarithms, transferring classical \(\mathrm{Li}_{n+1}\) functional equations to \(\fpl_n\).
+\item 2017: K.~Sakugawa and S.~Seki (\emph{J.\ Algebra} 469, pp.~323--357, \href{https://arxiv.org/abs/1509.07653}{arXiv:1509.07653}) introduced \emph{finite multiple polylogarithms} (FMPs) and proved single-variable functional equations for every weight \(n \ge 1\) in that larger algebra.
+\item 2020: M.~Ono (\emph{Tohoku Math.\ J.} 72, pp.~149--157, \href{https://doi.org/10.2748/tmj/1585101625}{doi:10.2748/tmj/1585101625}) proved finite analogues of \(\mathrm{Li}_{1,\dots,1}(t) = \frac{1}{n!}\mathrm{Li}_1(t)^n\) with explicit error terms and derived new \(t \leftrightarrow 1-t\) functional equations for Ono--Yamamoto and Sakugawa--Seki FMPs.
+\end{itemize}
+
+\Part{Why it is hard.} Two barriers meet at \(n = 4\). First, (4.)--(6.) mirror the single-variable \(S_3\)-orbit identities for \(\mathrm{Li}_1, \mathrm{Li}_2\) (Euler reflection), and \(\mathrm{Li}_3\) (Landen, with \(\frac{1}{3}B_{p-3}\) in place of \(\zeta(3)\)); classical \(\mathrm{Li}_4\) has no single-variable \(S_3\)-orbit identity beyond inversion, and the table below shows the same collapse for \(\fpl_4\). Second, Besser's transfer maps functional equations of \(\mathrm{Li}_{n+1}\) to \(\fpl_n\), tying \(\fpl_n\) (\(n \ge 4\)) to the open problem of classifying functional equations of classical \(\mathrm{Li}_m\) for \(m \ge 5\).
+
+\vspace{1pt}
+\begin{minipage}[t]{0.47\textwidth}\vspace{0pt}
+\textbf{Our \(\mathbf{F}_p\) rank check} (columns \(x^a\{\fpl_n(x),\fpl_n(1-x),\fpl_n(1-\tfrac{1}{x}),\fpl_1^n,1\}\), \(a\le 3\); last col.\ adds all wt.\ 4 products, \(a\le 2\))\par\vspace{2pt}
+\footnotesize
+\begin{tabular}{@{}rrrr@{}}\toprule
+\(p\) & wt.\ 3 (20) & wt.\ 4 (20) & wt.\ 4+prod (33)\\\midrule
+37 & 19 (null 1) & 20 (null 0) & 33 (null 0)\\
+41 & 19 (null 1) & 20 (null 0) & 33 (null 0)\\
+43 & 19 (null 1) & 20 (null 0) & 33 (null 0)\\
+47 & 19 (null 1) & 20 (null 0) & 33 (null 0)\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize At \(p=53,59\) with \(a\le 3\) (44 cols.), rank is 43/44: the lone nullvector is \(\fpl_1\cdot(6.)\), with zero weight on \(\fpl_4\).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.50\textwidth}\vspace{0pt}
+\textbf{A first evening:} verify (6.) at \(p=7\) (\(B_4 = -\tfrac{1}{30} \equiv 3 \bmod 7\); change \texttt{3} to \texttt{18} to watch the 1910 misprint fail). Script: \texttt{11\_mirimanoff\_polylog.py}.\par\vspace{1pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+L = lambda n,x,p: sum(pow(x,k,p)*pow(k,-n,p)
+                      for k in range(1,p)) % p
+p, B = 7, 3   # B_{p-3} = B_4 = -1/30 = 3 mod 7
+for x in range(2, p):
+    s = ((x - 1) * pow(x, -1, p)) % p
+    lhs = (x*L(3,x,p) + (1-x)*L(3,1-x,p)
+           + x*x*(1-x)*L(3,s,p)) % p
+    rhs = (pow(6,-1,p)*L(1,x,p)**3
+           + pow(3,-1,p)*B*x*(1-x)) % p
+    assert lhs == rhs
+\end{verbatim}
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex (newest first: ``Mirimanoff polynomials finite polylogarithm'', ``finite polylogarithms functional equations'', ``Eulerian polynomials Mirimanoff congruences''), surfacing Sakugawa--Seki (2017/2020), M.~Ono (2020), and T.~Leinster (2021); arXiv/web checks on Mirimanoff (1905), Elbaz-Vincent--Gangl (2002), Besser (2002), Sakugawa--Seki (2017), M.~Ono (2020); Frobenius 1914c; 2026 number-theory releases; Left to Solve. No resolution of items 1--3 found. \emph{Read:} Frobenius 1910c \S\S\,1, 7, 9, 11, 16 (scan and edition), 1914c intro/\S\,1; abstracts of Elbaz-Vincent--Gangl, Besser, Sakugawa--Seki, M.~Ono. \emph{Not read in full:} PDFs of Mirimanoff (1905), Elbaz-Vincent--Gangl, Besser, Sakugawa--Seki, M.~Ono.
+
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}}

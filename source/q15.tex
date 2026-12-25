@@ -1,0 +1,110 @@
+% question 15 of the booklet
+% Question 05: Landau 1909, section 65, the constant U. Written by Claude Opus 5.6 (Anthropic) at effort high, 24 December 2026.
+% The quotations are copied from the source of our edition (original.tex and english.tex, pp. 251-253 and 891 of the print).
+\LeftPage{Die Antwort kenne ich nicht}{I do not know the answer}{Edmund Landau in his \emph{Handbuch der Lehre von der Verteilung der Primzahlen} (Leipzig 1909), \S~65. He has just proved the prime number theorem with an error term, and wants the best that his method can give. It starts from the inequality \(3+4\cos\varphi+\cos2\varphi\ge0\); another cosine polynomial that is never negative might serve him better.}
+
+\who{Page 251. The question, and a first answer}
+\begin{Speak}{ngerman}
+Es entsteht nun die Frage, welches hier für alle \(n\) das günstigste \(\beta\) ist, d.\,h.\ welches die untere Grenze \(U\) von
+\[\frac{a_0+a_1+a_2+\cdots+a_n}{a_1-a_0}\]
+mit den Nebenbedingungen
+\[\begin{gathered}a_0+a_1\cos\varphi+\cdots+a_n\cos n\varphi\geq0,\\ 0<a_0<a_1,\ a_2\geq0,\ \cdots,\ a_n\geq0\end{gathered}\]
+ist, wo \(n\) nicht gegeben ist, sondern irgend einen positiv-ganzzahligen Wert bedeuten kann. Die Antwort kenne ich nicht, bin aber imstande, das obige Ergebnis \(U\leq7\) schon durch Angabe einer kubischen Funktion zu \(U\leq6\) zu verschärfen: Für
+\[n=3,\ a_0=5,\ a_1=8,\ a_2=4,\ a_3=1\]
+ist
+\[\begin{aligned}g(\varphi)&=5+8\cos\varphi+4\cos2\varphi+\cos3\varphi\\ &=5+8\cos\varphi+4(2\cos^2\varphi-1)+(4\cos^3\varphi-3\cos\varphi)\\ &=1+5\cos\varphi+8\cos^2\varphi+4\cos^3\varphi\\ &=1+5x+8x^2+4x^3\\ &=(1+x)(1+4x+4x^2)\\ &=(1+x)(1+2x)^2\geq0\end{aligned}\]
+für \(-1\leq x\leq1\), d.\,h.\ für alle reellen \(\varphi\). Ferner ist \(\frac{a_0+a_1+a_2+a_3}{a_1-a_0}=\frac{18}3=6\) \om.
+\switchcolumn
+\selectlanguage{english}
+The question now is what the most favorable \(\beta\) is over all \(n\), that is, what the greatest lower bound \(U\) of
+\[\frac{a_0+a_1+a_2+\cdots+a_n}{a_1-a_0}\]
+is subject to the constraints
+\[\begin{gathered}a_0+a_1\cos\varphi+\cdots+a_n\cos n\varphi\geq0,\\ 0<a_0<a_1,\ a_2\geq0,\ \cdots,\ a_n\geq0,\end{gathered}\]
+where \(n\) is not given but may take any positive integral value. I do not know the answer, but I can sharpen the result \(U\leq7\) above to \(U\leq6\) just by giving a cubic function: for
+\[n=3,\ a_0=5,\ a_1=8,\ a_2=4,\ a_3=1\]
+we have
+\[\begin{aligned}g(\varphi)&=5+8\cos\varphi+4\cos2\varphi+\cos3\varphi\\ &=5+8\cos\varphi+4(2\cos^2\varphi-1)+(4\cos^3\varphi-3\cos\varphi)\\ &=1+5\cos\varphi+8\cos^2\varphi+4\cos^3\varphi\\ &=1+5x+8x^2+4x^3\\ &=(1+x)(1+4x+4x^2)\\ &=(1+x)(1+2x)^2\geq0\end{aligned}\]
+for \(-1\leq x\leq1\), that is, for all real \(\varphi\). Furthermore, \(\frac{a_0+a_1+a_2+a_3}{a_1-a_0}=\frac{18}3=6\) \om.
+\end{Speak}
+
+\who{Pages 252 and 253. A bound from below}
+\begin{Speak}{ngerman}
+Es ist wichtig, festzustellen, daß \(U\geq5\) ist. Dies geschieht folgendermaßen. Es ist beständig \(3-4\cos\varphi+\cos2\varphi=\om=2(1-\cos\varphi)^2\geq0\), also bei jedem \(g(\varphi)\), welches die obigen Bedingungen erfüllt,
+\[\begin{aligned}0&\leq\int\limits_{-\pi}^{\pi}g(\varphi)(3-4\cos\varphi+\cos2\varphi)d\varphi=\om\\ &=a_0\cdot6\pi-a_1\cdot4\pi+a_2\cdot\pi,\end{aligned}\]
+\[a_2\geq4a_1-6a_0,\quad a_0+a_1+a_2\geq5a_1-5a_0\ \om\]
+\switchcolumn
+\selectlanguage{english}
+It is important to establish that \(U\geq5\). This is done as follows. We always have \(3-4\cos\varphi+\cos2\varphi=\om=2(1-\cos\varphi)^2\geq0\), so for any \(g(\varphi)\) satisfying the conditions above,
+\[\begin{aligned}0&\leq\int\limits_{-\pi}^{\pi}g(\varphi)(3-4\cos\varphi+\cos2\varphi)d\varphi=\om\\ &=a_0\cdot6\pi-a_1\cdot4\pi+a_2\cdot\pi,\end{aligned}\]
+\[a_2\geq4a_1-6a_0,\quad a_0+a_1+a_2\geq5a_1-5a_0\ \om\]
+\end{Speak}
+
+\who{Page 891. Notes added at the end of the book}
+\begin{Speak}{ngerman}
+Nachdem ich a.\,a.\,O.\ das arithmetische Problem auf das Problem der Diskussion von \(U\) zurückgeführt und wie im Text \(5{,}224<U\leq6\) bewiesen hatte, untersuchte mein Freund I.~Schur die obere Abschätzung der Konstante \(U\) genauer \om. Ganz kürzlich beschäftigte sich Herr O.~Toeplitz erfolgreich mit der Verbesserung der Abschätzung von \(U\) nach unten \om.
+\switchcolumn
+\selectlanguage{english}
+After I had reduced the arithmetical problem in the papers just cited to that of investigating \(U\) and proved \(5.224<U\leq6\) as in the text, my friend I.~Schur examined the upper estimate for the constant \(U\) more closely \om. Quite recently Mr.~O.~Toeplitz took up the problem of improving the lower estimate for \(U\), with success \om.
+\end{Speak}
+{\footnotesize Schur found \(U<5.916\) with a polynomial of degree 7, Toeplitz \(U>5.49\).\par}
+
+\begin{Words}
+\emph{untere Grenze}: the greatest lower bound, the infimum. Whether it is reached is left open by the word.\enskip
+\(x\) is \(\cos\varphi\).\enskip
+\(\beta\): the exponent in \(\left|\frac{\zeta'(s)}{\zeta(s)}\right|<b\log^At\) for \(s=\sigma+ti\), \(t\ge3\), \(\sigma\ge1-\frac1{c\log^\beta t}\) (p.~244). An admissible \(g\) gives \(\beta=\frac{g(0)}{a_1-a_0}+1\), and then the number \(\pi(x)\) of primes up to \(x\) is \(\int_2^x\frac{du}{\log u}\) with an error of the order of \(xe^{-\sqrt[\gamma]{\log x}}\), for every \(\gamma>\beta+1\).
+\end{Words}
+
+\RightPage{How small can \(g(0)\) be, if \(g\ge0\) and \(a_1=a_0+1\)?}
+\begin{Question}
+Call a cosine polynomial \(g(\varphi)=a_0+a_1\cos\varphi+\dots+a_n\cos n\varphi\) \emph{admissible} if \(g(\varphi)\ge0\) for all real \(\varphi\), if \(0<a_0<a_1\), and if \(a_2,\dots,a_n\ge0\). Let
+\[U_n=\min\frac{g(0)}{a_1-a_0}\ \text{ over the admissible \(g\) of degree at most \(n\)},\qquad U=\inf_n U_n .\]
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Landau's question.} What is \(U\)? Its first digits are \(5.89760\) (see below); a formula, or a description by a finite system of equations, is not known to us.
+\item \textbf{The extremal series.} Some continuous \(g=\sum_{k\ge0}a_k\cos k\varphi\), with infinitely many terms, has \(g(0)=U\,(a_1-a_0)\). Is it unique up to a factor? Which of its coefficients are zero?
+\item \textbf{The pauses.} It is known that \(U_3=U_4=U_5\) and \(U_7=U_8=U_9\). In our computation, \(U_n<U_{n-1}\) holds up to \(n=12\) for \(n=3,6,7,10\) only, and from \(n=13\) to 53 exactly when \(n\) ends in 0, 3, 4, 6 or 7; at \(n=54\) this rule breaks. For which \(n\) does the degree help? Does \(U_n=U_{n-1}\) hold infinitely often?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} The \emph{untere Grenze} is the infimum, and \(a_0+\dots+a_n=g(0)\). A polynomial \(g\ge0\) with \(a_k\ge0\) is both nonnegative and positive definite. Landau's use for \(U\) is past: Part Four of his book reaches a better error term by another route, and in November 2026 the Riemann hypothesis was proved (L.~Alp\"oge with Claude, checked in Lean). The question about polynomials stays as it was.
+
+\Part{What has happened since.} L.~Tschakaloff (1923, in Bulgarian, and 1940) found \(U_2=7\), \(U_3=U_4=U_5=6\), \(U_6=5.92983\ldots\), \(U_7=U_8=U_9=5.90529\ldots\) Landau came back to the question in 1933 with a proof of \(U_5\ge6\) in three lines (\href{https://www.numdam.org/item/ASNSP_1933_2_2_2_209_0/}{Annali di Pisa (2) 2, 209--210}). From below, B.\,L. van der Waerden (1949) proved \(U\ge5.8642\), and V.\,V. Arestov and V.\,P. Kondrat'ev (1990) \(U>5.8726\), the best printed bound we found. Sz.\,Gy. R\'ev\'esz (Serdica Math.~J.\ 33, 2007, 125--162; \href{https://users.renyi.hu/~revesz/PNTandLEPlong.pdf}{longer notes}) tells the history, explains why the infimum is reached by a continuous function, and asks further questions. M.~Kim (\href{https://hexagonmath.org/abs/2611.01128}{hexagon:2611.01128}, November 2026, written with AI, main theorem checked in Lean) shows: for given \(a_0,a_1\) with \(a_1/a_0>4/3\) no polynomial has the least \(g(0)\). If \(a_1/a_0\le4/3\), the quotient is at least \(\frac{a_1+a_0}{a_1-a_0}\ge7\). So no polynomial reaches \(U\). A sister of \(U\), the infimum \(V\) of \((a_1+\dots+a_n)/(\sqrt{a_1}-\sqrt{a_0})^2\), which lies between \(34.468\) and \(34.489\), has had more attention, because it enters explicit zero-free regions.
+
+\Part{Why it is hard.} Landau's three lines test \(g\) at two angles: \(0\le3g(\pi)+4g(\tfrac{2\pi}3)=7a_0-5a_1+a_2+a_3+a_4-5a_5\), so \(g(0)\ge6(a_1-a_0)\) up to degree 5. For all degrees at once, no finite set of angles will do. By Dirichlet's approximation theorem some large \(k\) makes all the \(\cos k\varphi_j\) nearly 1, and \(a_k\) spoils the estimate unless the weights add up to at most 1; then only \(U\ge2\) comes out. One needs a density on the whole circle, like Landau's \(3-4\cos\varphi+\cos2\varphi\) on the left, which gives \(U\ge5\). We know of no guess for the best one.
+
+\Part{A first evening.} Both sides are linear programs. This gives \texttt{upper(3)[0]} \(=6\), \texttt{upper(7)[0]} \(=5.90529\) and \texttt{lower(60)} \(=5.89627\), which is already better than the printed bound:
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=0pt,bottom=0pt]
+\scriptsize
+\begin{verbatim}
+import numpy as np
+from scipy.optimize import linprog
+def upper(n, M=4000):   # best g of degree n, tested at M+1 angles: the quotient, and a_0, ..., a_n
+    t = np.linspace(0, np.pi, M + 1); C = np.cos(np.outer(t, np.arange(n + 1)))
+    r = linprog(np.ones(n + 1), -C, 0*t, [[-1, 1] + [0]*(n - 1)], [1]); return r.fun, r.x
+def lower(N):           # best density that is linear between N nodes: a bound for every degree
+    k = np.arange(N); m = (np.sinc(k/N)**2)[:, None]*np.cos(2*np.pi/N*np.outer(k, np.arange(N//2 + 1)))
+    return 1 - linprog(m[1], np.vstack([m[0] + m[1], m[2:]]), [2] + [1]*(N - 2)).fun
+\end{verbatim}
+\end{tcolorbox}
+With degree 200, 960 nodes and a check of the rounding we get \(5.897605<U<5.897607\) (our program \texttt{05\_landau\_U.py}, with the proof that it needs). Print the \(a_k\) for \(n=50\): many are zero. When the last one is zero, we have a pause of question 3.
+
+\vspace{2pt}
+\begin{minipage}{0.545\textwidth}\centering
+\input{q15_curves}\par
+{\scriptsize \(g(\varphi)\) for \(0\le\varphi\le180^\circ\), scaled so that \(a_1-a_0=1\): the height at 0 is Landau's quotient. Dotted: his \(17+24\cos\varphi+8\cos2\varphi\), the best of degree 2. Dashed: his cubic. Red: the best of degree 50. The small picture enlarges the end.\par}
+\end{minipage}\hfill
+\begin{minipage}{0.435\textwidth}\footnotesize\centering
+\begin{tabular}{@{}rlrl@{}}\toprule
+\(n\) & \(U_n\) & \(n\) & \(U_n\)\\\midrule
+2 & 7 & 14 & 5.898596\\
+3 & 6 & 16 & 5.898590\\
+6 & 5.929839 & 17 & 5.898093\\
+7 & 5.905291 & 20 & 5.897906\\
+10 & 5.900690 & 23 & 5.897809\\
+13 & 5.899168 & 24 & 5.897767\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize Our computation: every \(n\le25\) at which \(U_n\) drops.\par}
+\end{minipage}
+\vspace{3pt}
+
+\Part{Where we looked.} {\footnotesize OpenAlex, Hexagon and the web, 24 December 2026. Read: \S~65 and its notes; Landau 1933 and 1936; R\'ev\'esz's longer notes, \S\S~9 and 12; Kim. Known to us only through R\'ev\'esz: Tschakaloff, van der Waerden, Arestov and Kondrat'ev. Our edition of the \href{https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau}{\emph{Handbuch}}, German and English, pp.~216--219, 721--723, 962--965, 1463--1465.\par}
+\vspace{2pt}{\footnotesize\textbf{Solved it, or know who did?} Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

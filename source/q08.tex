@@ -1,0 +1,109 @@
+% question 8 of the booklet
+% =====================================================================
+% LEFT PAGE: the author
+% =====================================================================
+{\centering
+\kicker{Forgotten open questions\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad the authors}
+\vspace{1pt}
+{\fontsize{27}{31}\selectfont\itshape wie so vieles andere, verloren sei}\par
+\vspace{2pt}
+{\large `like so much else, was lost to us'}\par}
+\vspace{6pt}
+Heinrich Weber, writing from Strassburg in March 1897 near the end of volume~II of \emph{G.~Lejeune Dirichlet's Werke} (closing the \emph{Bemerkungen}, Berlin, Georg Reimer, 1897, p.~420), recording what the physicist Gustav Kirchhoff had told him in Heidelberg in the early 1870s about an unpublished result of Peter Gustav Lejeune Dirichlet (1805--1859).
+
+\who{Heinrich Weber, March 1897 (\emph{Dirichlet's Werke} II, item XXXX, p.~420)}
+\begin{paracol}{2}\small\raggedright
+\selectlanguage{ngerman}
+\textsc{Kirchhoff} hat in einem anfangs der siebenziger Jahre in Heidelberg gef\"uhrten Gespr\"ache dem Unterzeichneten erz\"ahlt, dass \textsc{Dirichlet}, wie er aus dessen eigenem Munde wisse, im Besitze der L\"osung des Problems gewesen sei, die Vertheilung der statischen Electricit\"at auf der Oberfl\"ache eines leitenden W\"urfels zu bestimmen, und dass auch dies f\"ur uns, \textbf{wie so vieles andere, verloren sei}. N\"aheres dar\"uber hat sich nicht ermitteln lassen.
+
+\vspace{3pt}
+Strassburg, M\"arz 1897.\hfill\textsc{H.~Weber.}
+\switchcolumn
+\selectlanguage{english}
+In a conversation in Heidelberg in the early seventies, \textsc{Kirchhoff} told the undersigned that \textsc{Dirichlet} had had the solution to the problem of determining the distribution of static electricity on the surface of a conducting cube---he had heard it from him directly---and that this too, \textbf{like so much else, was lost to us}. Nothing more could be found out about it.
+
+\vspace{3pt}
+Strassburg, March 1897.\hfill\textsc{H.~Weber.}
+\end{paracol}
+
+\vspace{8pt}
+\begin{center}
+\includegraphics[width=0.92\linewidth]{q08_dirichlet_weber_strip.png}\par\vspace{2pt}
+{\scriptsize \emph{G.~Lejeune Dirichlet's Werke}, vol.~II (Berlin: Georg Reimer, 1897), p.~420. Scan: ETH-Bibliothek Z\"urich (e-rara).}
+\end{center}
+
+\vspace{6pt}
+\textbf{Context in Dirichlet's work.} Dirichlet had solved the equilibrium potential of an arbitrary triaxial ellipsoid in closed elliptic-integral form (1839, \emph{Werke} I) and formulated the variational principle now named after him---that the electrostatic equilibrium potential minimizes the Dirichlet energy \(\int_{\mathbf{R}^3\setminus\Omega} |\nabla u|^2\,dx\) among functions equal to \(1\) on the conductor \(\Omega\) and vanishing at infinity. Unlike a sphere, ellipsoid, or thin circular disk (whose equilibrium densities are elementary), a cube has sharp \(90^\circ\) edges and three-face corners where the surface charge density \(\sigma\) blows up as \(d^{-1/3}\) along edges and even more strongly at vertices. Whether Dirichlet had found an analytic formula, a rapidly convergent series, or an approximate method remains unknown; no manuscript trace was ever recovered by Kronecker, Fuchs, Dedekind, or Weber while editing the \emph{Werke} (1889--1897).
+
+\vspace{6pt}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!55,boxrule=0.4pt,arc=1pt,left=4pt,right=4pt,top=3pt,bottom=3pt,fontupper=\footnotesize]
+\textbf{His words, as 19th-century physics used them.}\enskip
+\emph{Vertheilung der statischen Electricit\"at} (`distribution of static electricity'): the equilibrium surface charge density \(\sigma \ge 0\) on the boundary \(\partial\Omega\) of a conductor whose Newtonian potential \(u(x) = \int_{\partial\Omega} \frac{\sigma(y)}{|x-y|}\,dS(y)\) is constant (\(u \equiv 1\)) on \(\partial\Omega\).\enskip
+\emph{leitender W\"urfel} (`conducting cube'): the isolated unit cube \(\Omega = [0,1]^3\) in empty space \(\mathbf{R}^3\).\enskip
+\emph{Capacit\"at} (`electrostatic capacitance' \(C\)): the total charge \(C = \int_{\partial\Omega} \sigma(y)\,dS(y) = \lim_{|x|\to\infty} |x|\,u(x)\) required to raise the cube to unit potential (in Gaussian units, where a sphere of radius \(R\) has capacitance \(C = R\)).
+\end{tcolorbox}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\newpage \normalsize\setlength{\parskip}{4pt}
+{\centering
+\kicker{Forgotten open questions\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad today}
+\vspace{1pt}
+{\fontsize{19}{23}\selectfont What is the exact electrostatic capacitance of the unit cube?}\par}
+\vspace{4pt}
+\begin{tcolorbox}[colback=ink!4,colframe=ink!70,boxrule=0.5pt,arc=1pt,left=5pt,right=5pt,top=3pt,bottom=3pt]
+\textbf{The question} (our wording). Let \(\Omega = [0,1]^3 \subset \mathbf{R}^3\), and let \(u \in C(\mathbf{R}^3 \setminus \Omega^\circ)\) be the unique harmonic exterior potential with \(\Delta u = 0\) on \(\mathbf{R}^3 \setminus \Omega\), \(u = 1\) on \(\partial\Omega\), and \(u(x) \to 0\) as \(|x| \to \infty\). Its dimensionless electrostatic capacitance is
+\[C = \lim_{|x|\to\infty} |x|\,u(x) = \frac{1}{4\pi}\int_{\mathbf{R}^3\setminus\Omega} |\nabla u|^2\,dx = \int_{\partial\Omega} \sigma\,dS = 0.6606781540995679\dots\]
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item \textbf{Closed form (Dirichlet's lost solution?):} Does \(C\) admit an exact closed-form expression in classical constants, special values of \(L\)-functions, or elliptic/hypergeometric integrals---or does the equilibrium charge density \(\sigma = -\frac{1}{4\pi}\partial_n u\) (outward normal derivative) on \(\partial\Omega\) admit an analytic formula?
+\item \textbf{Arithmetic nature:} Is \(C\) irrational or transcendental?
+\end{enumerate}
+\end{tcolorbox}
+
+\textbf{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1945--1951: G.~P\'olya and G.~Szeg\H{o} (\emph{Isoperimetric Inequalities in Mathematical Physics}) proved the benchmark enclosure \(0.62211 < C < 0.71055\) (compare the equal-volume sphere \((3/(4\pi))^{1/3} \approx 0.62035\) and circumscribed sphere \(\sqrt{3}/2 \approx 0.86603\)); D.\,K.~Reitan and T.\,J.~Higgins (\emph{J.\ Appl.\ Phys.} 22, 1951, 223--226, \href{https://doi.org/10.1063/1.1699929}{doi:10.1063/1.1699929}) obtained the sub-area estimate \(C \approx 0.6555\).
+\item 1997--2010: F.\,H.~Read (refined boundary elements) and C.-O.~Hwang, M.~Mascagni, and T.~Won (\emph{Math.\ Comput.\ Simul.} 80, 2010, online 2008, \href{https://doi.org/10.1016/j.matcom.2008.03.003}{doi:10.1016/\allowbreak j.matcom.2008.03.003}, Walk-on-Spheres Monte Carlo) pinned down 6--10 digits.
+\item 2012--2013: J.~Helsing and K.-M.~Perfekt (\emph{Appl.\ Comput.\ Harmon.\ Anal.} 34, \href{https://doi.org/10.1016/j.acha.2012.07.006}{doi:10.1016/j.acha.2012.07.006}) used corner-adapted recursive compressed inverse preconditioning to compute 13 digits: \(C = 0.66067815409957 \pm 10^{-13}\).
+\item 13~December 2026: H.~Abraham and GPT-6 Astra (\href{https://doi.org/10.5281/zenodo.25152276}{doi:10.5281/zenodo.25152276}) expressed \(\pi C / 3\) as \(2\) minus a convergent series of nonnegative rational Gram-determinant ratios, certifying \textbf{200 decimal places} with rigorous energy and residual bounds---still without a closed form in classical constants.
+\end{itemize}
+
+\textbf{Why it is hard} (our remark). Unlike two dimensions---where the Schwarz--Christoffel conformal map gives the exact logarithmic capacity of a square as \(\Gamma(1/4)^2 / (4\pi^{3/2}) \approx 0.59017\)---Liouville's theorem restricts 3D conformal maps to M\"obius transformations. Worse, the cube's 8 corners introduce non-algebraic local singularity exponents \(\lambda_0 \approx 0.45417\) (where \(\lambda_0(\lambda_0 + 1) \approx 0.66045\) is the smallest Dirichlet eigenvalue of \(-\Delta_{S^2}\) on \(S^2\) minus an octant), obstructing classical separation of variables.
+
+\vspace{2pt}
+\begin{minipage}[t]{0.46\textwidth}
+\textbf{Our 1-second \(O_h\)-symmetric computation}\par\vspace{2pt}
+Dividing each face into \(N\times N\) squares exploits the cube's 48-fold symmetry, cutting \(6N^2\) panels to \(N(N+2)/8\) unknowns (\texttt{compute/655\_dirichlet\_cube/cube\_capacity.py}):\par\vspace{3pt}
+\footnotesize
+\begin{tabular}{@{}rrrr@{}}\toprule
+\(N\) & panels & unknowns & \(C_N\)\\\midrule
+8 & 384 & 10 & 0.6576056\\
+12 & 864 & 21 & 0.6592510\\
+16 & 1\,536 & 36 & 0.6599099\\
+20 & 2\,400 & 55 & 0.6602384\\
+24 & 3\,456 & 78 & 0.6604242\\\midrule
+\multicolumn{3}{@{}l}{Helsing--Perfekt / Abraham (2026)} & 0.6606782\\\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\textwidth}\raggedright
+\textbf{To begin with, in an evening:} test whether the 200-digit value of \(C\) satisfies any integer relation (PSLQ) with \(\pi, \ln 2, \Gamma(1/4), \Gamma(1/3), \zeta(3)\), or inspect the corner exponent \(\sigma(r) \sim r^{\lambda_0 - 1}\) on a graded mesh.\par\vspace{2pt}
+\begin{tcolorbox}[colback=white,colframe=black!25,boxrule=0.3pt,arc=1pt,left=3pt,right=2pt,top=1pt,bottom=1pt]
+\scriptsize
+\begin{verbatim}
+# Self-integral of 1/|r| on a square of side h:
+# I_self = 4*h * ln(1 + sqrt(2))  (average = I_self/h^2)
+# Using 48-fold O_h symmetry, representative panels
+# (i,j) with 0 <= i <= j < N/2 on z = +1/2 solve
+# A * sigma = 1 in < 1 s (C_24 = 0.6604242).
+# Full script: compute/655_dirichlet_cube/
+\end{verbatim}
+\end{tcolorbox}
+\end{minipage}
+
+\vspace{4pt}
+\textbf{Where we looked} (24 December 2026). OpenAlex (newest first: ``capacitance of the unit cube'', ``electrostatic capacitance unit cube closed form'', ``capacity of the unit cube''), finding Abraham \& GPT-6 Astra (13 Dec 2026), Gu et al.\ (2026, \href{https://doi.org/10.1063/5.0337036}{doi:10.1063/5.0337036}), Helsing \& Perfekt (2012/2013), and Hwang, Mascagni \& Won (2010); arXiv; 2026 releases; Left to Solve. No closed-form expression found. \emph{Read:} Dirichlet \emph{Werke} II p.~420 (scan and edition), Abraham (2026) abstract. \emph{Not read in full:} Abraham (2026) PDF, Helsing--Perfekt (2013) PDF, P\'olya--Szeg\H{o} (1951), Reitan--Higgins (1951).
+
+\vfill
+{\footnotesize\textbf{Solved it, or know who did?} Tell us at \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{GitHub Issues}; the answer goes under the question, with your name. Edition: \href{https://github.com/KokunoYumeto/dirichlet-collected-works}{Dirichlet, \emph{Werke} II}.\par
+Drafted by Gemini 4 Neon (Google) at extra high effort, 24 December 2026; independently second-read against primary TeX, 1897 scan, OpenAlex, and fresh code by a fresh Gemini 4 Neon session. No mathematician has checked this page.\par}

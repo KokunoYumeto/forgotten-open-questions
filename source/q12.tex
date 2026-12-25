@@ -1,0 +1,94 @@
+% question 12 of the booklet
+% Question 18: Lie and Engel (1893), polynomial and exponential coefficients of transitive groups. Claude Opus 5.6 (Anthropic), 24 December 2026.
+\LeftPage{H\"ochst wahrscheinlich ist, dass ein \"ahnliches Gesetz \dots}{It is very likely that a similar law \dots}{Sophus Lie, professor of geometry in Leipzig, with the collaboration of Friedrich Engel: \emph{Theorie der Transformationsgruppen}, third and last volume, Leipzig 1893, at the end of chapter~8 (p.~177) and of chapter~16 (p.~313), as he leaves the space of three dimensions for that of \(n\) (\href{https://github.com/KokunoYumeto/lie-engel-transformationsgruppen}{our edition of volume III}, German pp.~150 and 247, English pp.~743 and 833).}
+
+\who{Page 177: transitive groups}
+\begin{Speak}{ngerman}
+Wir halten uns mit diesen Rechnungen nicht weiter auf. Nur eins wollen wir erw\"ahnen. Es zeigt sich n\"amlich, \emph{dass jede \textup{transitive} Gruppe des Raumes \(x, y, z\) auf eine solche Form gebracht werden kann, dass die Coefficienten von \(p, q\) und \(r\) ganze Functionen von \(x, y, z\) und von gewissen Exponentialausdr\"ucken: \(e^{\lambda_1}, e^{\lambda_2}, \ldots\) werden, unter \(\lambda_1, \lambda_2 \ldots\) lineare Functionen von \(x, y, z\) verstanden}\textsuperscript{*)}. \textbf{H\"ochst wahrscheinlich ist, dass ein \"ahnliches Gesetz auch f\"ur die \emph{transitiven} Gruppen des Raumes von \(n\) Dimensionen gilt.}
+
+{\footnotesize *) Lie hat die Bestimmung aller imprimitiven Gruppen des Raumes \(x, y, z\), allerdings durch ausserordentlich weitl\"aufige Rechnungen, schon in den Jahren 1878 und 1879 durchgef\"uhrt und dabei den mitgetheilten Satz \"uber die transitiven Gruppen gefunden. \om\par}
+\switchcolumn
+\selectlanguage{english}
+We will not spend any more time on these calculations. We will mention just one thing. It turns out, namely, \emph{that every \textup{transitive} group of the space \(x, y, z\) can be brought into a form in which the coefficients of \(p, q\) and \(r\) are entire rational functions in \(x, y, z\) and in certain exponential expressions \(e^{\lambda_1}, e^{\lambda_2}, \dots\), where \(\lambda_1, \lambda_2, \dots\) are understood to be linear functions of \(x, y, z\)}.\textsuperscript{*)} \textbf{It is very likely that a similar law holds for the \emph{transitive} groups of space of \(n\) dimensions as well.}
+
+{\footnotesize *) Lie had already found all the imprimitive groups of the space \(x, y, z\) in 1878 and 1879, though by extraordinarily lengthy calculations, and in the process found the proposition stated here about transitive groups. \om\par}
+\end{Speak}
+
+\who{Page 313: primitive groups}
+\begin{Speak}{ngerman}
+Mit der Zeit wird es unzweifelhaft gelingen, auch f\"ur beliebiges \(n\) die wahre Gr\"anze anzugeben und da wird sich aller Wahrscheinlichkeit nach herausstellen, dass eine primitive Gruppe des \(R_n\) niemals mehr als \(n(n + 2)\) Parameter enthalten kann und dass die zugeh\"orige Zahl \(s\) h\"ochstens gleich 2 ist.
+
+Da wir uns einmal darauf eingelassen haben, Vermuthungen aufzustellen, so mag hier gleich noch eine andre Vermuthung ausgesprochen werden.
+
+Wir haben gesehen, dass jede primitive Gruppe eines Raumes von \(n \leqq 3\) Dimensionen auf eine solche Form gebracht werden kann, dass ihre infinitesimalen Transformationen den Ver\"anderlichen nur solche Zuwachse ertheilen, die ganze rationale Functionen der Ver\"anderlichen sind. \textbf{Es ist zu vermuthen, dass dieses Gesetz nicht blos auf die genannten R\"aume beschr\"ankt ist, sondern \"uberhaupt f\"ur R\"aume von beliebig vielen Dimensionen gilt.} Im Falle \(n = 4\) hat sich diese Vermuthung bereits best\"atigt.
+\switchcolumn
+\selectlanguage{english}
+In time we will no doubt succeed in giving the true bound for arbitrary \(n\) as well, and then in all probability it will turn out that a primitive group of \(R_n\) can never have more than \(n(n + 2)\) parameters and that the corresponding number \(s\) is at most 2.
+
+Now that we have embarked on making conjectures, we may as well state another one here.
+
+We have seen that every primitive group of a space of \(n \leqslant 3\) dimensions can be put into a form in which the only increments its infinitesimal transformations give the variables are entire rational functions in the variables. \textbf{We may conjecture that this rule is not confined to the spaces just mentioned but holds for spaces of arbitrarily many dimensions.} In the case \(n = 4\) this conjecture has already been confirmed.
+\end{Speak}
+
+\begin{Words}
+\emph{Gruppe}: a finite-dimensional Lie algebra of vector fields, given by a basis; \(p, q, r\) stand for \(\partial/\partial x, \partial/\partial y, \partial/\partial z\).\enskip
+\emph{imprimitiv}: a group of the plane is imprimitive `wenn sie eine Schaar von \(\infty^1\) Curven \(\varphi(x,y)=\mathrm{const.}\) invariant l\"asst' (p.~30), if it permutes the curves of a family; in space also surfaces. Otherwise it is \emph{primitiv}.\enskip
+\emph{ganze Function}: here always a polynomial, as in \emph{ganze rationale Function}.\enskip
+\emph{\(s\)}: the highest order to which a vector field of the group vanishes at a general point. The bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>=stealth]
+\begin{scope}
+\foreach \x in {-1.6,-1.2,...,1.61} {\draw[black!25] (\x,-1.25)--(\x,1.45);}
+\foreach \x in {-1.6,-1.2,...,1.61} {\foreach \y in {-1.2,-0.35,0.5} {\draw[->,ink,thick] (\x,\y)--(\x,{\y+0.16*exp(\x)});}}
+\node[font=\footnotesize] at (0,-1.7) {\(p,\ e^{\alpha_1x}q,\ e^{\alpha_2x}q\) (p.~73): imprimitive};
+\end{scope}
+\begin{scope}[shift={(7.4,0)}]
+\foreach \x in {-1.6,-1.2,...,1.61} {\foreach \y in {-1.2,-0.8,...,1.21} {\pgfmathsetmacro\u{0.13*\x*\x}\pgfmathsetmacro\v{0.13*\x*\y}\draw[->,ink,thick] (\x,\y)--(\x+\u,\y+\v);}}
+\node[font=\footnotesize] at (0,-1.7) {\(p,\ q,\ xq,\ \dots,\ x^2p+xyq,\ xyp+y^2q\) (p.~71): primitive};
+\end{scope}
+\end{tikzpicture}\par
+{\scriptsize Two groups of the plane from Lie's list. Left: the field \(e^{x}q\); the vertical lines are permuted among themselves. Right: the field \(x^2p+xyq\) of the projective group.\par}
+\vspace{7pt}
+\includegraphics[width=0.58\linewidth]{q12_lie_strip.png}\par\vspace{1pt}
+{\scriptsize Lie and Engel, \emph{Theorie der Transformationsgruppen} III (1893), p.~177. Scan: Internet Archive.\par}
+\end{center}
+
+\RightPage{Are polynomials and exponentials enough for transitive Lie algebras?}
+
+\begin{Question}
+Let \(L\) be a finite-dimensional complex Lie algebra of holomorphic vector fields near a point of \(\mathbf C^n\), and let it be \emph{transitive}: its values at the point span \(\mathbf C^n\). The coordinates \(x_1,\dots,x_n\) near the point may be chosen freely; every field in \(L\) is then \(\sum f_i\,\partial/\partial x_i\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item \textbf{Page 177.} Are there always coordinates in which all \(f_i\) are polynomials in \(x_1,\dots,x_n\) and in finitely many exponentials \(e^{\lambda}\), where the \(\lambda\) are linear forms in \(x_1,\dots,x_n\)?
+\item \textbf{Page 313.} Let \(L\) be \emph{primitive}: no foliation near the point, with leaves of dimension strictly between 0 and \(n\), is preserved by \(L\). Are there coordinates in which all \(f_i\) are polynomials?
+\item \textbf{A first case of 2.} The simple Lie algebra \(\mathfrak g_2\) (dimension 14) has a maximal subalgebra \(\mathfrak h\cong\mathfrak{sl}_2\), the one that acts irreducibly on \(\mathbf C^7\). So \(\mathfrak g_2\) acts on the 11-dimensional space \(G_2/H\), and it does so primitively. Are there coordinates with polynomial coefficients?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Let \(\mathfrak h\subset\mathfrak g=L\) be the fields that vanish at the point. Up to a change of coordinates the pair \((\mathfrak g,\mathfrak h)\) determines \(L\) (Guillemin and Sternberg 1964, with formal power series; Draisma 2002, with convergent ones), and every pair occurs in which \(\mathfrak h\) has codimension \(n\) and contains no ideal of \(\mathfrak g\) except 0. Primitive means that \(\mathfrak h\) is a maximal subalgebra. So these are questions about pairs of Lie algebras.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item The primitive pairs are known: Morozov 1939, Karpelevich 1951, Dynkin 1952. Either \(\mathfrak g=\mathfrak h\ltimes V\) with an irreducible \(V\), or \(\mathfrak g=\mathfrak k\oplus\mathfrak k\) with the diagonal \(\mathfrak h\), or \(\mathfrak g\) is simple and \(\mathfrak h\) is parabolic or reductive. From this list one can read off that Lie's other guess, \(n(n+2)\) and \(s\le2\), is right.
+\item 2002: J.~Draisma, \emph{On a conjecture of Sophus Lie} (\href{https://doi.org/10.1142/9789812776549_0005}{doi:10.1142/9789812776549\_0005}). The answer to 1 is yes if there is a chain \(\mathfrak h=\mathfrak g_0\subset\mathfrak g_1\subset\dots\subset\mathfrak g_n=\mathfrak g\) of subalgebras in steps of one dimension; this covers all solvable \(\mathfrak g\) and, with Lie's lists, all \(n\le3\). The answer to 2 is yes for \(\mathfrak h\ltimes V\) and for parabolic \(\mathfrak h\).
+\item 2011: his survey (\href{https://arxiv.org/abs/1107.2836}{arXiv:1107.2836}, \S\,5) adds to the good cases of 2 the pairs \(\mathfrak k\oplus\mathfrak k\) and, more generally, those in which a Borel subgroup of \(G\) has an open orbit on \(G/H\) (\emph{spherical} pairs). He was inclined to expect the answer no to question 1, but knew no counterexample.
+\item 2020: K.~Grabowska and J.~Grabowski (\href{https://arxiv.org/abs/1907.02925}{arXiv:1907.02925}, \emph{SIGMA} 16, 065) construct the coordinates of question 1 for solvable \(L\). V.\,V.~Gorbatsevich (\href{https://doi.org/10.1134/S0016266320020021}{doi:10.1134/S0016266320020021}): every finite-dimensional Lie algebra is isomorphic to some transitive one with polynomial coefficients; but here the algebra \(\mathfrak h\) is prescribed. 2022: G.~Casale, F.~Loray, J.\,V.~Pereira and F.~Touzet (\href{https://arxiv.org/abs/2007.12376}{arXiv:2007.12376}) still speak of the Lie Conjecture.
+\end{itemize}
+For \(n\ge4\) and \(\mathfrak g\) not solvable we found no general answer to 1, and none to 2 for reductive \(\mathfrak h\) that are not spherical.
+
+\Part{Why it is hard.} The first idea for 2 with \(\mathfrak g\) semisimple: put \(G/H\) into a smooth projective variety \(X\) on which \(G\) acts. A general one-parameter subgroup of a maximal torus sweeps an open set \(X^+\) together towards a component \(F\) of the set of fixed points of the torus, and \(X^+\to F\) is a bundle of affine spaces (Bia\l ynicki-Birula). If \(F\) is a point, \(X^+\) is an affine space, and the fields, regular on it, are polynomial. This happens in the spherical cases. In general \(F\) has positive dimension; then one needs good coordinates on \(F\) as well, and we do not know where to take them from. For question 1 there is, besides, no list to go through: as far as we know, the transitive pairs have not been classified beyond \(n=3\).
+
+\Part{A first evening.} Draisma would begin the search for a counterexample at simple matrix algebras \(\mathfrak g\) with a maximal \(\mathfrak h\) that still acts irreducibly on the vectors. The smallest such pair that is not spherical is \(\mathfrak{sp}_4\supset\mathfrak{sl}_2\) (binary cubic forms), with \(n=7\), and here polynomials do suffice. Let \(u\in\mathbf C^3\), and let \(Q\) be a linear map on \(\mathbf C^3\), symmetric for a nondegenerate bilinear form \(\cdot\), with \(\operatorname{tr}Q=\operatorname{tr}Q^2=0\). Ten fields span \(\mathfrak{sp}_4\cong\mathfrak{so}_5\): the translations of \(u\), the rotations of \(u\) and \(Q\) together, the dilation \(\dot u=u,\ \dot Q=Q\), and for each \(w\in\mathbf C^3\)
+\[\dot u=(w\cdot u)\,u-\tfrac12(u\cdot u)\,w-2\,Q^2w,\qquad \dot Q=(w\cdot u)\,Q+[M,Q],\quad Mv=(w\cdot v)\,u-(u\cdot v)\,w-(Qw)\times v .\]
+These \(Q\) form a cone of dimension 4. In a basis of \(\mathbf C^3\) with Gram matrix \(g\) (\(v\cdot v=2v_1v_3-v_2^2\), \(\det g=1\)), write \(Q=qg\) with symmetric \(q\): its entries \(q_{11},q_{12},q_{13},q_{22},q_{23},q_{33}\) are \(t,\,ta,\,tb,\,2tb,\,tc,\,t(2ac-3b^2)\), and in the seven coordinates \(u_1,u_2,u_3,t,a,b,c\) all coefficients are polynomials, of degree at most 5. The third vector \(w\) of the basis, for example, gives
+\begin{multline*}
+(u_1^2+2a^2t^2-4bt^2)\,\partial_{u_1}+(u_1u_2+2abt^2-2ct^2)\,\partial_{u_2}+(\tfrac12u_2^2-2act^2+4b^2t^2)\,\partial_{u_3}+3tu_1\,\partial_t\\
+{}+(u_2-au_1+a^2t-2bt)\,\partial_a+(au_2-2bu_1+abt-ct)\,\partial_b+(3bu_2-3cu_1-3act+6b^2t)\,\partial_c .
+\end{multline*}
+The program \texttt{18\_seven.py} writes all ten out and checks the 45 brackets, and that \(\mathfrak h\) is maximal at a point where \(\det Q\ne0\). By the lists, all other primitive pairs with \(n\le10\) are of the good kinds above. So question 3 is the next one. Try it.
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex, with the papers that cite Draisma's two and the Grabowskis'; arXiv; the web. Read: Lie and Engel, \S\S\,18, 45 and 71 in part; Draisma 2011, \S\S\,1 and 3--5; the introductions of the papers of 2020 and 2022. Of Gorbatsevich the abstract. Not opened: Draisma 2002, whose theorems we take from the survey; Morozov, Karpelevich, Dynkin, Guillemin and Sternberg, Bia\l ynicki-Birula.\par
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

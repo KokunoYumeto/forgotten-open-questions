@@ -1,0 +1,95 @@
+% question 11 of the booklet
+% Question 7: Maxwell, Treatise I (1873), art. 308-309. Numbers: 07_end_correction.py; pictures: 07_pictures.py. Claude Opus 5.6 (Anthropic), 24 December 2026.
+\LeftPage{this is certainly too small a correction}{this correction being greater than the true value}{James Clerk Maxwell in \emph{A Treatise on Electricity and Magnetism} (Oxford 1873), volume I, articles 306--309, pp.~353--359. A thin wire ends in a large block of metal. Its resistance is a little greater than its length alone would give, as if it went on for a short piece inside the block. How long is that piece? Maxwell shuts it in between two numbers. The method, he says, `has been given, so far as I know, for the first time, by the Hon.\ J.\,W. Strutt, in a paper on the Theory of Resonance', that is, on the sound of pipes and hollow vessels.}
+
+\who{The method (article 306)}
+\begin{Speak}{english}
+If the specific resistance of any portion of the conductor be changed, that of the remainder being unchanged, the resistance of the whole conductor will be increased if that of the portion is increased, and diminished if that of the portion be diminished. \om
+\switchcolumn
+It follows from this that if a surface of any form be described in the substance of the conductor, and if we further suppose this surface to be an infinitely thin sheet of a perfectly conducting substance, the resistance of the conductor as a whole will be diminished unless the surface is one of the equipotential surfaces in the natural state of the conductor, \om
+\end{Speak}
+
+\begin{paracol}{2}
+\who{Too small (article 308)}
+\small\raggedright
+We shall now apply the same method to find the correction which must be applied to the length of a cylindrical conductor of radius \(a\) when its extremity is placed in metallic contact with a massive electrode, which we may suppose of a different metal.
+
+For the lower limit of the resistance we shall suppose that an infinitely thin disk of perfectly conducting matter is placed between the end of the cylinder and the massive electrode, so as to bring the end of the cylinder to one and the same potential throughout. \om
+
+Hence, if the length of the wire from a given point to the electrode is \(L\), and its specific resistance \(\rho\), the resistance from that point to any point of the electrode not near the junction is \(R = \rho\frac{L}{\pi a^2} + \frac{\rho'}{4a}\), and this may be written
+\[R = \frac{\rho}{\pi a^2}\Bigl(L + \frac{\rho'}{\rho}\,\frac{\pi a}{4}\Bigr),\]
+where the second term within brackets is a quantity which must be added to the length of the cylinder or wire in calculating its resistance, and \textbf{this is certainly too small a correction}.
+
+To understand the nature of the outstanding error we may observe, that whereas we have supposed the flow in the wire up to the disk to be uniform throughout the section, the flow from the disk to the electrode is not uniform, but is at any point inversely proportional to the minimum chord through that point. In the actual case the flow through the disk will not be uniform, but it will not vary so much from point to point as in this supposed case. The potential of the disk in the actual case will not be uniform, but will diminish from the middle to the edge.
+\switchcolumn
+\who{Too great (article 309)}
+\small\raggedright
+We shall next determine a quantity greater than the true resistance by constraining the flow through the disk to be uniform at every point. We may suppose electromotive forces introduced for this purpose acting perpendicular to the surface of the disk.
+
+The resistance within the wire will be the same as before, but in the electrode the rate of generation of heat will be the surface-integral of the product of the flow into the potential. \om{}
+\[R' = \frac{8\rho'}{3\pi^2 a},\]
+and the correction to be added to the length of the cylinder is
+\[\frac{\rho'}{\rho}\,\frac{8}{3\pi}\,a,\]
+\textbf{this correction being greater than the true value}. The true correction to be added to the length is therefore \(\frac{\rho'}{\rho}\,an\), where \textbf{\(n\) is a number lying between \(\frac{\pi}{4}\) and \(\frac{8}{3\pi}\)}, or between 0.785 and 0.849.
+
+Mr.\ Strutt, by a second approximation, has reduced the superior limit of \(n\) to 0.8282.
+\end{paracol}
+
+\begin{Words}
+\emph{specific resistance}, \(\rho\) in the wire and \(\rho'\) in the electrode: the resistance of a cube with edge 1 `to a current parallel to one of its edges' (art.~277).\enskip
+\emph{massive electrode}: a block so large that the end of the wire sees only its flat face; its dimensions are `large compared with the diameter of the cylinder' (art.~308).\enskip
+\emph{minimum chord} through a point of the disk: the shortest one, perpendicular to the radius, of length \(2\sqrt{a^2-r^2}\).\enskip
+\emph{superior limit}: upper bound.\enskip
+\emph{Mr.\ Strutt}: John William Strutt, Lord Rayleigh from 1873 on.
+\end{Words}
+
+\vspace{3pt}
+\begin{minipage}[c]{.74\textwidth}\includegraphics[width=\linewidth]{q11_mouth.png}\end{minipage}\hfill
+\begin{minipage}[c]{.23\textwidth}\scriptsize\raggedright\setlength{\parskip}{3pt}
+Our calculation for two equal metals.
+
+\emph{Left:} a tenth of the current flows between one red line and the next (the picture is to be turned about the axis). Grey: surfaces of equal potential.
+
+\emph{Right:} Maxwell's two suppositions, and the truth between them.
+\end{minipage}
+
+\RightPage{Is there a formula for the end correction of a flanged pipe?}
+\begin{Question}
+Let \(r\) be the distance from the \(z\)-axis, \(W = \{r<1,\ z<0\}\) the wire, \(E = \{z>0\}\) the electrode, \(M = \{r<1,\ z=0\}\) the mouth between them, and \(s>0\) (Maxwell's \(\rho'/\rho\), with \(a=1\)). There is one function \(V\), harmonic in \(W\) and in \(E\), continuous across \(M\), with finite energy near the rim, such that
+\[\partial_zV|_{z=0-} = \tfrac1s\,\partial_zV|_{z=0+}\ \text{on } M,\qquad \partial V/\partial\text{normal}=0\ \text{on the rest of the boundary},\]
+\(V\to 0\) at infinity in \(E\), and \(\partial_zV\to-1\) as \(z\to-\infty\) in \(W\). Then \(V = -z + s\,n(s) + o(1)\) as \(z\to-\infty\); this defines \(n(s)\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item \textbf{One metal.} Find an explicit formula for \(n(1) = 0.82167\,42363\,99596\,47455\,78310\ldots\) (computed by us, not proved), for instance one integral of known functions, as for the pipe without a flange (below).
+\item \textbf{Two metals.} Find \(n(s)\) for every \(s>0\).
+\item \textbf{A way in.} There is a positive measure \(\mu\) on a bounded part of \([1,\infty)\) with \(n(s) = \frac\pi4 + \int\frac{d\mu(t)}{t+s}\) for all \(s\) (our remark, below). Which measure is it?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Electric current, heat and an ideal fluid obey the same equation here. For \(\rho'=\rho\) the wire is a pipe that opens into a wide flat wall, the flange, and \(n(1)\,a\) is its \emph{end correction}: for sound waves much longer than \(a\) the pipe acts as if it were longer by this piece. Maxwell writes \(n\) as one number. It depends on \(s=\rho'/\rho\) and falls from \(\frac{8}{3\pi}\) (\(s\to0\)) to \(\frac\pi4\) (\(s\to\infty\)), so neither of his limits can be improved for all metals at once.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item Rayleigh, \emph{Theory of Sound}, Appendix A: \(n(1)<0.8242\). P.\,J. Daniell, 1915: \(0.82141<n(1)<0.82168\) (\emph{Phil.\ Mag.}\ 30, \href{https://doi.org/10.1080/14786440708635378}{137--146} and \href{https://doi.org/10.1080/14786440808635392}{248--256}).
+\item 1948: H. Levine and J. Schwinger, \href{https://doi.org/10.1103/physrev.73.383}{\emph{Phys.\ Rev.}\ 73, 383}, solve the pipe \emph{without} a flange. There the number is \(\frac1\pi\int_0^\infty\log\frac{1}{2I_1(x)K_1(x)}\,\frac{dx}{x^2}=0.6127\ldots\) (not 0.6133, as they print; see R.\,M. Aarts, \href{https://arxiv.org/abs/2612.01816}{arXiv:2612.01816}).
+\item With a flange: Y. Nomura, I. Yamamura and S. Inawashiro (\href{https://doi.org/10.1143/jpsj.15.510}{1960}), A.\,N. Norris and I.\,C. Sheng (\href{https://doi.org/10.1016/0022-460x(89)90756-6}{1989}, 0.82159) and, for slanting pipes, J. Su, D. Yang and A.\,S. Morgans (\href{https://doi.org/10.1121/10.0009586}{2022}) compute numerically.
+\item 2010: P. Zhang and Y.\,Y. Lau, \href{https://doi.org/10.1063/1.3457899}{\emph{J. Appl.\ Phys.}\ 108, 044914}, take two metals, solve an infinite system of linear equations numerically, and propose the fit \(n(s)\approx\frac\pi4+\frac{\kappa}{1+s}\) with \(\kappa=\frac{8}{3\pi}-\frac\pi4\).
+\end{itemize}
+We found no formula for \(n(1)\) or \(n(s)\).
+
+\Part{Why it is hard.} In the wire, \(V\) is a series over the zeros of the Bessel function \(J_1\); in the electrode it is an integral over all wave numbers. Fitting them together on \(M\) gives infinitely many linear equations in infinitely many unknowns. Without the flange, inside and outside meet along one endless cylinder \(r=1\); a Fourier transform along the axis leaves a single equation that can be factored (Wiener and Hopf). The flange spoils this. The rim shows how \(s\) enters: there the current density grows like \((1-r)^{\nu-1}\) with \(\nu=\frac2\pi\arctan\sqrt{1+2/s}\), which is \(\frac23\) for one metal.
+
+\vspace{3pt}
+\begin{minipage}[t]{0.62\textwidth}\setlength{\parskip}{4pt}
+\Part{A first evening.} For a current density \(J\) through \(M\) with total 1 let \(H(J)\) be the energy of its flow in \(E\), and \(C(J)\) the extra energy it costs in \(W\), which is 0 for the uniform density \(U=1/\pi\). Then \(n(s)=\pi\min_J\,[\,C(J)/s+H(J)\,]\). \(H\) is least, \(\frac14\), for the density of Maxwell's disk, \(D=1/(2\pi\sqrt{1-r^2})\). Mix the two, \(J=(1-x)\,U+x\,D\), with the best \(x\): this gives the right half of
+\[\frac\pi4+\frac{\kappa}{1+s}\ \le\ n(s)\ \le\ \frac\pi4+\frac{\kappa}{1+\kappa s/b},\]
+where \(b=\pi\,C(D)=\sum_j \frac{\sin^2 j}{j^3J_0(j)^2}=0.08633\ldots\), summed over the zeros \(j>0\) of \(J_1\). The left half (Zhang and Lau's fit!) follows from
+\end{minipage}\hfill
+\begin{minipage}[t]{0.35\textwidth}\vspace{-4pt}\centering
+\includegraphics[width=\linewidth]{q11_curve.png}\par
+{\scriptsize \(n(s)\); shaded: between the two bounds.\par}
+\end{minipage}\par\vspace{-1pt}
+\(C(K)\ge H(K)\) for every \(K\) with total 0: the flow in the wire, reflected in \(M\) and continued by zero, is allowed in \(E\). This is also why \(\mu\) lives on \([1,\infty)\); in our computations it ends at 2. For one metal you now have \(0.8171<n(1)<0.8220\). The program \texttt{07\_end\_correction.py} gives \(n(s)\) to 20 digits. It finds no linear relation with integer coefficients up to 1000 between \(n(1)\) and \(1,\ \pi,\ \frac1\pi,\ \sqrt3,\ \frac{\sqrt3}\pi,\ \frac{\log 2}\pi,\ \frac{\log 3}\pi\).
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex by title and abstract, Crossref, the web. \emph{Read:} Daniell; Zhang and Lau; of Aarts the parts on the two constants; of Nomura, Norris and Su the abstracts. \emph{Not read:} Rayleigh's paper of 1871; Levine and Schwinger (we evaluated the integral); L.\,V. King, \emph{On the electrical and acoustic conductivities of cylindrical tubes bounded by infinite flanges}, \href{https://doi.org/10.1080/14786443608561564}{\emph{Phil.\ Mag.}\ 21 (1936), 128--144}, the first place to look. Maxwell's text: \href{https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism}{our edition of the \emph{Treatise}}, pp.~282--286.\par
+\textbf{Solved it, or know who did?} Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}

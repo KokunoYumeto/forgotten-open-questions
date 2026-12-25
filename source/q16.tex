@@ -1,0 +1,114 @@
+% question 16 of the booklet
+\LeftPage{nur ein verschwindend kleiner Teil}{only a vanishingly small fraction}{Ernst Steinitz (1871--1928), in his article \emph{Konfigurationen der projektiven Geometrie} for the \emph{Encyklop\"adie der mathematischen Wissenschaften} (III\,AB\,5a), finished in April 1910; from section~2, pp.~484--485, on the problem of listing all configurations, which Theodor Reye had set. Our edition: \href{https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steinitz/reader_german_english}{Steinitz, \emph{Mathematical Papers}}, pp.~451--452 (German) and 899 (English).}
+
+\who{Steinitz, 1910: which schemas can be drawn?}
+\begin{Speak}{ngerman}
+Der sich zun\"achst darbietende Weg, um alle zu einem bestimmten Symbol \((p_\gamma, g_\pi)\) geh\"origen Konfigurationen zu erhalten, ist der, da\ss{} man von der Aufstellung aller m\"oglichen schematischen Konfigurationen ausgeht und dann untersucht, ob sich dieselben geometrisch realisieren lassen. Was den zweiten Teil der Aufgabe betrifft, so ist zun\"achst festzusetzen, was man unter geometrischer Existenz bei Konfigurationen versteht. Am nat\"urlichsten d\"urfte die Forderung sein, da\ss{} die geometrische Konfiguration \(p\) \emph{verschiedene} Punkte, \(g\) \emph{verschiedene} Geraden enth\"alt, und da\ss{} auch \emph{nur} solche Inzidenzen zwischen ihnen statthaben, welche das Schema vorschreibt. Diesen Umst\"anden tragen die den schematischen Konfigurationen auferlegten Bedingungen nur zum Teil Rechnung. Ber\"ucksichtigt man, da\ss{} bei der Konstruktion 4 Punkte, von denen den Bedingungen der Konfiguration gem\"a\ss{} keine 3 in einer Geraden liegen, willk\"urlich angenommen werden d\"urfen (wofern die Konfiguration \"uberhaupt geometrisch existieren soll), da\ss{} ferner die vorgeschriebenen Inzidenzen \(p\gamma = g\pi\) Bedingungen darstellen, denen gem\"a\ss{} die \"ubrigen \(p + g - 4\) Elemente zu w\"ahlen sind, so erkennt man, da\ss{} im Falle \(2(p + g) - p\gamma - 8 < 0\), falls zwischen den Inzidenzbedingungen nicht Abh\"angigkeiten in gen\"ugender Anzahl stattfinden, die Konfiguration geometrisch nicht realisierbar ist. Die Vermutung, da\ss{} solche Abh\"angigkeiten nur in einer Minderzahl von F\"allen auftreten, wird durch die Pr\"ufung der Konfigurationen mit einer kleinen Anzahl von Elementen verst\"arkt. \textbf{Es darf als wahrscheinlich gelten, da\ss{} unter allen schematischen Konfigurationen \((p_\gamma, g_\pi)\), bei denen \(2(p + g) - p\gamma - 8 < 0\) ist, nur ein verschwindend kleiner Teil geometrisch herstellbar ist.} Die vom Schema ausgehende Behandlung scheint daher in gr\"o\ss{}erem Umfange nur zweckm\"a\ss{}ig bei denjenigen Klassen von Konfigurationen, deren Indizes die Ungleichung \(2(\pi + \gamma) - \pi\gamma > 0\) erf\"ullen.
+\switchcolumn\selectlanguage{english}
+The most immediate way to find all the configurations belonging to a given symbol \((p_\gamma, g_\pi)\) is to list all possible schematic configurations first and then see whether they can be realized geometrically. For this second part of the task, we must first settle what is meant by geometric existence for configurations. The most natural requirement would seem to be that the geometric configuration contain \(p\) \emph{distinct} points and \(g\) \emph{distinct} lines, and that \emph{only} the incidences prescribed by the schema occur among them. The conditions imposed on schematic configurations take account of these requirements only in part. In the construction, 4 points, no 3 of which lie on a line under the conditions of the configuration, may be chosen arbitrarily (if the configuration is to exist geometrically at all). If we bear this in mind and also that the prescribed incidences impose \(p\gamma = g\pi\) conditions according to which the remaining \(p + g - 4\) elements must be chosen, we see that in the case \(2(p + g) - p\gamma - 8 < 0\) the configuration cannot be realized geometrically unless there are enough dependencies among the conditions of incidence. Examining configurations with a small number of elements lends support to the conjecture that such dependencies occur in only a minority of cases. \textbf{It seems likely that of all schematic configurations \((p_\gamma, g_\pi)\) for which \(2(p + g) - p\gamma - 8 < 0\), only a vanishingly small fraction can be constructed geometrically.} On any large scale, then, the approach that starts from the schema seems useful only for those classes of configurations whose indices satisfy the inequality \(2(\pi + \gamma) - \pi\gamma > 0\).
+\end{Speak}
+
+\begin{Words}
+\emph{Konfiguration} \((p_\gamma,g_\pi)\): \(p\) points and \(g\) lines, \(\gamma\) lines through every point and \(\pi\) points on every line. If \(p=g=n\) and \(\gamma=\pi=\kappa\) he writes \(n_\kappa\). \emph{schematische Konfiguration}: only the table that says which point lies on which line; no two lines have more than one point in common. \emph{geometrisch realisierbar, herstellbar}: to be had with points and straight lines in the projective plane (Steinitz allows complex coordinates, noting when a drawing is real), all different, and no incidences beyond those of the table. \emph{Inzidenz}: a point lies on a line. \emph{Abh\"angigkeiten}: some incidences follow from the others, as in the theorems of Pappus and Desargues.
+\end{Words}
+
+\vspace{10pt}
+\begin{minipage}[c]{0.45\linewidth}\centering
+\begin{tikzpicture}[x=1.22cm,y=1.22cm]
+\useasboundingbox (-2.9,-2.65) rectangle (2.9,2.9);
+\draw[ink,line width=0.55pt] (-2.762,-0.714)--(0.081,2.852);
+\draw[ink,line width=0.55pt] (-1.164,-2.604)--(-2.179,1.841);
+\draw[ink,line width=0.55pt] (1.310,-2.534)--(-2.798,-0.556);
+\draw[ink,line width=0.55pt] (2.798,-0.556)--(-1.310,-2.534);
+\draw[ink,line width=0.55pt] (2.179,1.841)--(1.164,-2.604);
+\draw[ink,line width=0.55pt] (-0.081,2.852)--(2.762,-0.714);
+\draw[ink,line width=0.55pt] (-2.280,1.715)--(2.280,1.715);
+\draw[black!65,line width=0.55pt] (1.605,-1.243)--(-1.972,0.480);
+\draw[black!65,line width=0.55pt] (1.972,0.480)--(-1.605,-1.243);
+\draw[black!65,line width=0.55pt] (0.855,1.841)--(-0.029,-2.030);
+\draw[black!65,line width=0.55pt] (-0.907,1.816)--(1.569,-1.288);
+\draw[black!65,line width=0.55pt] (-1.985,0.423)--(1.985,0.423);
+\draw[black!65,line width=0.55pt] (-1.569,-1.288)--(0.907,1.816);
+\draw[black!65,line width=0.55pt] (0.029,-2.030)--(-0.855,1.841);
+\draw[black!35,line width=0.55pt] (2.231,1.816)--(-1.274,-2.579);
+\draw[black!35,line width=0.55pt] (-0.029,2.877)--(1.222,-2.604);
+\draw[black!35,line width=0.55pt] (-2.267,1.771)--(2.798,-0.668);
+\draw[black!35,line width=0.55pt] (-2.798,-0.668)--(2.267,1.771);
+\draw[black!35,line width=0.55pt] (-1.222,-2.604)--(0.029,2.877);
+\draw[black!35,line width=0.55pt] (1.274,-2.579)--(-2.231,1.816);
+\draw[black!35,line width=0.55pt] (2.811,-0.612)--(-2.811,-0.612);
+\fill[black] (0.000,2.750) circle (1.7pt);
+\fill[black] (-2.150,1.715) circle (1.7pt);
+\fill[black] (-2.681,-0.612) circle (1.7pt);
+\fill[black] (-1.193,-2.478) circle (1.7pt);
+\fill[black] (1.193,-2.478) circle (1.7pt);
+\fill[black] (2.681,-0.612) circle (1.7pt);
+\fill[black] (2.150,1.715) circle (1.7pt);
+\fill[black] (-1.855,0.423) circle (1.7pt);
+\fill[black] (-1.488,-1.187) circle (1.7pt);
+\fill[black] (-0.000,-1.903) circle (1.7pt);
+\fill[black] (1.488,-1.187) circle (1.7pt);
+\fill[black] (1.855,0.423) circle (1.7pt);
+\fill[black] (0.826,1.715) circle (1.7pt);
+\fill[black] (-0.826,1.715) circle (1.7pt);
+\fill[black] (0.295,-0.612) circle (1.7pt);
+\fill[black] (0.662,-0.151) circle (1.7pt);
+\fill[black] (0.531,0.423) circle (1.7pt);
+\fill[black] (-0.000,0.679) circle (1.7pt);
+\fill[black] (-0.531,0.423) circle (1.7pt);
+\fill[black] (-0.662,-0.151) circle (1.7pt);
+\fill[black] (-0.295,-0.612) circle (1.7pt);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.52\linewidth}
+\includegraphics[width=\linewidth]{q16_steinitz_strip.png}\par\vspace{1pt}
+{\scriptsize\centering The sentence as printed in 1910, p.~485.\par}\vspace{8pt}
+{\small\textbf{Left: a \(21_4\) that exists all the same.} It has \(2\cdot 42-8=76\) free coordinates and 84 conditions, eight too many. Felix Klein had studied the table; B.~Gr\"unbaum and J.\,F.~Rigby drew it with real lines in 1990. The points form three regular heptagons. It is not even rigid: it moves in ways that are no projective maps (\href{https://doi.org/10.1017/fms.2026.10254}{L.\,W.~Berman, G.~G\'evay, J.~Richter-Gebert and S.~Tabachnikov, 2026}).\par}
+\end{minipage}
+
+\RightPage{Can almost no schema \(n_4\) be drawn with straight lines?}
+\begin{Question}
+A \emph{schema} \(n_4\) consists of \(n\) points and \(n\) lines, which are only names, and says which point lies on which line: 4 points on every line, 4 lines through every point, and never two points in common for two lines. It can be \emph{drawn} if there are \(n\) different points and \(n\) different straight lines in the real projective plane with exactly these incidences. Let \(S(n)\) be the number of schemas \(n_4\) up to renaming, and \(D(n)\) the number of those that can be drawn.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item (Steinitz, the first case left) Does \(D(n)/S(n)\) tend to \(0\) as \(n\to\infty\)?
+\item The same question for \(2m\) points and \(m\) lines, 3 lines through every point and 6 points on every line.
+\item How far from drawable is a typical schema? Is there a constant \(c>0\) such that for almost every schema \(n_4\) one must give up at least \(cn\) incidences before the rest can be drawn? (Gr\"unbaum asked in 2009 how much of a schema \(n_4\) can be drawn at all.)
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} A drawing has \(2(p+g)-8\) free coordinates once four points are fixed, and \(p\gamma=g\pi\) conditions. For large configurations the sign of the difference depends on the indices alone. If \(\frac1\gamma+\frac1\pi>\frac12\), as for \(n_3\), it is negative only for finitely many \((p,g)\). If \(\frac1\gamma+\frac1\pi<\frac12\), as for \(n_5\), the surplus of conditions grows with \(n\). Between them lie \(n_4\) and the symbols \(((2m)_3,m_6)\) and \((m_6,(2m)_3)\): always exactly eight conditions too many.
+
+\Part{What has happened since.} \emph{For \(\frac1\gamma+\frac1\pi<\frac12\) Steinitz is right.} Counting shows it, by a method of \href{https://doi.org/10.1090/S0894-0347-01-00367-8}{L.~R\'onyai, L.~Babai and M.\,K.~Ganapathy (2001)}. Take \(n_k\) with \(k\ge5\), and give all points and lines names. For every schema \(\sigma\) that can be drawn choose a drawing with points \(x_i\) and lines \(\ell_j\) (three coordinates each), and form the polynomial
+\[f_\sigma=\prod\langle x_i,\ell_j\rangle\quad\text{over all pairs \((i,j)\) that are \emph{not} incident in \(\sigma\).}\]
+At the drawing chosen for \(\sigma\) it is not \(0\); at those chosen for the other schemas it is. So the \(f_\sigma\) are linearly independent. They are homogeneous of degree \(n-k\) in each of the \(2n\) triples of variables, hence there are at most \(\binom{n-k+2}{2}^{2n}<n^{4n}\) of them. But there are \(n^{kn}\) schemas with names, up to a factor \(c^n\). Forgetting the names costs at most a factor \(C^n n^{n/21}\), since a schema has at most that many symmetries. So the share that can be drawn is at most \(C^n n^{-(k-4)n+n/21}\), which tends to \(0\). The other indices go the same way. P.~Nelson (2018) proved in the same spirit that \href{https://arxiv.org/abs/1605.04288}{almost all matroids are not representable}.
+
+\emph{For \(n_4\)} the small cases are known:
+\begin{center}\small\vspace{-3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+\(n\) & 13 & 14 & 15 & 16 & 17 & 18 & 19\\\midrule
+schemas \(S(n)\) & 1 & 1 & 4 & 19 & 1972 & 971\,171 & 269\,224\,652\\
+can be drawn, \(D(n)\) & 0 & 0 & 0 & 0 & 0 & 2 & 0\\\bottomrule
+\end{tabular}\vspace{-2pt}
+\end{center}
+(A.~and D.~Betten 1999; O.~P\'aez Osuna and R.~San Agust\'in Chi 2012; J.~Bokowski and L.~Schewe 2005, 2013; J.~Bokowski and V.~Pilaud \href{https://arxiv.org/abs/1210.0306}{2014}, \href{https://arxiv.org/abs/1309.3201}{2015}.) In October 2026 W.~Lu settled the last open size, \(23\) (with an independent \(23_4\) by W.~Strinz): drawings exist exactly for \(n\ge18\), \(n\ne19\) (\href{https://arxiv.org/abs/2610.14099}{arXiv:2610.14099}). About the share \(D(n)/S(n)\) for large \(n\) we found nothing.
+
+\Part{Why it is hard.} For \(n_4\) the count above comes out even. There are about \(n^{4n}/123^{n}\) schemas with names (\(123\approx\frac94e^4\)), and the bound allows \(n^{4n}/4^{n}\) that can be drawn. Nor is there a small culprit. A fixed piece with more incidences than elements, such as the Fano plane, turns up in almost no large schema. The fixed pieces that do turn up are trees and single polygons with trees attached, and these can always be drawn. What forbids a drawing has to be spread over the whole schema.
+
+\begin{minipage}[t]{0.63\linewidth}\setlength{\parskip}{4pt}
+\Part{A first evening.} Why is there no drawing for \(n\le15\)? Melchior's inequality for \(n\) real lines not through one point says \(t_2\ge3+t_4+2t_5+\cdots\), where \(t_i\) counts the points on exactly \(i\) of the lines. Now count pairs of lines: \(\frac12n(n-1)\ge t_2+6t_4\ge3+7n\).
+
+Then place the elements of a random schema one after another. With up to two neighbours already placed an element needs no luck. A third and a fourth leave one incidence each to luck. The program \texttt{17\_random\_schema.py} always takes an element with two placed neighbours if there is one. The table shows its best of 20 orders, on average over five random schemas. Find a better rule.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}\centering\small\vspace{2pt}
+\begin{tabular}{@{}rrrr@{}}\toprule
+\(n\) & incidences & left to luck & share\\\midrule
+50 & 200 & 17.4 & 8.7\,\%\\
+100 & 400 & 31.0 & 7.8\,\%\\
+200 & 800 & 60.6 & 7.6\,\%\\
+400 & 1600 & 118.8 & 7.4\,\%\\\bottomrule
+\end{tabular}
+\end{minipage}
+
+\vspace{4pt}
+{\footnotesize\Part{Where we looked} (24 December 2026). OpenAlex, the web, the titles and abstracts of arXiv and Hexagon, and Gr\"unbaum's draft of \emph{Configurations of Points and Lines} (the sections on open problems). \emph{Read in part or in abstract only:} the papers named above; the numbers for \(n\le18\) are taken from Bokowski and Pilaud (2014), and for \(n=19\) P\'aez Osuna and San Agust\'in Chi (2012) state 269\,224\,652 in their text while their Table~1 sums to 269\,224\,653 (cited in 2015).\par
+Solved it, or know who did? Tell us: \url{https://github.com/KokunoYumeto/forgotten-open-questions/issues}\par}
