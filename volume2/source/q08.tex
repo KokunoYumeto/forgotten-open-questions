@@ -1,0 +1,92 @@
+% Question 8 of Volume II
+% Volume II, Question 8: Riemann (1855) — Nobili's colored rings: streamline curvature & inflections
+\LeftPage{h\"ochstens einen Wendepunkt besitzen}{have at most one point of inflection}{Bernhard Riemann, in \emph{Zur Theorie der Nobili'schen Farbenringe} (\emph{Poggendorff's Annalen der Physik und Chemie}, vol.~95, 1855, pp.~130--139; \hyperlink{reading}{\textcolor{ink}{\emph{Werke}, paper~III}}). Correcting Becquerel and du Bois-Reymond's assumption that electric current lines from a point electrode down to a horizontal metal plate are straight, Riemann drops an unproved geometric assertion in parentheses:}
+
+\who{Riemann, 1855. Dismissing straight streamlines (p.~56 of \emph{Werke})}
+\begin{Speak}{ngerman}
+Die genaue Rechnung indessen lehrt, dass die Voraussetzung gerader Str\"omungslinien unzul\"assig ist und ein ganz falsches Resultat liefert. Allerdings sind die Str\"omungslinien, wenigstens bei gr\"osserer Entfernung ihres Austrittspunktes (da sie zwischen zwei sehr nahen Parallel-Linien liegen und \textbf{h\"ochstens einen Wendepunkt besitzen}), in dem mittleren Theile ihres Laufes in betr\"achtlicher Ausdehnung sehr wenig gekr\"ummt; hieraus aber darf man keineswegs schliessen, dass sie ohne merklichen Fehler durch gerade von ihrem Eintrittspunkte nach ihrem Austrittspunkte gehende Linien ersetzt werden k\"onnen.
+\switchcolumn\selectlanguage{english}
+An exact calculation, however, shows that the assumption of straight lines of flow is inadmissible and gives an altogether false result. To be sure, the lines of flow, at least when their point of exit is farther away (since they lie between two very close parallel lines and \textbf{have at most one point of inflection}), are very slightly curved over a considerable stretch in the middle of their course; but that in no way entitles us to conclude that they can be replaced without appreciable error by straight lines running from their point of entry to their point of exit.
+\end{Speak}
+
+\who{The boundary-value problem and the stream function \(v\) (pp.~57, 61 of \emph{Werke})}
+\begin{Speak}{ngerman}
+Wird zun\"achst vorausgesetzt, dass die Ausdehnung der Fl\"ussigkeitsschicht gegen ihre Dicke als unendlich gross betrachtet werden d\"urfe, so sind die Bedingungen zur Bestimmung von \(u\): f\"ur \(-\infty < r < \infty\), \(0 < z < \beta\),
+\[\frac{\partial^2 u}{\partial r^2} + \frac{1}{r}\frac{\partial u}{\partial r} + \frac{\partial^2 u}{\partial z^2} = 0;\]
+f\"ur \(z = 0\), \(u = 0\); f\"ur \(z = \beta\), \(\frac{\partial u}{\partial z} = 0\); f\"ur \(r = \pm\infty\), \(u\) endlich; f\"ur \(r = 0\), \(z = \alpha\), \(u = \frac{wS}{4\pi}\frac{1}{\sqrt{rr + (z-\alpha)^2}}\) [oder \(\frac{wS}{2\pi}\dots\) an der Oberfl\"ache] + einer stetigen Function. \om{} Die Gleichung der Str\"omungslinien ist
+\[\int\!\left(r\frac{\partial u}{\partial z}\,dr - r\frac{\partial u}{\partial z}\,dz\right) = v = \mathrm{const.}\]
+\switchcolumn\selectlanguage{english}
+If, to begin with, we assume that the extent of the layer of fluid can be treated as infinitely large in comparison with its thickness, the conditions for determining \(u\) are: for \(-\infty < r < \infty\), \(0 < z < \beta\),
+\[\frac{\partial^2 u}{\partial r^2} + \frac{1}{r}\frac{\partial u}{\partial r} + \frac{\partial^2 u}{\partial z^2} = 0;\]
+for \(z = 0\), \(u = 0\); for \(z = \beta\), \(\frac{\partial u}{\partial z} = 0\); for \(r = \pm\infty\), \(u\) finite; for \(r = 0\), \(z = \alpha\), \(u = \frac{wS}{4\pi}\frac{1}{\sqrt{rr + (z-\alpha)^2}}\) [or \(\frac{wS}{2\pi}\dots\) on the surface] + a continuous function. \om{} The equation of the lines of flow is
+\[\int\!\left(r\frac{\partial u}{\partial z}\,dr - r\frac{\partial u}{\partial r}\,dz\right) = v = \mathrm{const.}\]
+\end{Speak}
+{\footnotesize In the German original, the second term in the stream-function integral is misprinted \(\partial u/\partial z\,dz\); the English restores \(\partial u/\partial r\,dz\). Riemann also treats a finite cylindrical vessel \(0 < r < c\) with insulating wall \(\partial u/\partial r = 0\) at \(r = c\).\par}
+
+\begin{Words}
+\emph{Nobili'sche Farbenringe}: Newton-ring interference fringes formed by lead peroxide deposited electrochemically on a horizontal metal plate (\(z = 0\)) beneath a point cathode at \((r, z) = (0, \alpha)\).\enskip
+\emph{Spannung} \(u\): electrostatic potential, normalized to \(0\) on the conducting plate.\enskip
+\emph{Str\"omungslinien}: level curves \(v(r, z) = \mathrm{const.}\) of the Stokes--Beltrami stream function, orthogonal to the equipotentials \(u = \mathrm{const.}\)\enskip
+\emph{Wendepunkt}: an inflection point where the signed streamline curvature vanishes and changes sign.
+\end{Words}
+
+\vspace{4pt}
+{\centering
+\begin{tikzpicture}[x=3.2cm,y=2.0cm,font=\scriptsize]
+  % Slab background
+  \fill[ink!5] (0,0) rectangle (3.3,1.0);
+  % Metal plate z = 0
+  \draw[line width=1.1pt,black!85] (0,0) -- (3.3,0);
+  \node[anchor=north,black!80] at (1.65,-0.04) {conducting metal plate \(z = 0\) (\(u = 0\), streamlines enter vertically)};
+  % Free surface z = beta
+  \draw[line width=0.6pt,black!60,dashed] (0,1.0) -- (3.3,1.0);
+  \node[anchor=south,black!70] at (1.95,1.02) {insulating free surface \(z = \beta\) (\(\partial u/\partial z = 0\))};
+  % Symmetry axis r = 0
+  \draw[line width=0.6pt,black!60,densely dotted] (0,0) -- (0,1.0);
+  \node[anchor=east,black!70] at (-0.04,0.5) {\(r=0\)};
+  % Exact Bessel-series streamlines for alpha = beta = 1 (computed in 08_nobili_streamlines.py)
+  \draw[ink,line width=0.7pt] plot[smooth] coordinates { (0.400,0.000) (0.398,0.060) (0.392,0.120) (0.382,0.179) (0.369,0.237) (0.352,0.295) (0.326,0.371) (0.304,0.426) (0.279,0.481) (0.254,0.535) (0.227,0.589) (0.199,0.642) (0.161,0.713) (0.132,0.765) (0.103,0.818) (0.074,0.870) (0.044,0.922) (0.000,1.000) };
+  \draw[ink,line width=0.7pt] plot[smooth] coordinates { (0.800,0.000) (0.797,0.060) (0.784,0.139) (0.761,0.215) (0.729,0.289) (0.690,0.359) (0.657,0.409) (0.608,0.472) (0.555,0.532) (0.500,0.589) (0.441,0.644) (0.381,0.697) (0.335,0.736) (0.273,0.786) (0.211,0.836) (0.148,0.885) (0.085,0.934) (0.000,1.000) };
+  \draw[ink,line width=0.7pt] plot[smooth] coordinates { (1.300,0.000) (1.291,0.099) (1.264,0.196) (1.223,0.286) (1.168,0.370) (1.103,0.446) (1.030,0.514) (0.951,0.576) (0.868,0.631) (0.764,0.691) (0.674,0.736) (0.583,0.777) (0.491,0.816) (0.398,0.853) (0.305,0.888) (0.211,0.923) (0.117,0.957) (0.000,1.000) };
+  \draw[ink,line width=0.7pt] plot[smooth] coordinates { (2.000,0.000) (1.983,0.139) (1.933,0.269) (1.857,0.386) (1.760,0.488) (1.650,0.574) (1.531,0.646) (1.404,0.707) (1.274,0.757) (1.140,0.800) (1.005,0.835) (0.868,0.866) (0.731,0.892) (0.593,0.915) (0.454,0.937) (0.316,0.956) (0.177,0.976) (0.000,1.000) };
+  \draw[ink,line width=0.7pt] plot[smooth] coordinates { (2.800,0.000) (2.772,0.177) (2.695,0.339) (2.565,0.491) (2.423,0.600) (2.247,0.696) (2.080,0.762) (1.907,0.814) (1.713,0.858) (1.535,0.889) (1.337,0.915) (1.158,0.934) (0.978,0.949) (0.779,0.962) (0.599,0.972) (0.399,0.982) (0.220,0.990) (0.000,1.000) };
+  % Straight dashed line for Becquerel / du Bois-Reymond comparison
+  \draw[black!45,densely dashed,line width=0.5pt] (0,1.0) -- (2.8,0.0);
+  \node[black!55,rotate=-12.6,anchor=north] at (1.58,0.40) {\tiny straight-line assumption};
+  % Point cathode
+  \fill[ink] (0,1.0) circle(1.8pt) node[above right=1pt,ink,font=\scriptsize\bfseries] {source \((0,\alpha)\)};
+\end{tikzpicture}\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Do Nobili's streamlines ever inflect?}
+
+\begin{Question}
+In the cylindrical fluid slab \(0 < z < \beta\), \(0 < r < c\) (with \(\beta > 0\) and \(0 < c \le \infty\)), let \(u(r, z)\) be the axisymmetric harmonic potential
+\[u_{rr} + \frac{1}{r}u_r + u_{zz} = 0\]
+of a unit point source at \((0, \alpha)\) (\(0 < \alpha \le \beta\)), with \(u = 0\) on \(z = 0\), \(u_z = 0\) on \(z = \beta\), and \(u_r = 0\) on \(r = c\) (or \(u\) bounded as \(r \to \infty\) when \(c = \infty\)). Let \(v(r, z)\) be its Stokes--Beltrami stream function (\(v_r = r u_z\), \(v_z = -r u_r\), so \(v_{rr} - \frac{1}{r}v_r + v_{zz} = 0\)), and let
+\[\kappa(r, z) = \frac{K(r, z)}{(v_r^2 + v_z^2)^{3/2}}, \qquad K = v_{rr}v_z^2 - 2 v_{rz} v_r v_z + v_{zz} v_r^2\]
+be the downward signed curvature of the streamline \(v(r, z) = \mathrm{const.}\) (oriented from \((0,\alpha)\) to \(z = 0\)).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item \textbf{Riemann's unproved claim (1855, p.~56).} Does every interior streamline in \((0, c) \times (0, \beta)\) have \emph{at most one} inflection point?
+\item \textbf{Sharper zero-inflection conjecture (ours).} Is \(\kappa(r, z) > 0\) throughout \((0, c) \times (0, \beta)\)---so that every streamline is strictly concave downward with \emph{zero} inflection points?
+\item \textbf{Smallest open test case.} Even for the open slab \(c = \infty\) with surface source \(\alpha = \beta = 1\), where \(v(r, z) = 2 - 4r\sum_{m=0}^\infty (-1)^m \cos\!\bigl((m+\tfrac{1}{2})\pi z\bigr) K_1\!\bigl((m+\tfrac{1}{2})\pi r\bigr)\), is \(\kappa > 0\) everywhere on \((0, \infty) \times (0, 1)\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Riemann's parenthetical remark on p.~56 asserts that the streamlines have ``at most one point of inflection'' without offering any proof; the rest of his paper computes the layer thickness \((\partial u/\partial z)_{z=0}\) using the image sum and modified Bessel functions \(f(q) = K_0(2q)\), \(\varphi(q) = \pi I_0(2q)\). The stronger zero-inflection question (item~2) is our sharpening, motivated by the exact limiting cases and numerical evidence below.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1855--1991: W.~Beetz (\emph{Poggendorff's Ann.}\ 97, 1856, p.~22; cited with a vol.~95 slip in H.~Weber's note to Riemann's \emph{Werke}) confirmed experimentally that Riemann's exponential decay matches the rings better than du Bois-Reymond's inverse cube. J.\,W.~Nicholson (\href{https://doi.org/10.1098/rsta.1924.0008}{\emph{Phil.\ Trans.\ R.\ Soc.\ A}\ 224, 1924}) studied finite-disc electrodes; T.~Archibald (\href{https://doi.org/10.1111/j.1600-0498.1991.tb00696.x}{\emph{Centaurus}\ 34, 1991}) surveyed the history. Modern PDE work on Nobili-type problems addresses Zaremba mixed boundary-value regularity and edge singularities, not global streamline curvature.
+\item \textbf{Two limiting cases have zero inflections:} (i)~in the 2D planar strip (\(u_{xx} + u_{zz} = 0\), \(\alpha = \beta\)), the complex potential \(W = -\log\tanh(\frac{\pi}{4\beta}(x + i(z-\beta)))\) gives \(\kappa > 0\) everywhere (proportional to \(\sinh(\frac{\pi x}{2\beta})\sin(\frac{\pi(\beta - z)}{2\beta}) > 0\)); (ii)~in Riemann's 3D half-space limit \(\beta = \infty\) (\emph{Werke}, p.~61), \(v = 2 + \frac{z-\alpha}{R_1} - \frac{z+\alpha}{R_2}\), and in prolate spheroidal coordinates \(R_{1,2} = \alpha(x \mp y)\) (\(x > 1, 0 < y < 1\)) the curvature numerator factors explicitly as \(K/r^4 = \frac{24 x(y^2 + 1)}{\alpha^8(x-y)^6(x+y)^6} > 0\) everywhere.
+\end{itemize}
+
+\Part{Why it is hard.} In 2D harmonic flows, \(\log|\nabla v|\) and \(\arg(\nabla v)\) are locally harmonic off the critical set. The planar strip formula gives the sign directly. In 3D axisymmetric flows, \(v\) solves the Stokes--Beltrami equation \(v_{rr} - \frac{1}{r}v_r + v_{zz} = 0\) instead of \(\Delta v = 0\), and a \emph{naive elliptic minimum principle for \(K\) fails locally}: solving the PDE by Cauchy--Kovalevskaya from Cauchy data \(v(1, z) = z^4/24\), \(v_r(1, z) = 1 + z + z^2 + z^3\) on \(r = 1\) yields a local real-analytic solution whose 4-jet at \((1, 0)\) satisfies \(K = 0\), \(\nabla K = (0, 0)\), and \(\operatorname{Hess}(K) = I_2 > 0\) (so \(\Delta K = 2 > 0\), a strict interior zero-minimum of curvature!). Meanwhile, the alternating signs \((-1)^m\) in both the image sum and the Bessel series foil term-by-term positivity.
+
+\Part{A first evening.} Run \texttt{08\_nobili\_streamlines.py}: (1)~for the open slab \(c = \infty\), \(\beta = 1\), evaluating Riemann's Bessel series on 2\,000 interior points \((r, z) \in [0.05, 4] \times [0.02, 0.98]\) (PDE residual \(< 3\times 10^{-13}\)) gives \(\min\kappa = 2.71\times 10^{-3} > 0\) at \(\alpha = 1\) and \(3.77\times 10^{-2} > 0\) at \(\alpha = 0.5\)---zero negative points; (2)~evaluating the explicit 4-jet on the circle \((r-1)^2 + z^2 = 0.01^2\) gives \(K(1,0) = 0\) and \(\min K = 4.51\times 10^{-5} > 0\) (matching \(\tfrac{1}{2}\rho^2 = 5.0\times 10^{-5}\)). Next, test whether a weighted curvature \(r^a \kappa\) or the streamline angle \(\theta = \arctan(v_r/v_z)\) obeys a genuine elliptic maximum principle in \((0, c) \times (0, \beta)\).
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: \href{https://github.com/KokunoYumeto/riemann-collected-works}{Riemann, \emph{Werke}}, Paper~III, pp.~47--54 (German) and 547--554 (English). OpenAlex searches on Nobili--Riemann, axisymmetric harmonic / Stokes--Beltrami streamline curvature, and convexity of axisymmetric level sets; arXiv; web; Left to Solve catalogue (0 hits). \emph{Not read:} Nicholson (1924), Archibald (1991), Beetz (1856) (abstracts/citations only).
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

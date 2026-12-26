@@ -1,0 +1,106 @@
+% Question 1 of Volume II
+% Volume II, Question 1: al-Battani (c. 880 / Nallino 1903 Latin), rational-degree spherical cosine law.
+\LeftPage{eritque veraciter distantia inter duas stellas}{and it will truly be the distance between the two stars}{Mu\d{h}ammad ibn J\={a}bir al-Batt\={a}n\={\i} (c.~858--929), in chapter~26 of his \emph{Kit\={a}b al-Z\={\i}j al-\d{S}\={a}bi'}, composed around 880--900 in ar-Raqqah, computing the great-circle arc between two stars from their ecliptic longitudes and latitudes. Quoted in \hyperlink{reading}{\textcolor{ink}{Carlo Alfonso Nallino's Latin edition}} (\emph{Opus Astronomicum}, vol.~I, Milan 1903, pp.~38--40) beside our English from the Arabic (reader Latin pp.~299--301, English pp.~996--998). Al-Batt\={a}n\={\i} works one numerical example and poses no Diophantine problem; the question on the next page is ours.}
+
+\who{Chapter 26: the worked example (\(\Delta = 60^\circ,\ \beta_1 = 0^\circ,\ \beta_2 = 30^\circ\))}
+\begin{Speak}{latin}
+Sit arcus \(AB\), inter longitudines duarum stellarum, \(60^\circ\) longus; eius pars dimidia, scilicet arcus \(BC\), \(30^\circ\) erit. Latitudo stellae, cuius longitudo puncto \(B\) designatur, idest arcus \(BG\), sit \(30^\circ\); \om{} Si latus \(AB\) in parallelum \(GE\) multiplicatur, proveniunt \(3117^p 42'\); si latus \(GB\) in suum aequale \(EA\) multiplicatur, exeunt fere \(964^p 37'\). Horum productorum summa aequalis est quadrato \(GA\) vel \(EB\); ergo quadratum \(AG\) complectitur \(4082^p 19'\), cuius radix, idest \(63^p 54'\) circiter, erit quantitas lineae \(AG\); arcus autem \(AG\), qui est arcus chordae integrae, \(64^\circ 19'\) complectetur, \textbf{eritque veraciter distantia inter duas stellas}, quae in longitudine \(60^\circ\) tantum differebant.
+\switchcolumn
+\selectlanguage{english}
+Let the arc \(AB\) between the two stars in longitude be sixty degrees. The arc \(BG\) is therefore half that, which is thirty degrees. Let us take the latitude of the star whose position in longitude is the point \(B\) to be thirty degrees, which is the arc \(B\text{\d{T}}\). \om{} If you multiply the side \(BA\) by the side \(\text{\d{T}}H\) parallel to it, you get three thousand one hundred and seventeen parts and forty-two minutes. Multiplying \(\text{\d{T}}B\) by its equal \(HA\) gives approximately nine hundred and sixty-four parts and thirty-seven minutes. Added together, the two products equal the product of \(\text{\d{T}}A\) by itself \om{} So \(\text{\d{T}}A\) times itself is four thousand and eighty-two parts and nineteen minutes, and the root of that is approximately sixty-three parts and fifty-four minutes, which is the length of the line \(\text{\d{T}}A\). So the arc \(\text{\d{T}}A\), the arc of the full chord, is \(64^\circ 19'\). \textbf{That is the true distance between the two stars}; the distance between them at first in longitude was only sixty degrees.
+\end{Speak}
+
+\who{The general rule for stars with unequal latitudes on the same side of the ecliptic}
+\begin{Speak}{latin}
+Si latitudines in eadem plaga, sed inaequales sunt, minorem de maiore deme; residuum est tertium latus, quarto aequale. Postea cosinum latitudinis uniuscuiusque earum in sinum dimidiae differentiae longitudinalis multiplica; duorum productorum unumquodque per semidiametrum divide; \om{} Eorum chordas integras, quae sunt duplum eius quod e divisione provenit, sume, earumque alteram in alteram multiplica; productum adde quadrato chordae integrae tertii lateris, et huius summae radicem accipe; dimidiam partem radicis in arcum converte; arcum duplica, et habebis longinquitatem inter duas stellas.
+\switchcolumn
+\selectlanguage{english}
+If the latitudes differ but are in the same direction, subtract the lesser from the greater. What remains is the third side, and the fourth side is equal to it too. Keep it. Then subtract the latitude of each star from ninety, find the halved chord of what remains, and multiply it by the halved chord of half the number of degrees of longitude between them. Divide each product by the radius \om{} Find their full chords, each twice what you get by division, and multiply the two chords together. Add to the product the third side multiplied by itself. Take the root of the sum, then take half of the root you get and find its arc. Double that arc. What you get is the distance between the two stars.
+\end{Speak}
+
+\begin{Words}
+\emph{semidiameter} (radius): \(R = 60^p\) (`parts', subdivided sexagesimally into minutes and seconds).\enskip
+\emph{sinus} / halved chord: \(R\sin\theta\).\enskip
+\emph{chorda integra} / full chord: \(\operatorname{crd}\theta = 2R\sin(\theta/2)\).\enskip
+Lettering: Nallino renders the Arabic diagram's \(Z, G, \text{\d{T}}, H\) as \(F, C, G, E\); in both texts the four points \(G, B, A, E\) (or \(\text{\d{T}}, B, A, H\)) form a cyclic isosceles trapezoid in three-space, so Ptolemy's theorem gives \(AG^2 = AB\cdot GE + GB^2\). Al-Batt\={a}n\={\i}'s rounded table arithmetic gives \(64^\circ 19'\); the exact arc \(\arccos(\cos 30^\circ\cos 60^\circ)\) is \(64^\circ 20' 28''\). Bold type is ours.
+\end{Words}
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[scale=1.28]
+  % Schematic polar orthographic projection centered at pole F
+  \def\R{2.35}
+  \def\r{1.52}
+  \coordinate (F) at (0,0);
+  % Ecliptic circle arc and latitude parallel circle (illustrative radii for clarity)
+  \draw[black!30,dashed] (-130:\R) arc (-130:-50:\R);
+  \draw[black!25,dotted] (-130:\r) arc (-130:-50:\r);
+  % Points A (-120 deg) and B (-60 deg) on ecliptic, C midpoint (-90 deg)
+  \coordinate (A) at (-120:\R);
+  \coordinate (B) at (-60:\R);
+  \coordinate (C) at (-90:\R);
+  \coordinate (E) at (-120:\r);
+  \coordinate (G) at (-60:\r);
+  \coordinate (M) at (-90:\r);
+  % Meridians from pole F
+  \draw[black!55] (F) -- (A);
+  \draw[black!55] (F) -- (B);
+  \draw[black!40,dashed] (F) -- (C);
+  % Trapezoid chords AB, GE, EA, GB
+  \draw[thick] (A) -- (B) -- (G) -- (E) -- cycle;
+  % Diagonal AG (great-circle chord of distance d)
+  \draw[ink,very thick] (A) -- (G);
+  % Labels placed cleanly without overlap
+  \fill (F) circle (1.3pt) node[above] {\footnotesize \(F\) (pole)};
+  \fill (A) circle (1.3pt) node[below left] {\footnotesize \(A\)};
+  \fill (B) circle (1.3pt) node[below right] {\footnotesize \(B\)};
+  \fill (C) circle (1.1pt) node[below=1pt] {\footnotesize \(C\)};
+  \fill (E) circle (1.3pt) node[left=2pt] {\footnotesize \(E\)};
+  \fill (G) circle (1.3pt) node[right=2pt] {\footnotesize \(G\)};
+  \fill (M) circle (1.1pt) node[above=1pt] {\footnotesize \(M\)};
+  % Annotations cleanly separated
+  \node[font=\scriptsize,ink,fill=white,inner sep=1pt] at (0.14,-1.80) {\(d = \widehat{AG}\)};
+  \node[font=\scriptsize,black!70] at (1.58,-1.72) {\(\beta_2 = 30^\circ\)};
+  \node[font=\scriptsize,black!70] at (0,-2.72) {\(\Delta = \widehat{AB} = 60^\circ\)};
+  % Angle arc at pole
+  \draw[ink!70] (-120:0.46) arc (-120:-60:0.46);
+  \node[font=\scriptsize,ink!80] at (-90:0.68) {\(\Delta\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Schematic polar projection of al-Batt\={a}n\={\i}'s trapezoid \(GBAE\) (Nallino's lettering): \(\operatorname{crd}^2 d = \operatorname{crd}\Delta\cdot\operatorname{crd}\widehat{GE} + \operatorname{crd}^2\beta_2\).\par}
+\end{center}
+
+\RightPage{Rational-degree triangles on the sphere}
+
+\begin{Question}
+Consider the spherical law of cosines in ecliptic coordinates \((\beta_1, \beta_2, \Delta)\),
+\[\cos d = \sin\beta_1 \sin\beta_2 + \cos\beta_1 \cos\beta_2 \cos\Delta,\]
+for rational numbers of degrees (equivalently, rational multiples of \(\pi\)) with \(-90^\circ < \beta_1, \beta_2 < 90^\circ\), \(0^\circ < \Delta < 180^\circ\), and \(0^\circ < d < 180^\circ\), excluding the trivial families where both stars lie on the ecliptic (\(\beta_1 = \beta_2 = 0^\circ\), giving \(d = \Delta\)) or one star lies on the ecliptic with \(\Delta = 90^\circ\) (giving \(d = 90^\circ\)).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item Classify all remaining rational-degree solutions \((\beta_1, \beta_2, \Delta, d) \in \mathbf{Q}^4\).
+\item In particular, does \emph{any} rational-degree solution exist with both stars off the ecliptic and \(\Delta \ne 90^\circ\) (that is, \(\beta_1 \ne 0^\circ,\ \beta_2 \ne 0^\circ,\ \Delta \ne 90^\circ\))?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+The Diophantine question is ours, prompted by al-Batt\={a}n\={\i}'s tabulated \(64^\circ 19'\) for \(\Delta = 60^\circ, \beta_1 = 0^\circ, \beta_2 = 30^\circ\); al-Batt\={a}n\={\i} did not ask it. In a unit sphere, his general chord rule sets \(\sin(\tfrac{1}{2}s_i) = \cos\beta_i \sin(\tfrac{1}{2}\Delta)\) and computes
+\[\operatorname{crd}^2 d = \operatorname{crd} s_1 \cdot \operatorname{crd} s_2 + \operatorname{crd}^2(\beta_1 - \beta_2) = 4\cos\beta_1\cos\beta_2 \sin^2\tfrac{\Delta}{2} + 4\sin^2\tfrac{\beta_1-\beta_2}{2} = 2(1 - \cos d),\]
+which is algebraically exact and identical to \(\cos d = \sin\beta_1\sin\beta_2 + \cos\beta_1\cos\beta_2\cos\Delta\) (with \(\beta_2 \mapsto -\beta_2\) when the latitudes lie on opposite sides of the ecliptic). Writing colatitudes \(a = 90^\circ - \beta_1\), \(b = 90^\circ - \beta_2\), \(C = \Delta\), \(c = d\) turns the equation into the standard spherical law of cosines \(\cos c = \cos a \cos b + \sin a \sin b \cos C\): we are asking for all spherical triangles with three rational sides and one rational interior angle (or, dually, three rational angles and one rational side).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{The degenerate three-cosine slice} (\(\beta_1 = 0^\circ\), so \(\cos d = \cos\beta_2\cos\Delta\), and symmetrically \(\Delta = 90^\circ\), where \(\cos d = \sin\beta_1\sin\beta_2\)): product-to-sum gives \(2\cos d - \cos(\beta_2 - \Delta) - \cos(\beta_2 + \Delta) = 0\). Rational linear combinations of at most four cosines of rational angles were classified by J.\,H.~Conway and A.\,J.~Jones (1976, \emph{Acta Arith.}\ 30) and G.~Myerson (1993, \emph{Aequationes Math.}), settling this slice completely: up to signs and supplements (\(\Delta \mapsto 180^\circ-\Delta,\ d \mapsto 180^\circ-d\)), the sole nontrivial solution is \(\beta_2 = \Delta = 45^\circ,\ d = 60^\circ\) (dually \(\beta_1 = \beta_2 = 45^\circ,\ \Delta = 90^\circ,\ d = 60^\circ\)).
+\item \textbf{Vanishing sums of roots of unity:} B.~Poonen and M.~Rubinstein (1998, \emph{SIAM J.\ Discrete Math.}) classified minimal vanishing sums up to weight~12; L.~Christie, K.\,J.~Dykema, and I.~Klep (2020, \href{https://arxiv.org/abs/2008.11268}{\textcolor{ink}{arXiv:2008.11268}}) reached weight~16; M.~Perreault (2026, unrefereed Lean~4 preprints, \href{https://doi.org/10.5281/zenodo.24663507}{\textcolor{ink}{doi:10.5281/zenodo.24663507}}, \href{https://doi.org/10.5281/zenodo.24562183}{\textcolor{ink}{24562183}}) extended this to weight~17. Q.~Xue (Jul.\ 2026, unrefereed preprint, \href{https://arxiv.org/abs/2607.20907}{\textcolor{ink}{arXiv:2607.20907}}) treats structured cosine sums via low-weight classifications.
+\item \textbf{Related spherical classifications differ strictly:} K.\,S.~Kedlaya, A.~Kolpakov, B.~Poonen, and M.~Rubinstein (2020, \href{https://arxiv.org/abs/2011.14232}{\textcolor{ink}{arXiv:2011.14232}}) classify rational tetrahedra (all six pairwise angles rational); H.~Wang (\href{https://arxiv.org/abs/2312.01633}{\textcolor{ink}{arXiv:2312.01633}}; \emph{Int.\ J.\ Number Theory} 2025, \href{https://doi.org/10.1142/s179304212550054x}{\textcolor{ink}{doi:10.1142/\allowbreak s179304212550054x}}) classifies triangles with three rational sides and rational area conditionally on an open trigonometric Diophantine conjecture; T.~Huang, M.~Lal\'in, and O.~Mila (2023, \href{https://doi.org/10.5802/jtnb.1243}{\textcolor{ink}{doi:10.5802/jtnb.1243}}) require rational sines and cosines rather than rational angles.
+\end{itemize}
+
+\Part{Why it is hard.}
+Expanding both terms via product-to-sum yields a seven-cosine relation:
+\[4\cos d - 2\cos(\beta_1 - \beta_2) + 2\cos(\beta_1 + \beta_2) - \sum_{\varepsilon_1,\varepsilon_2 \in \{\pm 1\}} \cos(\beta_1 + \varepsilon_1\beta_2 + \varepsilon_2\Delta) = 0.\]
+Clearing the halves in \(2\cos\theta = e^{i\theta} + e^{-i\theta}\) gives an integer vanishing sum of roots of unity of \textbf{weight~24} (\(8 + 4 + 4 + 8\)), far past the current complete minimal-sum frontier at weight~17. While a fixed special slice (such as \(\Delta = 60^\circ\), where \(4\cos d = 3\cos(\beta_1-\beta_2) - \cos(\beta_1+\beta_2)\) collapses back to three cosines) can be checked by Conway--Jones, treating general \(\beta_1, \beta_2, \Delta\) by this route requires controlling decompositions of 24-term root-of-unity sums into cyclotomic pieces.
+
+\Part{A first evening.}
+Our script \texttt{01\_spherical.py} checks al-Batt\={a}n\={\i}'s example (\(64^\circ 20' 28''\) vs.\ his \(64^\circ 19'\)) and searches rational grids \(\frac{180^\circ}{N}\mathbf{Z}\) (allowing \(d \in \frac{180^\circ}{2N}\mathbf{Z}\), which for \(3 \mid N\) covers every rational angle with \(\cos d \in \mathbf{Q}(\zeta_{2N})^+\)). In whole degrees (\(N = 180\)), the \emph{only} nontrivial solutions (with \(0 \le \beta_1 \le |\beta_2| < 90^\circ\)) are the four 3-cosine points \((0^\circ, 45^\circ, 45^\circ, 60^\circ)\), \((0^\circ, 45^\circ, 135^\circ, 120^\circ)\), \((45^\circ, 45^\circ, 90^\circ, 60^\circ)\), and \((45^\circ, -45^\circ, 90^\circ, 120^\circ)\). In the genuine 7-cosine regime (\(\beta_1, \beta_2 \ne 0^\circ\), \(\Delta \ne 90^\circ\)), our floating-point search finds no candidates at every grid \(N \in \{12, 15, 24, 30, 42, 60, 84, 90, 120, 180, 210, 240, 270, 300, 360\}\) (covering whole degrees, half-degrees, \(2/3^\circ\), \(3/4^\circ\), \(3/5^\circ\), and \(\pi/210\)), and zero isosceles solutions (\(\beta_1 = \beta_2\), checking \(d \in \frac{180^\circ}{\operatorname{lcm}(2N,6)}\mathbf{Z}\)) up to \(N = 600\). A good first step: test thirds and fifths of a degree (\(N = 540, 900\)) or classify slices with fixed \(\Delta \in \frac{\pi}{15}\mathbf{Z}\) using weight-12/16 tables.
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, arXiv, the web, 2026 corpora, and the Left to Solve catalogue (0 hits). \emph{Read:} al-Batt\={a}n\={\i} Ch.~26 (Nallino 1903 Latin and English); Kedlaya--Kolpakov--Poonen--Rubinstein 2020; Wang 2023/2025; Xue 2026; abstracts of Perreault 2026 and Huang--Lal\'in--Mila 2023. \emph{Not opened:} full PDFs of Conway--Jones 1976, Myerson 1993, and Poonen--Rubinstein 1998 (cited via KKPR 2020 and Xue 2026).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

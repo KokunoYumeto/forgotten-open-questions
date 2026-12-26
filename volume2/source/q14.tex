@@ -1,0 +1,117 @@
+% Question 14 of Volume II
+% Volume II, Question 14: Minkowski (1896) -> Harold Davenport (1946), successive minima and packing density (n >= 4).
+\LeftPage{eine wesentliche Verallgemeinerung des in 30.\ gefundenen Theorems}{a substantial generalization of the theorem found in 30}{Hermann Minkowski (1864--1909), in \emph{Geometrie der Zahlen} (Teubner, Leipzig 1896/1910), chapter~V, \S\,53 (pp.~218--219; reader German p.~139, English p.~283), stating his Second Theorem on successive minima. Minkowski already knew the \(2^n\) bound is loose for ellipsoids and planar bodies; sharpening it by the densest lattice packing density \(\delta_L(K)\) was posed fifty years later by Harold Davenport (1946) and remains open for every dimension \(n \ge 4\).}
+
+\who{Geometrie der Zahlen, Ch.\ V, \S\,53 (pp.~218--219)}
+\begin{Speak}{ngerman}
+Indem nun hierin \(\Omega\) beliebig gross genommen werden kann, geht daraus in der That
+\[M_1^{\nu_1}\cdots M_\lambda^{\nu_\lambda} J \le 2^n\]
+hervor. Man ist damit zu folgendem Satze gelangt, der \textbf{eine wesentliche Verallgemeinerung des in 30.\ gefundenen Theorems} darstellt:
+
+Es sei \(f(x_1, \dots, x_n)\) irgend eine Function von \(x_1, \dots, x_n\), welche folgende Bedingungen erf\"ullt:
+\begin{align*}
+f(0, \dots, 0) &= 0,\\
+f(x_1, \dots, x_n) &> 0,\; \text{wenn nicht } x_1 = 0, \dots, x_n = 0 \text{ ist},\\
+f(tx_1, \dots, tx_n) &= t\,f(x_1, \dots, x_n),\; \text{wenn } t > 0 \text{ ist},\\
+f(x_1 + y_1, \dots, x_n + y_n) &\le f(x_1, \dots, x_n) + f(y_1, \dots, y_n),\\
+f(-x_1, \dots, -x_n) &= f(x_1, \dots, x_n);
+\end{align*}
+dabei besitzt das \(n\)-fache Integral \(\int dx_1\cdots dx_n\), mit lauter positiven Integrationsrichtungen \"uber den Bereich \(f(x_1, \dots, x_n) \le 1\) erstreckt, immer einen bestimmten positiven Werth \(J\). Alsdann existirt immer mindestens ein System von \(n^2\) ganzen Zahlen \(p_h^{(k)}\) \((h, k = 1, \dots, n)\), wof\"ur die Determinante \(\bigl|p_h^{(k)}\bigr|\) von Null verschieden ist und die Ungleichung
+\[f\bigl(p_1^{(1)}, \dots, p_n^{(1)}\bigr)\cdots f\bigl(p_1^{(n)}, \dots, p_n^{(n)}\bigr) \le \frac{2^n}{J}\]
+erf\"ullt ist. Der Betrag der Determinante \(\bigl|p_h^{(k)}\bigr|\) f\"allt dabei immer \(\le n!\) aus.
+\switchcolumn
+\selectlanguage{english}
+Since \(\Omega\) can be taken arbitrarily large here, this does indeed give
+\[M_1^{\nu_1}\cdots M_\lambda^{\nu_\lambda} J \le 2^n.\]
+We have thus arrived at a theorem that \textbf{substantially generalizes the one found in 30}. It reads as follows:
+
+Let \(f(x_1, \dots, x_n)\) be any function of \(x_1, \dots, x_n\) satisfying the following conditions:
+\begin{align*}
+f(0, \dots, 0) &= 0,\\
+f(x_1, \dots, x_n) &> 0,\quad \text{unless } x_1 = 0, \dots, x_n = 0,\\
+f(tx_1, \dots, tx_n) &= t\,f(x_1, \dots, x_n),\quad \text{if } t > 0,\\
+f(x_1 + y_1, \dots, x_n + y_n) &\le f(x_1, \dots, x_n) + f(y_1, \dots, y_n),\\
+f(-x_1, \dots, -x_n) &= f(x_1, \dots, x_n).
+\end{align*}
+The \(n\)-fold integral \(\int dx_1\cdots dx_n\), taken with all directions of integration positive over the region \(f(x_1, \dots, x_n) \le 1\), then always has a definite positive value \(J\). Then there is always at least one system of \(n^2\) integers \(p_h^{(k)}\) \((h, k = 1, \dots, n)\) for which the determinant \(\bigl|p_h^{(k)}\bigr|\) is nonzero and the following inequality holds:
+\[f\bigl(p_1^{(1)}, \dots, p_n^{(1)}\bigr)\cdots f\bigl(p_1^{(n)}, \dots, p_n^{(n)}\bigr) \le \frac{2^n}{J}.\]
+The absolute value of the determinant \(\bigl|p_h^{(k)}\bigr|\) is then always \(\le n!\).
+\end{Speak}
+
+\begin{Words}
+\emph{Function \(f\)} with \(f(x) \le 1\): the gauge (norm) of an origin-symmetric convex body \(K \subset \mathbf{R}^n\) of volume \(J = \operatorname{vol}(K)\).\enskip
+\(M_1^{\nu_1}\cdots M_\lambda^{\nu_\lambda}\): the product \(\lambda_1\cdots\lambda_n\) of the \(n\) \emph{successive minima} of \(K\) with respect to \(\mathbf{Z}^n\) (grouped by multiplicities \(\nu_j\)), where \(\lambda_i(K, \Lambda) = \inf\{\lambda > 0 : \dim\operatorname{span}(\lambda K \cap \Lambda) \ge i\}\).\enskip
+\emph{Theorem in 30}: Minkowski's First Theorem (\(\lambda_1^n \operatorname{vol}(K) \le 2^n \det\Lambda\)); \S\,53 sharpens \(\lambda_1^n\) to \(\lambda_1\cdots\lambda_n\). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[scale=0.88]
+  % Schematic comparison: Minkowski bound 1 vs Davenport packing factor delta_L(K) across dimensions n=2..5
+  \draw[->,black!55] (0.5,0) -- (7.8,0) node[right,font=\scriptsize] {\(n\)};
+  \draw[->,black!55] (0.8,-0.1) -- (0.8,2.35);
+  \draw[black!55,dashed] (0.8,2.05) -- (7.4,2.05) node[right,font=\scriptsize,black!75] {\(1\) (Minkowski)};
+  % Proved bars (dark): n=2 (disk pi/sqrt(12)=0.907 -> 1.86), n=3 (O_3 18/19=0.947 -> 1.94)
+  \fill[black!72] (1.35,0) rectangle (2.25,1.86);
+  \node[font=\tiny,white,align=center] at (1.80,0.93) {\(B_2\):\\ \(0.907\)};
+  \node[font=\scriptsize,below] at (1.80,0) {\(2\) (proved)};
+  \fill[black!72] (2.95,0) rectangle (3.85,1.94);
+  \node[font=\tiny,white,align=center] at (3.40,0.97) {\(O_3\):\\ \(18/19\)};
+  \node[font=\scriptsize,below] at (3.40,0) {\(3\) (Woods '56)};
+  \draw[ink!75,dashed,thick] (4.38,-0.25) -- (4.38,2.35);
+  % Open frontier: n=4 (O_4 >= 0.8248 -> 1.69), n>=5
+  \fill[ink!22] (4.70,0) rectangle (5.85,1.69);
+  \draw[ink,thick] (4.70,0) rectangle (5.85,1.69);
+  \node[font=\tiny,ink,align=center] at (5.28,0.85) {\(O_4\):\\ \(\ge 0.8248\)};
+  \node[font=\scriptsize,ink,below] at (5.28,0) {\(4\) (open)};
+  \fill[ink!14] (6.40,0) rectangle (7.20,1.25);
+  \draw[ink,dashed] (6.40,0) rectangle (7.20,1.25);
+  \node[font=\scriptsize,ink] at (6.80,0.62) {\textbf{?}};
+  \node[font=\scriptsize,ink,below] at (6.80,0) {\(n \ge 5\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Normalised bound \(\lambda_1\cdots\lambda_n \operatorname{vol}(K)/(2^n\det\Lambda) \le \delta_L(K)\): proved for \(n \le 3\) (Woods 1956) and all ellipsoids, open for all \(n \ge 4\).\par}
+\end{center}
+
+\RightPage{Davenport's conjecture on successive minima}
+
+\begin{Question}
+Let \(K \subset \mathbf{R}^n\) be a centrally symmetric convex body (\(K = -K\)) with critical determinant \(\Delta(K) = \inf\{\det\Lambda : \Lambda \cap \operatorname{int}(K) = \{0\}\}\) and densest lattice packing density \(\delta_L(K) = \operatorname{vol}(K) / (2^n \Delta(K))\). For any full-rank lattice \(\Lambda \subset \mathbf{R}^n\), let \(\lambda_1 \le \dots \le \lambda_n\) be the successive minima of \(K\) with respect to \(\Lambda\). Define the \emph{anomaly} of \(K\) by
+\[a(K) = \sup_{\Lambda} \frac{\lambda_1(K, \Lambda)\cdots \lambda_n(K, \Lambda)\,\Delta(K)}{\det(\Lambda)} = \sup_{\Lambda} \frac{\lambda_1\cdots\lambda_n \operatorname{vol}(K)}{2^n \delta_L(K)\det(\Lambda)} \ge 1.\]
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item (\textbf{Davenport's conjecture, 1946}) For every dimension \(n \ge 4\) and every centrally symmetric convex body \(K \subset \mathbf{R}^n\), does Minkowski's Second Theorem sharpen to \(a(K) = 1\), i.\,e.,
+\[\lambda_1(K, \Lambda)\cdots \lambda_n(K, \Lambda)\,\operatorname{vol}(K) \le 2^n \delta_L(K)\,\det(\Lambda)?\]
+\item Even in the smallest open dimension \(n = 4\), does \(a(K) = 1\) hold for explicit non-ellipsoidal bodies such as the 4D cross-polytope \(O_4 = \{\sum_{i=1}^4 |x_i| \le 1\}\) and the 4D bidisk \(B_2 \times B_2\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+Minkowski proved \(\lambda_1\cdots\lambda_n \operatorname{vol}(K) \le 2^n \det(\Lambda)\) in \S\,53 (for \(\Lambda = \mathbf{Z}^n\), general \(\Lambda\) by linear change of variables), while his diagonal-rescaling argument in \S\,51 yields \(a(K) = 1\) for all ellipsoids, and his planar analysis (\S\,50; 1904) settles \(n = 2\). Asking whether the factor \(\delta_L(K)\) always improves \(2^n\) in arbitrary dimension is \textbf{not} in Minkowski's text: it was posed by Harold Davenport in 1946 (and is distinct from the later \emph{discrete} lattice-point conjectures of Betke, Henk, and Wills, 1993).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Dimensions \(n \le 3\) completely settled:} H.~Davenport (\emph{Nederl.\ Akad.\ Wetensch.\ Proc.}\ 49, 1946, pp.~822--828) formulated \(a(K) = 1\) (equivalently \(\lambda_1\cdots\lambda_n \Delta(K) \le \det\Lambda\)); Minkowski already had \(n = 2\) and all ellipsoids. Building on R.\,A.~Rankin (\emph{Proc.\ Camb.\ Phil.\ Soc.}\ 49, 1953, \href{https://doi.org/10.1017/s0305004100028036}{\textcolor{ink}{doi:10.1017/s0305004100028036}}), A.\,C.~Woods (\emph{Proc.\ Camb.\ Phil.\ Soc.}\ 52, 1956, \href{https://doi.org/10.1017/s0305004100031418}{\textcolor{ink}{doi:10.1017/s0305004100031418}}) proved \(a(K) = 1\) for \textbf{all} 3-dimensional centrally symmetric convex bodies (including Minkowski's 1904 regular octahedron \(O_3\)).
+\item \textbf{Dimension \(n \ge 4\) wide open (and a 2026 contrast):} As surveyed by I.~Aliev and M.~Henk (\emph{Comm.\ Math.}\ 31(2), 2023, \S\,3 Problem~1, \href{https://doi.org/10.46298/cm.11155}{\textcolor{ink}{doi:10.46298/cm.11155}}, \href{https://arxiv.org/abs/2304.00120}{\textcolor{ink}{arXiv:2304.00120}}), Davenport's conjecture remains open for every \(n \ge 4\). By contrast, for the \emph{discrete} lattice-point conjectures of U.~Betke, M.~Henk, and J.\,M.~Wills (\emph{Discrete Comput.\ Geom.}\ 9, 1993, \href{https://doi.org/10.1007/bf02189316}{\textcolor{ink}{doi:10.1007/bf02189316}}), J.~Wang and F.~Xue (30~October 2026, \href{https://arxiv.org/abs/2610.41125}{\textcolor{ink}{arXiv:2610.41125}}, unrefereed) report a proof of the volume-minima upper bound \(\#(K \cap \Lambda) \le \frac{\operatorname{vol}(K)}{\det\Lambda}\prod_{i=1}^n(1 + \frac{i\lambda_i}{2})\) in \emph{all} dimensions, while \(\#(K \cap \Lambda) \le \prod_{i=1}^n \lfloor 2/\lambda_i + 1 \rfloor\) and Davenport's continuous conjecture both remain open for \(n \ge 4\).
+\end{itemize}
+
+\Part{Why it is hard.}
+One sufficient construction produces a \(K\)-admissible lattice of determinant \(\det(\Lambda)/(\lambda_1\cdots\lambda_n)\). For a ball, take orthonormal coordinates adapted to the flag of successive minima and divide coordinate \(i\) by \(\lambda_i\). A vector whose last nonzero coordinate is \(j\) has length at least \(\lambda_j\), so its new length is at least one. For a general body, stretching earlier coordinates can decrease the gauge.
+
+\Part{A first evening.}
+Our pure-Python script \texttt{15\_davenport\_minima.py} estimates successive minima in floating point via LLL reduction and Fincke--Pohst sphere enumeration, testing \(P(K, \Lambda) = \lambda_1\cdots\lambda_n \operatorname{vol}(K)/(2^n\det\Lambda)\) on critical lattices and 200 random lattices (100 isotropic + 100 skewed) per body:
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Body \(K\) (status) & \(n\) & ref.\ lattice \(P\) & random max \(P\) & \(\delta_L(K)\)\\\midrule
+\(O_3\) (Woods 1956, proved) & 3 & \(0.94737\) & \(0.83704\) & \(18/19 \approx 0.94737\)\\
+\(B_4\) (Minkowski, proved) & 4 & \(0.61685\) & \(0.44332\) & \(\pi^2/16 \approx 0.61685\)\\
+\(O_4\) (cross-polytope, \textbf{open}) & 4 & \(0.33333\) & \(0.57313\) & \(\gtrsim 0.82486\)\\
+\(B_2 \times B_2\) (bidisk, \textbf{open}) & 4 & \(0.82247\) & \(0.52622\) & \(\ge \pi^2/12 \approx 0.82247\)\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize Numerical tests with \texttt{15\_davenport\_minima.py}. Reference lattices: Minkowski's 1904 critical lattice for \(O_3\) (\(\Delta = 19/108\), hitting \(P/\delta_L = 1\)), \(D_4\) for \(B_4\) (hitting \(P/\delta_L = 1\)) and \(O_4\), and \(A_2 \times A_2\) for \(B_2 \times B_2\).\par}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, arXiv, the web, and the Left to Solve catalogue (0 hits for Davenport 1946). \emph{Read:} Minkowski \emph{Geometrie der Zahlen} \S\S\,50--54 (German pp.~137--140, English pp.~270--284); Aliev--Henk (2023, \texttt{arXiv:2304.00120}) and Wang--Xue (2026, \texttt{arXiv:2610.41125}). \emph{Not opened} (paywalled): full PDFs of Davenport (1946), Rankin (1953), Woods (1956), and Betke--Henk--Wills (1993).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

@@ -1,0 +1,104 @@
+% Question 2 of Volume II
+% Volume II, Question 2: Gauss (1801), Disquisitiones Arithmeticae Art. 204, simplest equivalence of indefinite forms.
+\LeftPage{hanc disquisitionem brevitatis gratia supprimimus}{to keep this account brief, we leave out this investigation}{Carl Friedrich Gauss (1777--1855), in the fifth section of the \emph{Disquisitiones arithmeticae} (Leipzig 1801), \hyperlink{reading}{\textcolor{ink}{articles~203--204}} (reader Latin pp.~159--160, English pp.~538--539), immediately after showing how every transformation between two equivalent indefinite binary quadratic forms arises from one initial transformation (art.~196) and the Pell equation \(t^2 - Du^2 = m^2\). Gauss notes that bounds on how far along the Pell sequence one must search for the simplest transformation could be put on a fixed footing, but omits the investigation; fixing a matrix norm and showing that \(|e| \le 1\) is not universal are modern.}
+
+\who{Article 203 (excerpt): all transformations from one}
+\begin{Speak}{latin}
+Si itaque forma \(\varphi\) est \((a, b, c)\), ipsius determinans \(= D\), divisor communis maximus numerorum \(a, 2b, c\) (uti semper in praec.) \(m\), atque \(t, u\) indefinite omnes numeri aequationi \(tt - Duu = mm\) satisfacientes: in casu priori omnes transformationes formae \(\varphi\) in \(\Phi\) contentae erunt sub prima formularum sequentium I \om{}
+\[\tfrac{1}{m}\bigl(\alpha t - (\alpha b + \gamma c)u\bigr),\quad \tfrac{1}{m}\bigl(\beta t - (\beta b + \delta c)u\bigr),\]
+\[\tfrac{1}{m}\bigl(\gamma t + (\alpha a + \gamma b)u\bigr),\quad \tfrac{1}{m}\bigl(\delta t + (\beta a + \delta b)u\bigr).\]
+\switchcolumn
+\selectlanguage{english}
+So let the form \(\varphi\) be \((a, b, c)\), its determinant \(= D\), the greatest common divisor of \(a, 2b, c\) be \(m\) (as throughout the preceding discussion), and let \(t, u\) range over all numbers satisfying \(tt - Duu = mm\). In the first case all transformations of \(\varphi\) into \(\Phi\) are contained in the first of the following formulas, I \om{}
+\[\tfrac{1}{m}\bigl(\alpha t - (\alpha b + \gamma c)u\bigr),\quad \tfrac{1}{m}\bigl(\beta t - (\beta b + \delta c)u\bigr),\]
+\[\tfrac{1}{m}\bigl(\gamma t + (\alpha a + \gamma b)u\bigr),\quad \tfrac{1}{m}\bigl(\delta t + (\beta a + \delta b)u\bigr).\]
+\end{Speak}
+
+\who{Article 204: seeking the simplest transformation}
+\begin{Speak}{latin}
+Perspicuum est, formulam generalem omnes transformationes exhibentem eo simpliciorem evadere, quo simplicior fuerit transformatio initialis ex qua formula est deducta. \om{} Ita e.\,g.\ positis in formula in ex.\ art.\ praec.\ inventa, \(t = 80, u = -9\), prodit transformatio simplicior quam ea a qua profecti eramus, scilicet \(29, 47, -37, -60\) \om{} Quando itaque per praecepta praecedentia formula generalis eruta est, tentari poterit, annon, tribuendo ipsis \(t, u\) valores determinatos \(\pm t', \pm u';\ \pm t'', \pm u''\) etc.\ transformatio obtineatur simplicior quam ea ex qua formula deducta fuit, in quo casu ex illa transformatione formula simplicior derivari poterit. --- Ceterum in diiudicanda simplicitate aliquid arbitrarii remanet, quod si operae pretium esset ad normam fixam revocare, nec non in progressione \(t', u';\ t'', u''\) etc.\ limites assignare possemus, ultra quos transformationes continuo minus simplices prodeant, ita ut ultra progredi opus non sit sed intra illos tentamen instituisse sufficiat: attamen quum plerumque per methodos a nobis praescriptas transformatio simplicissima vel statim vel adhibitis pro \(t, u\) valoribus \(\pm t', \pm u'\) prodire soleat, \textbf{hanc disquisitionem brevitatis gratia supprimimus}.
+\switchcolumn
+\selectlanguage{english}
+Clearly, the general formula giving all transformations becomes simpler as the initial transformation from which it is derived becomes simpler. \om{} For example, putting \(t = 80, u = -9\) in the formula found in the preceding article's example gives a simpler transformation than the one we started from, namely \(29, 47, -37, -60.\) \om{} So once we have obtained a general formula by the preceding rules, we can try giving \(t, u\) particular values \(\pm t', \pm u';\ \pm t'', \pm u''\) etc., to see whether we get a simpler transformation than the one from which the formula was derived. If so, we can derive a simpler formula from that transformation. --- Some freedom remains in judging simplicity. If it were worth the effort, we could put this on a fixed footing, and also assign bounds in the sequence \(t', u';\ t'', u''\) etc.\ beyond which the transformations become continually less simple. We would then need to try only those within the bounds, without going further. But with the methods we have given, the simplest transformation usually appears either at once or on taking \(t, u\) to have the values \(\pm t', \pm u'\). So \textbf{to keep this account brief, we leave out this investigation}.
+\end{Speak}
+
+\begin{Words}
+\emph{forma} \((a, b, c)\): \(ax^2 + 2bxy + cy^2\), of determinant \(D = b^2 - ac > 0\) (nonsquare) and divisor \(m = \gcd(a, 2b, c)\).\enskip
+\emph{transformatio} \(\alpha, \beta, \gamma, \delta\): substituting \(x = \alpha x' + \beta y'\), \(y = \gamma x' + \delta y'\) with matrix \(M = \bigl(\begin{smallmatrix}\alpha&\beta\\\gamma&\delta\end{smallmatrix}\bigr) \in \mathrm{SL}_2(\mathbf{Z})\) (proper, \(\det = 1\)) or \(\det = -1\) (improper).\enskip
+\emph{methodi praescriptae}: art.~183 reduces any form via right neighbors \((a,b,c) \mapsto (c, b', (b'^2-D)/c)\) with \(b' \equiv -b \pmod{|c|}\) and \(\sqrt{D} - |c| < b' < \sqrt{D}\) until \(|a_{m+1}| \ge |a_m|\); art.~196 joins the reduced forms of \(\varphi\) and \(\Phi\) forward along the reduced period.\enskip
+\(t', u';\ t'', u''\): the successive positive solutions of \(t^2 - Du^2 = m^2\) (art.~200). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[scale=0.92]
+  % Schematic hyperbolic upper half-plane geodesic gamma_phi and orbit U^e M_0(i)
+  \draw[->,black!55] (-4.4,0) -- (4.5,0) node[right,font=\scriptsize] {\(\mathbf{R}\)};
+  \draw[black!25,dashed] (0,0) -- (0,2.55);
+  % Geodesic semicircle centered at x=0.4, radius 2.2
+  \draw[ink!55,thick] (-1.8,0) arc (180:0:2.2);
+  \node[font=\scriptsize,ink] at (2.82,0.42) {\(\gamma_\varphi\)};
+  % Point i
+  \fill (0,1.25) circle (1.7pt) node[left,font=\scriptsize] {\(i\)};
+  % Orthogonal geodesic (schematic) from i to geodesic
+  \draw[black!40,dotted,thick] (0,1.25) -- (0.12,2.18);
+  % Orbit points along curve near geodesic (schematic shifts by 2 log eps)
+  \coordinate (p0) at (2.15,1.32);
+  \coordinate (pm1) at (1.15,2.07);
+  \coordinate (pm2) at (-0.15,2.13);
+  \coordinate (pm3) at (-1.35,1.34);
+  \draw[ink,->,>=stealth,thick] (2.05,1.46) to[bend right=14] (1.28,2.02);
+  \draw[ink,->,>=stealth,thick] (1.00,2.12) to[bend right=12] (0.02,2.16);
+  \draw[ink,->,>=stealth,thick] (-0.30,2.09) to[bend right=14] (-1.22,1.48);
+  \fill[ink] (p0) circle (1.8pt) node[right,font=\scriptsize] {\(M_0(i)\ (e=0)\)};
+  \fill[ink] (pm1) circle (1.8pt) node[above right,font=\scriptsize] {\(U^{-1}M_0(i)\)};
+  \fill[ink] (pm2) circle (2.2pt) node[above left,font=\scriptsize] {\textbf{\(U^{-2}M_0(i)\)}};
+  \fill[ink] (pm3) circle (1.8pt) node[left,font=\scriptsize] {\(U^{-3}M_0(i)\)};
+  \node[font=\scriptsize,black!65] at (0.55,1.72) {\(2\ln\varepsilon\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Minimizing \(\|U^e M_0\|_F^2 = 2\cosh d_{\mathbf{H}}(i, U^e M_0(i))\) shifts \(M_0(i)\) in steps of \(2\ln\varepsilon\) parallel to the axis geodesic \(\gamma_\varphi\) toward \(i\).\par}
+\end{center}
+
+\RightPage{The simplest equivalence of indefinite forms}
+
+\begin{Question}
+Let \(\varphi = (a, b, c)\) and \(\Phi\) be properly equivalent indefinite binary quadratic forms of positive nonsquare determinant \(D = b^2 - ac\) and content \(m = \gcd(a, 2b, c)\). Let \(M_0 \in \mathrm{SL}_2(\mathbf{Z})\) be the transformation produced by Gauss's article~196 algorithm (reducing \(\varphi\) and \(\Phi\) by article~183 and walking forward along the reduced period), and let
+\[U = \frac{1}{m}\begin{pmatrix}t' - bu' & -cu' \\ au' & t' + bu'\end{pmatrix} \in \mathrm{SL}_2(\mathbf{Z})\]
+be the fundamental automorph of \(\varphi\) from the least positive solution \((t', u')\) of \(t^2 - Du^2 = m^2\). Measure simplicity by the Frobenius norm \(\|M\|_F = \sqrt{\alpha^2 + \beta^2 + \gamma^2 + \delta^2}\) (or by \(\|M\|_\infty = \max|\text{entry}|\), or \(\|M\|_1 = \sum|\text{entry}|\)).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item Is there a finite universal constant \(E\) such that every pair \((\varphi, \Phi)\) admits a norm-minimizing exponent \(e \in \mathbf{Z}\) for \(U^e M_0\) with \(|e| \le E\)?
+\item What is the sharp universal value of \(E\)? In particular, since \(|e| = 2\) already occurs for primitive forms (\(m = 1\)), does \(|e| \le 2\) hold for all \(D, m, \varphi, \Phi\)?
+\item For which pairs \((D, m)\) (or fundamental units \(\varepsilon = (t' + u'\sqrt{D})/m\)) does Gauss's rule of thumb \(|e| \le 1\) hold universally, and for which can \(|e| = 2\) occur?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+In article~204 Gauss explicitly remarks that one could put simplicity `on a fixed footing' and assign bounds in the Pell sequence \((t', u'), (t'', u''), \dots\) beyond which transformations grow steadily less simple, adding that his method usually hits the simplest at \(e = 0\) or \(|e| = 1\). For any fixed pair, the Frobenius norm satisfies \(\|U^e M_0\|_F^2 = c_1 \varepsilon^{2e} + c_2 \varepsilon^{-2e} + c_3\) with \(c_1, c_2 > 0\) (strictly convex in \(e\)), which gives an immediate per-instance stopping rule. Fixing a concrete matrix norm and asking for the \emph{universal} sharp bound on \(|e|\) across all forms is our formalization of Gauss's omitted investigation.
+
+\Part{What has happened since.}
+Modern accounts of binary quadratic forms---such as J.~Buchmann and U.~Vollmer, \emph{Binary Quadratic Forms} (Springer, 2007)---analyze reduction cycles, Shanks's infrastructure (1972), and fast equivalence algorithms via giant steps rather than minimizing the size of the raw transformation matrix produced by Gauss's articles~183 and~196. We found no published theorem establishing a sharp universal bound on the optimal Pell exponent \(e\) for Gauss's article~196 construction, nor determining whether \(|e| \le 2\) always suffices.
+
+\Part{Why it is hard.}
+For \(M \in \mathrm{SL}_2(\mathbf{Z})\), the identity \(\|M\|_F^2 = \operatorname{tr}(M^{\mathsf T}M) = 2\cosh d_{\mathbf{H}}(i, M(i))\) turns minimizing \(\|U^e M_0\|_F\) into minimizing the hyperbolic distance from \(i\) to the orbit \(U^e M_0(i)\), which moves along a hypercycle parallel to the axis geodesic \(\gamma_\varphi\) connecting the roots of \(\varphi\), translating by \(2\ln\varepsilon\) per step. Article~196 factors \(M_0 = M_1 M_p M_2^{-1}\). Project \(i\) and \(M_0(i)\) orthogonally to the axis. The continuous minimizing exponent is the signed distance from the second foot to the first, divided by \(2\ln\varepsilon\), with positive direction given by \(U\). Indeed, at fixed perpendicular distances the hyperbolic cosine of the distance is an increasing affine function of the hyperbolic cosine of this axial separation. Proving a sharp universal bound requires controlling the worst-case overshoot of Gauss's asymmetric right-neighbor rule (\(\sqrt{D} - |c| < b' < \sqrt{D}\)) along the Farey tessellation across all \(D\), especially when \(\varepsilon\) is tiny: \(\varepsilon = (3+\sqrt{5})/2 \approx 2.618\) at \(D = 5, m = 2\) and \(\varepsilon = 2 + \sqrt{3} \approx 3.732\) at \(D = 3, m = 1\).
+
+\Part{A first evening.}
+Our script \texttt{02\_gauss204.py} implements Gauss's exact articles~183, 196, and~203, verifies his article~204 example at \(D = 79\) (\(\|M_0\|_F^2 = 18\,243\) drops to \(8\,019\) at \(t = 80, u = -9\)), and \textbf{shows that \(|e| = 2\) already occurs for primitive forms (\(m = 1\))}, so Gauss's \(|e| \le 1\) rule of thumb (`usually') is not universal. At \(D = 3, m = 1\) (\((t',u') = (2,1)\)), take \(\varphi = (-3, 3, -2)\) and \(\Phi = (1, -5, 22)\): both reduce by article~183 to \((1, 1, -2)\), giving \(M_0 = \bigl(\begin{smallmatrix}-3 & 10\\ -7 & 23\end{smallmatrix}\bigr)\) with \((\|M\|_F^2, \|M\|_\infty, \|M\|_1) = (687, 23, 43)\); \(e = -1\) gives \((70, 7, 14)\); the strict unique optimum in all three norms is \textbf{\(e = -2\)}, \(U^{-2}M_0 = \bigl(\begin{smallmatrix}-1 & 6\\ -1 & 5\end{smallmatrix}\bigr)\) with \((63, 6, 13)\) (and the same \(M_0\) arises if article~183 stops as soon as any reduced form is hit). Swapping \(\varphi\) and \(\Phi\) gives \(e = +2\) under Gauss's literal article~183 stopping rule; at \(D = 5, m = 2\), \(\varphi = (-10, 5, -2)\) and \(\Phi = (2, -7, 22)\) likewise have strict unique optimum \(e = -2\) (\(367 \to 83 \to 70\)).
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrrrcrrrr@{}}\toprule
+\(D\) & \(m\) & \((t',u')\) & \(\varepsilon\) & \(e=-2\) & \(e=-1\) & \(e=0\) & \(e=+1\) & \(e=+2\)\\\midrule
+5 & 2 & \((3,1)\) & \(2.618\) & 18 & 619 & 1\,180 & 183 & 0\\
+3 & 1 & \((2,1)\) & \(3.732\) & 4 & 435 & 1\,116 & 432 & 13\\
+8 & 1 & \((3,1)\) & \(5.828\) & 3 & 427 & 1\,112 & 458 & 0\\
+2 & 1 & \((3,2)\) & \(5.828\) & 0 & 509 & 1\,473 & 18 & 0\\
+15 & 1 & \((4,1)\) & \(7.873\) & 0 & 406 & 1\,132 & 462 & 0\\
+79 & 1 & \((80,9)\) & \(159.99\) & 0 & 569 & 1\,431 & 0 & 0\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize Optimal Frobenius exponent \(e\) over 2\,000 random equivalent pairs per \((D,m)\) in \texttt{02\_gauss204.py}. Adversarial shear sweeps also reach \(|e| = 2\) at \(D = 15\) (\(x^* = \pm 1.64\)) and \(x^* = -1.998\) at \(D = 5, m = 2\), never reaching \(|e| = 3\).\par}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, the web, 2026 corpora, and the Left to Solve catalogue (0 hits). \emph{Read:} Gauss, \emph{Disquisitiones arithmeticae}, arts.~183, 185--186, 195--198, 203--204 (Latin and English). \emph{Not opened:} Buchmann and Vollmer (2007).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

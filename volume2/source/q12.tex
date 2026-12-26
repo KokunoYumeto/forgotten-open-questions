@@ -1,0 +1,104 @@
+% Question 12 of Volume II
+% Volume II, Question 12: Hermite (1877-1882/1885), § XXXVII, accessory constants of higher Picard equations.
+\LeftPage{une question difficile et importante, que je n'ai pas abord\'ee au del\`a de $n=2$}{a difficult and important question, which I have not taken up beyond $n=2$}{Charles Hermite (1822--1901), in \emph{Sur quelques applications des fonctions elliptiques} (serialized in \emph{Comptes rendus} 1877--1882; collected Paris 1885; \emph{\OE uvres} III), \S\,XXXVII (pp.~99--101; reader French pp.~73--75, English pp.~174--176). Constructing the general \(n\)th-order doubly periodic linear ODE with unipolar elliptic solutions of the second kind, Hermite poses directly the problem of determining its accessory constants from the single-valuedness condition for \(n \ge 3\).}
+
+\who{Section XXXVII: linear equations of order \(n\) with unipolar elliptic solutions}
+\begin{Speak}{french}
+Si l'on pose \(y = C_1 f_1(u) + C_2 f_2(u) + \dots + C_n f_n(u)\), l'\'equation diff\'erentielle lin\'eaire d'ordre \(n\), admettant cette expression analytique pour int\'egrale, se pr\'esente sous la forme suivante \om{} \(\Phi_0(u)y^n + \Phi_1(u)y^{n-1} + \dots + \Phi_n(u)y\) \om{} Il en r\'esulte qu'en d\'ecomposant en \'el\'ements simples les quotients \(\frac{\Phi_i(u)}{\Phi_0(u)}\), qui sont des fonctions doublement p\'eriodiques de premi\`ere esp\`ece, on aura
+\[\begin{aligned}
+\frac{\Phi_i(u)}{\Phi_0(u)} &= \text{const.} + A_1\frac{H'(u-a_1)}{H(u-a_1)} + \dots \\
+&\quad + A_n\frac{H'(u-a_n)}{H(u-a_n)} + A_0\frac{H'(u)}{H(u)},
+\end{aligned}\]
+avec la condition \(A_0 = -(A_1 + A_2 + \dots + A_n)\). \om{}
+
+La d\'etermination des constantes \(A_1, A_2, \dots\), qui entrent dans ces expressions des coefficients de l'\'equation lin\'eaire, par la condition que les solutions soient des fonctions uniformes, est \textbf{une question difficile et importante, que je n'ai pas abord\'ee au del\`a du cas le plus simple de \(n = 2\)} ; je me borne \`a donner la forme analytique g\'en\'erale de ces coefficients et \`a observer que, chacune des fonctions \(f_i(u)\) contenant deux arbitraires, l'\'equation diff\'erentielle en renferme en tout \(2n\). \om{}
+
+Introduisons donc la condition \(\Phi_0(u) = \text{const.}\) pour amener la disparition des points \`a apparence singuli\`ere \(u = a_1, a_2, \dots, a_n\) \om{} On a, en cons\'equence, les expressions suivantes des coefficients, en rempla\c{c}ant \(u\) par \(u + iK'\), afin de nous rapprocher autant que possible de l'\'equation de Lam\'e :
+\[\Phi_2(u) = \alpha_0 + \alpha_1 \operatorname{sn}^2 u,\qquad \Phi_3(u) = \beta_0 + \beta_1 \operatorname{sn}^2 u + \beta_2 D_u\operatorname{sn}^2 u,\]
+\[\Phi_4(u) = \gamma_0 + \gamma_1 \operatorname{sn}^2 u + \gamma_2 D_u\operatorname{sn}^2 u + \gamma_3 D_u^2\operatorname{sn}^2 u, \qquad \dots\]
+La question de d\'eterminer les constantes \(\alpha_0, \alpha_1, \dots\), de mani\`ere \`a r\'ealiser compl\`etement la condition que l'int\'egrale soit une fonction uniforme, offre, comme on le voit, beaucoup d'int\'er\^et.
+\switchcolumn
+\selectlanguage{english}
+If we put \(y = C_1 f_1(u) + C_2 f_2(u) + \dots + C_n f_n(u)\), the linear differential equation of order \(n\) that has this analytical expression as its integral takes the following form \om{} \(\Phi_0(u)y^n + \Phi_1(u)y^{n-1} + \dots + \Phi_n(u)y\) \om{} It follows that if we decompose the quotients \(\frac{\Phi_i(u)}{\Phi_0(u)}\), which are doubly periodic functions of the first kind, into simple elements, we will have
+\[\begin{aligned}
+\frac{\Phi_i(u)}{\Phi_0(u)} &= \text{const.} + A_1\frac{H'(u-a_1)}{H(u-a_1)} + \dots \\
+&\quad + A_n\frac{H'(u-a_n)}{H(u-a_n)} + A_0\frac{H'(u)}{H(u)},
+\end{aligned}\]
+with the condition \(A_0 = -(A_1 + A_2 + \dots + A_n)\). \om{}
+
+Determining the constants \(A_1, A_2, \dots\), that enter these expressions for the coefficients of the linear equation, by requiring the solutions to be single-valued functions, is \textbf{a difficult and important question, which I have not taken up beyond the simplest case, \(n = 2\)}; I will confine myself to giving the general analytical form of these coefficients and noting that, since each of the functions \(f_i(u)\) contains two arbitrary quantities, the differential equation contains \(2n\) in all. \om{}
+
+Let us therefore introduce the condition \(\Phi_0(u) = \text{const.}\) to make the apparently singular points \(u = a_1, a_2, \dots, a_n\) disappear \om{} Consequently, on replacing \(u\) by \(u + iK'\) to come as close as possible to Lam\'e's equation, we have the following expressions for the coefficients:
+\[\Phi_2(u) = \alpha_0 + \alpha_1 \operatorname{sn}^2 u,\qquad \Phi_3(u) = \beta_0 + \beta_1 \operatorname{sn}^2 u + \beta_2 D_u\operatorname{sn}^2 u,\]
+\[\Phi_4(u) = \gamma_0 + \gamma_1 \operatorname{sn}^2 u + \gamma_2 D_u\operatorname{sn}^2 u + \gamma_3 D_u^2\operatorname{sn}^2 u, \qquad \dots\]
+Finding the constants \(\alpha_0, \alpha_1, \dots\), in such a way as to meet in full the condition that the integral be a single-valued function is, as we see, a question of great interest.
+\end{Speak}
+
+\begin{Words}
+\emph{fonctions doublement p\'eriodiques de seconde esp\`ece, unipolaires}: Floquet--Bloch solutions \(f_j(u) = \frac{H'(0)\Theta(u+\omega_j)}{H(u)\Theta(\omega_j)} e^{(\lambda_j - \Theta'(\omega_j)/\Theta(\omega_j))u}\) having a single simple pole at \(u = 0\) per period parallelogram and constant multipliers \(\mu_j, \mu_j'\) across the two periods \(2K, 2iK'\).\enskip
+\(H(u), \Theta(u)\): Jacobi's theta functions (\(\operatorname{sn} u = k^{-1/2} H(u)/\Theta(u)\)); \(H'/H\) plays the role of Weierstrass \(\zeta\).\enskip
+\emph{points \`a apparence singuli\`ere} \(a_1, \dots, a_n\): zeros of the Wronskian \(\Phi_0(u)\), which appear as simple poles in the ODE coefficients \(\Phi_i/\Phi_0\) even though every solution \(y\) is regular there.\enskip
+\emph{fonctions uniformes}: meromorphic (single-valued, logarithm-free) solutions on \(\mathbf{C}\) (Hermite writes \(y^n\) for the \(n\)th derivative \(y^{(n)}\)). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[scale=0.82]
+  % Left: General unipolar ODE period parallelogram with pole 0 and n apparent singularities a_1..a_n
+  \fill[ink!5] (0,0) -- (3.6,0) -- (4.2,2.1) -- (0.6,2.1) -- cycle;
+  \draw[ink!75,thick] (0,0) -- (3.6,0) -- (4.2,2.1) -- (0.6,2.1) -- cycle;
+  \node[font=\tiny,below] at (1.8,0) {\(2K\)};
+  \node[font=\tiny,left] at (0.3,1.05) {\(2iK'\)};
+  \fill[ink] (0,0) circle (2.2pt) node[below left,font=\tiny,ink] {\(0\)};
+  \fill[white,draw=ink,thick] (1.3,0.75) circle (2.0pt) node[above,font=\tiny] {\(a_1\)};
+  \fill[white,draw=ink,thick] (2.2,1.35) circle (2.0pt) node[above,font=\tiny] {\(a_2\)};
+  \fill[white,draw=ink,thick] (3.1,0.65) circle (2.0pt) node[above,font=\tiny] {\(a_n\)};
+  \node[font=\tiny,black!65] at (2.1,0.35) {\(\Phi_0(a_j)=0\) (\(2n\) params)};
+  % Arrow to specialization
+  \draw[->,>=stealth,thick,ink] (4.55,1.05) -- (6.05,1.05) node[midway,above,font=\tiny,ink] {\(a_j \to 0\)} node[midway,below,font=\tiny,black!65] {\(\Phi_0=\text{const.}\)};
+  % Right: Lamé-type specialization (single effective pole at iK')
+  \fill[ink!5] (6.4,0) -- (10.0,0) -- (10.6,2.1) -- (7.0,2.1) -- cycle;
+  \draw[ink!75,thick] (6.4,0) -- (10.0,0) -- (10.6,2.1) -- (7.0,2.1) -- cycle;
+  \fill[ink] (7.0,2.1) circle (2.3pt) node[above left,font=\tiny,ink] {\(iK'\)};
+  \node[font=\tiny,black!70,align=center] at (8.5,1.05) {single effective pole\\ order \(\le i\) in \(\Phi_i\)\\ (\(n-1\) params)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Hermite's two \S\,XXXVII families on \(E = \mathbf{C}/\Lambda\): general unipolar equations with \(n\) apparent singularities \(a_j\) (left) and Lam\'e-type equations (right).\par}
+\end{center}
+
+\RightPage{Accessory constants of higher Picard equations}
+
+\begin{Question}
+Fix a complex period lattice \(\Lambda = 2K\mathbf{Z} + 2iK'\mathbf{Z}\) and an order \(n \ge 3\). Consider an \(n\)th-order doubly periodic Fuchsian linear ODE on the elliptic curve \(E = \mathbf{C}/\Lambda\),
+\[y^{(n)} + \sum_{i=1}^{n} q_i(u)\, y^{(n-i)} = 0,\]
+in either Hermite's general unipolar form (with simple apparent singularities at \(a_1, \dots, a_n\) and residues \(A_j^{(i)}\) in \(q_i = \Phi_i/\Phi_0\)) or his apparent-singularity-free Lam\'e-type specialization (\(q_1 = 0\) and each \(q_i\) elliptic with a single pole at \(u = iK'\) of order \(\le i\)).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item Give an explicit, closed-form algebraic or theta-function parametrization of the variety of accessory constants \(A_j^{(i)}\) (and constant terms) for which \emph{every} local solution is single-valued (meromorphic) on \(\mathbf{C}\)---the elliptic Picard property---for arbitrary order \(n \ge 3\) and arbitrary pole configurations.
+\item Even in Hermite's apparent-singularity-free specialization, classify all irreducible components of the accessory-constant variety (their dimensions, degrees, and relation to spectral curves of the Gel'fand--Dickey / KP hierarchy) for general \(n \ge 5\) (and higher pole orders for \(n \ge 3\)).
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+In \S\,XXXVII Hermite asks how to choose the constants, first for the unipolar family and then for the Lam\'e-type subfamily. He recounts the two third-order types and the fourth-order types A--D in \S\,XXXVIII. The questions about components and spectral curves are ours.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Order two with spectral parameter.} F.~Gesztesy and R.~Weikard (\emph{Acta Math.}\ 176, 1996, \href{https://doi.org/10.1007/bf02547336}{\textcolor{ink}{doi:10.1007/bf02547336}}; \emph{Bull.\ AMS} 35, 1998, \href{https://doi.org/10.1090/s0273-0979-98-00765-4}{\textcolor{ink}{doi:10.1090/s0273-0979-98-00765-4}}) proved that \(y'' = (q(u) + h)y\) is an elliptic Picard equation for all \(h\) iff \(q\) is an algebro-geometric finite-gap KdV potential; A.~Treibich (\emph{Sb.\ Math.}\ 216, 2025, \href{https://doi.org/10.4213/sm10108e}{\textcolor{ink}{doi:10.4213/sm10108e}}) refined the tangential-cover parametrization, and generalized Lam\'e equations remain active in 2026 (Z.~Chen, T.-J.~Kuo, and C.-S.~Lin, \emph{Adv.\ Math.}, 2026, \href{https://doi.org/10.1016/j.aim.2026.111231}{\textcolor{ink}{doi:10.1016/j.aim.2026.111231}}; unrefereed preprints \href{https://arxiv.org/abs/2604.21880}{\textcolor{ink}{arXiv:2604.21880}} and \href{https://arxiv.org/abs/2607.18041}{\textcolor{ink}{arXiv:2607.18041}}).
+\item \textbf{Higher order \(n \ge 3\):} R.~Weikard (\emph{Electron.\ J.\ Qual.\ Theory Differ.\ Equ.}\ 2000, \href{https://doi.org/10.14232/ejqtde.2000.1.8}{\textcolor{ink}{doi:10.14232/ejqtde.2000.1.8}}) treats a related singly periodic problem (Theorem~1). In our doubly periodic setting, translations by the periods commute on a meromorphic solution space and hence have a common eigenvector. A basis of Bloch solutions requires simultaneous diagonalizability (consider \(y''=0\)). R.~Dickson, F.~Gesztesy, and K.~Unterkofler (\emph{Rev.\ Math.\ Phys.}\ 11, 1999, \href{https://doi.org/10.1142/s0129055x9900026x}{\textcolor{ink}{doi:10.1142/s0129055x9900026x}}) characterized the \(n = 3\) Boussinesq hierarchy. Yet for general \(n \ge 3\) with arbitrary apparent singularities or higher-order poles, we found no general formula for \(A_j^{(i)}\).
+\end{itemize}
+
+\Part{Why it is hard.}
+For any fixed \(n\) and fixed integer indicial exponents at each pole, Frobenius expansion yields an algorithmic system of polynomial no-logarithm conditions in the accessory constants. Some equations at higher resonances become redundant, as in the two examples below. For several poles, the same elliptic coefficients must meet the conditions at every pole.
+
+\Part{A first evening.}
+Our SymPy script \texttt{13\_picard\_ode.py} expands \(P(\varepsilon) = k^2\operatorname{sn}^2(iK' + \varepsilon) = \operatorname{sn}^{-2}(\varepsilon)\) and checks the Frobenius no-logarithm conditions for Hermite's Lam\'e-type equations at \(n = 3\) and \(n = 4\):
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+\item \textbf{Order \(n = 3\) (Hermite \S\,XXXVIII):} Picard's equation \(y''' + (\alpha - 6P)y' + \beta y = 0\) has indicial roots \(\{-1, 0, 4\}\) and both no-log residuals vanish identically (\(\alpha, \beta\) free). Mittag-Leffler's second type \(y''' + (\alpha - 3P)y' + (\beta + \gamma P - \tfrac{3}{2}P')y = 0\) has roots \(\{-1, 1, 3\}\); resonance at \(\rho = 1\) gives Hermite's parabola \(3(\alpha - 1 - k^2) + \gamma^2 = 0\), on which the \(\rho = 3\) residual vanishes automatically.
+\item \textbf{Order \(n = 4\) (Hermite \S\,XXXVIII, eq.\ D, Mittag-Leffler; roots \(\{-1, 1, 2, 4\}\)):} Writing \(y^{(4)} + (a_0 - 4P)y'' + (b_0 + b_1 P - 4P')y' + (g_0 + g_1 P + g_2 P' - \tfrac{4}{3}P'')y = 0\), the resonances at \(\rho = 1, 2\) cut out the nonlinear 3-parameter variety matching Hermite's two exact conditions in \S\,XXXVIII:
+\[b_1 = 2g_2,\qquad g_1 = \tfrac{8}{3}(1+k^2) - 2a_0 - g_2^2,\qquad b_0 = g_2\bigl(a_0 + \tfrac{1}{2}g_2^2 - 2(1+k^2)\bigr),\]
+on which the \(\rho = 4\) no-log residual vanishes identically, leaving \((a_0, g_0, g_2)\) free.
+\end{itemize}
+Next step: add a single apparent singularity \(a_1 \neq 0\) at \(n = 3\) and compute the coupled algebraic variety of \((A_1^{(i)}, a_1)\) using the residue constraints at both \(u = 0\) and \(u = a_1\).
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, arXiv, the web, and the Left to Solve catalogue (0 hits). \emph{Read:} Hermite \S\S\,XXXVII--XXXIX (French pp.~73--77, English pp.~174--178). \emph{Not opened:} full PDFs of Dickson--Gesztesy--Unterkofler (1999) and Treibich (2025). See also Weikard (2000), Thm.~1.\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

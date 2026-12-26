@@ -1,0 +1,74 @@
+% Question 9 of Volume II
+% Volume II, Question 9: Dirichlet (1857) — Real-analytic non-integrability of Dirichlet's fluid ellipsoid
+\LeftPage{zur Zur\"uckf\"uhrung desselben auf Quadraturen}{to reduce it to quadratures}{Gustav Lejeune Dirichlet, in his preliminary notice \emph{Untersuchungen \"uber ein Problem der Hydrodynamik} (\emph{Nachrichten} of the G\"ottingen Society, 1857, no.~14, pp.~205--207; \emph{Werke} II, paper~XX), summarizing his last great memoir (completed after his death by R.~Dedekind). Having reduced the 3D free-boundary PDE of a self-gravitating fluid ellipsoid to a finite system of ODEs, he notes that the known conserved quantities fall short:}
+
+\who{Dirichlet, 1857. The general theorem and the shortage of first integrals}
+\begin{Speak}{ngerman}
+\glqq Hat eine homogene incompressible Fl\"ussigkeit, die an ihrer Oberfl\"ache einen constanten oder nur mit der Zeit ver\"anderlichen Druck erleidet, anf\"anglich die Gestalt eines Ellipsoides; ist ferner die anf\"angliche Bewegung in zwei einfachere zerlegbar \om, so wird die Fl\"ussigkeit in der in Folge eines solchen Anfangszustandes entstehenden Bewegung auch zu jeder sp\"ateren Zeit die Gestalt eines Ellipsoides haben, welches mit dem urspr\"unglichen concentrisch ist, dessen Axen sich aber im Allgemeinen mit der Zeit an Richtung und Gr\"osse \"andern. \om\grqq{}
+
+Zur vollst\"andigen Kenntniss der Bewegung, deren allgemeine Beschaffenheit soeben angegeben worden ist, wird die Bestimmung von 9 Functionen der Zeit erfordert, welche durch eben so viel Gleichungen, eine endliche und 8 Differentialgleichungen zweiter Ordnung definirt werden. Von diesen letzteren lassen sich allgemein 7 Integrale erster Ordnung aufstellen, \textbf{die jedoch zur vollst\"andigen L\"osung des Problems d.\,h.\ zur Zur\"uckf\"uhrung desselben auf Quadraturen nicht ausreichen}, wenn nicht die anf\"angliche Gestalt und der im ersten Augenblick stattfindende Bewegungszustand, welcher 8 willk\"urliche Elemente einschliesst, weiteren Beschr\"ankungen unterworfen werden.
+
+Unter den auf Quadraturen zur\"uckf\"uhrbaren F\"allen ist der einfachste, welcher allein hier erw\"ahnt werden kann, der, wo die Masse urspr\"unglich die Form eines Umdrehungsellipsoides hat und keine anf\"anglichen Geschwindigkeiten vorhanden sind. Die Bewegung besteht dann aus isochronen Schwingungen, in welchen die Fl\"ussigkeit durch die Kugelgestalt hindurchgehend abwechselnd die Form eines verl\"angerten und die eines abgeplatteten Ellipsoides annimmt.
+\switchcolumn\selectlanguage{english}
+``If a homogeneous incompressible fluid subjected at its surface to a pressure that is constant or varies only with time initially has the shape of an ellipsoid; and if, further, the initial motion can be decomposed into two simpler motions \om, then in the motion arising from such an initial state the fluid will also have, at every later time, the shape of an ellipsoid concentric with the original one, but whose axes will in general change in direction and length with time. \om''
+
+To know completely the motion whose general character has just been described, we must determine 9 functions of time, defined by as many equations, one finite equation and 8 second-order differential equations. For these last equations, 7 first integrals can be written down in general, \textbf{but they are not enough to solve the problem completely, that is, to reduce it to quadratures}, unless further restrictions are placed on the initial shape and on the state of motion at the first instant, which comprises 8 arbitrary elements.
+
+Of the cases that can be reduced to quadratures, the simplest, and the only one that can be mentioned here, is the one in which the mass initially has the shape of an ellipsoid of revolution and there are no initial velocities. The motion then consists of isochronous oscillations in which the fluid, passing through the spherical shape, alternately takes the form of a prolate and an oblate ellipsoid.
+\end{Speak}
+
+\begin{Words}
+\emph{9 Functionen der Zeit}: the entries of the \(3\times 3\) deformation matrix \(F(t)\) with \(\det F(t) = 1\) (the \emph{endliche Gleichung} of incompressibility).\enskip
+\emph{7 Integrale erster Ordnung}: three components of angular momentum, three of Kelvin circulation (vorticity), and mechanical energy (\emph{vis viva}), written out in \S\,5 of Dedekind's posthumous completion (\emph{Werke} II, paper~XXV).\enskip
+\emph{isochrone Schwingungen}: periodic oscillations of equal successive cycles (not amplitude-independent; the period grows sharply with amplitude, see opposite).
+\end{Words}
+
+\vspace{3pt}
+{\centering
+\includegraphics[width=0.69\textwidth]{q09_poincare.png}\par
+{\scriptsize Computed Poincar\'e section (\(a = b\), \(\dot a > \dot b\)) of the triaxial irrotational ellipsoid at fixed energy \(H = -1.78\): islands in a scattered region suggest mixed dynamics. This is numerical evidence.\par}}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Is Dirichlet's oscillating fluid ellipsoid real-analytically non-integrable?}
+
+\begin{Question}
+Consider the simplest triaxial reduction beyond Dirichlet's integrable axisymmetric case: an irrotational, non-rotating homogeneous self-gravitating incompressible fluid ellipsoid whose semiaxes \((a(t), b(t), c(t))\) lie on the volume-preserving surface \(\Sigma = \{(a,b,c) \in \mathbf{R}_{>0}^3 : abc = 1\}\). After rescaling time so \(2\pi G\rho = 1\), the motion is a 2-degree-of-freedom real-analytic Hamiltonian system on \(T^*\Sigma \cong \mathbf{R}^4\) with kinetic metric \(\frac{1}{2}(\dot a^2 + \dot b^2 + \dot c^2)\) and Hamiltonian
+\[H = \frac{1}{2}\bigl(\dot a^2 + \dot b^2 + \dot c^2\bigr) - \int_0^\infty \frac{ds}{\sqrt{(a^2 + s)(b^2 + s)(c^2 + s)}}.\]
+Because the potential \(U(a,b,c) = -2 R_F(a^2, b^2, c^2)\) vanishes as any semiaxis tends to \(0\) or \(\infty\) and achieves its unique minimum \(-2\) at the sphere \((1,1,1)\), every negative-energy shell \(\{H \le h\}\) (\(h < 0\)) is compact.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item \textbf{Real-analytic non-integrability.} Does this system admit a second \emph{real-analytic} first integral \(F \in C^\omega(\{H < 0\})\) functionally independent of \(H\) (or a non-constant real-analytic first integral on a fixed regular level \(H = h,\ -2<h<0\)), or is it real-analytically non-integrable?
+\item \textbf{Smooth non-integrability.} Can one rule out even a \(C^\infty\) (or \(C^2\)) independent first integral on \(\{H < 0\}\)? A transverse homoclinic intersection would force dependence there. In the smooth category that alone would leave open independence on a dense set.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Dirichlet's full ellipsoid has 8 degrees of freedom (volume-preserving \(3\times 3\) matrices \(F(t) \in \mathrm{SL}(3,\mathbf{R})\)) and 7 classical integrals. Setting angular momentum and vorticity both to zero restricts the motion to diagonal deformations \(F(t) = \operatorname{diag}(a(t),b(t),c(t))\) with \(abc = 1\), a 2-degree-of-freedom subsystem with energy \(H\) as its only obvious integral (cf.\ \emph{Werke} II, paper~XXV, \S\,5, and Riemann 1861, Art.~7). Requiring \(a = b\) further collapses it to Dirichlet's 1-degree-of-freedom axisymmetric pendulum, soluble by a single quadrature; the triaxial question isolates the minimal missing integral.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 2009: A.\,V.~Borisov, I.\,S.~Mamaev and A.\,A.~Kilin (\emph{Regul.\ Chaotic Dyn.}\ 14(2), 179--217) wrote the 2-DOF Hamiltonian reduction explicitly and exhibited strong numerical chaos in Poincar\'e sections. P.\,J.~Morrison, N.\,R.~Lebovitz and J.\,A.~Biello (\href{https://doi.org/10.1016/j.aop.2009.04.003}{\emph{Ann.\ Phys.}\ 324, 2009}) framed the full Dirichlet problem in non-canonical Hamiltonian form. S.\,L.~Ziglin (\emph{Dokl.\ Phys.}\ 54, 2009, 348--349) proved \emph{meromorphic} non-integrability in the zero-gravity limit (kinetic energy alone, \(U \equiv 0\)).
+\item 2013: T.~Combot (\href{https://doi.org/10.1134/S1560354713050031}{\emph{Regul.\ Chaotic Dyn.}\ 18(5), 497--507}; \href{https://arxiv.org/abs/1202.1771}{arXiv:1202.1771}) overcame the elliptic-integral potential obstruction: he constructed a 4-dimensional complex covering manifold \(\mathcal{M}\) on which the elliptic-integral potential \(J\) becomes single-valued, extended Morales--Ramis theory to \(\mathcal{M}\), and used monodromy along deck transformations of the axisymmetric invariant plane to prove (\textbf{Theorem~1}) that the self-gravitating system admits \textbf{no additional first integral meromorphic on \(\mathcal{M}\)} (even on a fixed energy level \(H = h\)).
+\end{itemize}
+
+\Part{Why it is hard.} Combot's theorem settles global meromorphic integrability, but its monodromy proof depends crucially on analytic continuation to complex singularities and branch points of the covering \(\mathcal{M}\). A first integral that is merely \emph{real-analytic} on the bounded real domain \(\{H < 0\} \subset T^*\Sigma\) need only extend holomorphically to an arbitrarily thin complex neighbourhood of the real slice, never reaching the branch points of \(\mathcal{M}\); and a \(C^\infty\) first integral need not continue into \(\mathbf{C}^4\) at all. Proving real-domain non-integrability could use real dynamical methods---such as a rigorous (possibly computer-assisted) proof of transverse homoclinic intersections or Smale horseshoes on a negative energy shell.
+
+\Part{A first evening.} Run \texttt{09\_dirichlet\_ellipsoid.py}: using Carlson's elliptic integrals \(R_F, R_D\) and DOP853 integration (energy drift \(\le 2.1\times 10^{-11}\)), we check both Dirichlet's axisymmetric periods (from the small-oscillation Kelvin limit \(2\pi\sqrt{15/8} \approx 8.6036\)) and finite-time indicators of chaotic motion for shapes released from rest at \((a_0, b_0, 1/(a_0 b_0))\):
+
+\vspace{2pt}
+{\centering\footnotesize
+\begin{tabular}{@{}rrrr@{\hspace{18pt}}rrrr@{}}\toprule
+\multicolumn{4}{c}{Axisymmetric (\(a = b\), \(c = a^{-2}\))} & \multicolumn{4}{c}{Triaxial (\(t \in [0, 300]\), Benettin Lyapunov)}\\
+\cmidrule(r{18pt}){1-4}\cmidrule{5-8}
+\(a_0\) & \(a_{\min}\) & \(H\) & Period \(T\) & \((a_0, b_0)\) & \(H\) & \(\lambda_{\max}\) & \(\max|\Delta H|\)\\\midrule
+1.05 & 0.9526 & \(-1.9962\) & 8.6388 & \((1.05, 1.02)\) & \(-1.9980\) & \(-0.0008\) & \(3.3\times 10^{-14}\)\\
+1.50 & 0.6771 & \(-1.7729\) & 11.0623 & \((1.80, 1.20)\) & \(-1.7728\) & \(0.0503\) & \(6.0\times 10^{-12}\)\\
+2.00 & 0.5237 & \(-1.4569\) & 16.2599 & \((2.50, 1.40)\) & \(-1.4996\) & \(0.1205\) & \(2.1\times 10^{-11}\)\\
+3.00 & 0.3748 & \(-1.0232\) & 31.2767 & \((3.00, 1.50)\) & \(-1.3470\) & \(0.1336\) & \(5.4\times 10^{-12}\)\\\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+Try locating a hyperbolic periodic orbit at \(H = -1.78\) (such as the unstable saddle at \(a \approx 1.139\), \(y = 0\), with unstable Floquet multiplier \(\approx 3.95\), in the figure opposite) and tracing its stable and unstable manifolds to test for a transverse homoclinic crossing.
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: \href{https://github.com/KokunoYumeto/dirichlet-collected-works}{Dirichlet, \emph{Werke} II}, Paper~XX, pp.~126--127 (German) and 355--356 (English), plus Paper~XXV, \S\S\,5--6. OpenAlex (all 40 papers of T.~Combot and all citations of Combot 2013 through 2026), arXiv, web, Left to Solve catalogue (0 hits). \emph{Read:} Combot (\href{https://arxiv.org/abs/1202.1771}{arXiv:1202.1771v2}, LaTeX source). \emph{Not read (paywalled):} published \emph{Regul.\ Chaotic Dyn.}\ 18(5) (2013); Borisov--Mamaev--Kilin (2009); Ziglin (2009); Morrison--Lebovitz--Biello (2009).
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

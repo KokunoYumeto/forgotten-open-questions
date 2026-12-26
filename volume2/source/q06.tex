@@ -1,0 +1,105 @@
+% Question 6 of Volume II
+% Volume II, Question 6: Eisenstein (1850) — Norm-Euclidean cyclotomic rings Z[zeta_n]
+\LeftPage{das Product aller Werthe der complexen Zahl \(< 1\)}{the product of all the values of the complex number \(< 1\)}{Gotthold Eisenstein, in \S\,8 of his memoir on the division of the lemniscate in Crelle's \emph{Journal f\"ur die reine und angewandte Mathematik}, volume~39 (1850), pp.~253--263. Having just proved that the ring \(\mathbf{Z}[\zeta_8]\) of 8th-root-of-unity integers admits a Euclidean algorithm with respect to the norm, he stops to warn how quickly that method must run out:}
+
+\who{Eisenstein, 1850. \S\,8: the norm-Euclidean lemma for \(\mathbf{Z}[\omega]\), \(\omega^2 = i\)}
+\begin{Speak}{ngerman}
+Ist \(\alpha + \beta\omega\) eine beliebige gegebene complexe Zahl, in welcher \(\alpha\) und \(\beta\) nicht nothwendig ganze Zahlen sind, sondern beliebig rationale oder irrationale Werthe haben k\"onnen, \(k + l\omega\) eine unbestimmte ganze complexe Zahl, und setzt man die Differenz
+\[\alpha + \beta\omega - (k + l\omega) = (\alpha - k) + (\beta - l)\omega = f(\omega),\]
+so l\"a\ss t sich \"uber die unbestimmten ganzen Zahlen \(k\) und \(l\) immer so verf\"ugen, da\ss{} das Product \(f(\omega)f(\omega^3)f(\omega^5)f(\omega^7) < 1\) wird, wobei das Zeichen \(<\) in allen F\"allen die Gleichheit ausschlie\ss t. \om{} Hierdurch wird die M\"oglichkeit gegeben, die bekannte Operation der Aufsuchung des gr\"o\ss ten gemeinschaftlichen Theilers zweier Zahlen auch f\"ur die hier vorliegenden complexen Zahlen so durchzuf\"uhren, da\ss{} die Reihe der zu bildenden Quotienten und Reste endlich abbricht;
+\switchcolumn\selectlanguage{english}
+If \(\alpha + \beta\omega\) is any given complex number in which \(\alpha\) and \(\beta\) need not be integers but can take arbitrary rational or irrational values, \(k + l\omega\) is an indeterminate complex integer, and we form the difference
+\[\alpha + \beta\omega - (k + l\omega) = (\alpha - k) + (\beta - l)\omega = f(\omega),\]
+the indeterminate integers \(k\) and \(l\) can always be chosen so that the product satisfies \(f(\omega)f(\omega^3)f(\omega^5)f(\omega^7) < 1\), the sign \(<\) excluding equality in every case. \om{} This lets us carry out the familiar operation of finding the greatest common divisor of two numbers for these complex numbers too, in such a way that the sequence of quotients and remainders terminates;
+\end{Speak}
+
+\who{At the close of \S\,8: warning that the principle will not reach much further}
+\begin{Speak}{ngerman}
+\"Ubrigens habe ich Grund zu vermuthen, da\ss{} auch Kummer, von demselben Principe des Algorithmus der Aufsuchung des gr\"o\ss ten gemeinschaftlichen Theilers ausgehend, nicht blo\ss{} die elementare Theorie der aus 8ten, sondern auch der aus 5ten Wurzeln der Einheit zusammengesetzten complexen Zahlen abgeleitet hat. \textbf{Viel weiter m\"ochte sich indessen das hier zum Grunde liegende Princip nicht erstrecken}, da es wesentlich darauf beruht, da\ss{} man das Product aller Werthe der complexen Zahl \(< 1\) machen kann, w\"ahrend die Elemente derselben arithmetische Reihen mit der Differenz~1 durchlaufen, und es ist demgem\"a\ss{} eine in den Pariser \glqq Comptes rendus\grqq{} vorkommende Notiz eines andern Verfassers zu berichtigen, in welcher diesem Princip die unbeschr\"ankte und ausgedehnteste Anwendbarkeit auf complexe Zahlen aller m\"oglichen Gattungen zugeschrieben wird.
+\switchcolumn\selectlanguage{english}
+I have reason to suppose, by the way, that Kummer, starting from the same principle of the algorithm for finding the greatest common divisor, likewise derived the elementary theory not just of numbers made up of 8th roots of unity, but of those made up of 5th roots as well. \textbf{But the principle used here is unlikely to reach much further}, since it depends essentially on being able to make the product of all the values of the complex number \(< 1\) while its elements run through arithmetic progressions with common difference~1. A note by another author in the Paris ``Comptes rendus'' must accordingly be corrected: it credits this principle with the widest and wholly unrestricted applicability to complex numbers of every possible kind.
+\end{Speak}
+{\footnotesize The note in the \emph{Comptes rendus} is P.-L.~Wantzel's \emph{Note sur la th\'eorie des nombres complexes}, vol.~24 (1847), pp.~430--434, written during the 1847 Paris debates over Lam\'e's attempted proof of Fermat's Last Theorem.\par}
+
+\begin{Words}
+\(\omega\): a primitive 8th root of unity, written via \(\omega^2 = i\), so every element of \(\mathbf{Z}[\zeta_8]\) has the form \(A + B\omega\) with Gaussian integers \(A, B \in \mathbf{Z}[i]\).\enskip
+\emph{das Product aller Werthe}: the field norm \(N_{\mathbf{Q}(\zeta_8)/\mathbf{Q}}(f(\omega)) = f(\omega)f(\omega^3)f(\omega^5)f(\omega^7)\).\enskip
+\emph{arithmetische Reihen mit der Differenz~1}: shifting the coefficients of \(\alpha\) by arbitrary integers, i.e.\ translating \(\alpha \in \mathbf{Q}(\zeta_n)\) across the coset \(\alpha + \mathbf{Z}[\zeta_n]\).
+\end{Words}
+
+\vspace{4pt}
+{\centering
+\begin{tikzpicture}[x=1cm,y=0.52cm,font=\scriptsize]
+  % Grid of the 30 class-number-1 conductors grouped by degree phi(n)
+  \node[anchor=west,font=\scriptsize\bfseries,ink] at (0,5.2) {The 30 class-number-1 conductors \(n \not\equiv 2 \pmod 4\), grouped by degree \(\varphi(n)\):};
+  \foreach \y/\deg in {4/1\text{--}4, 3/6\text{--}8, 2/10\text{--}12, 1/16, 0/18\text{--}24} {
+    \node[anchor=east,black!70] at (1.45,\y) {\(\varphi=\deg\)};
+  }
+  % Helper styles: proved (green), disproved (red), open (ink outline)
+  \tikzset{
+    ok/.style={draw=green!45!black,fill=green!14,rounded corners=1.2pt,minimum width=0.62cm,minimum height=0.38cm,inner sep=1pt},
+    no/.style={draw=red!65!black,fill=red!18,rounded corners=1.2pt,minimum width=0.62cm,minimum height=0.38cm,inner sep=1pt,font=\scriptsize\bfseries},
+    op/.style={draw=ink,fill=ink!8,rounded corners=1.2pt,minimum width=0.62cm,minimum height=0.38cm,inner sep=1pt}
+  }
+  % Row 4: deg 1..4 -> 1, 3, 4, 5, 8, 12 (all proved)
+  \foreach \x/\n in {2.0/1, 2.8/3, 3.6/4, 4.4/5, 5.2/8, 6.0/12} {\node[ok] at (\x,4) {\n};}
+  % Row 3: deg 6..8 -> 7, 9, 15, 16, 20, 24 (all proved)
+  \foreach \x/\n in {2.0/7, 2.8/9, 3.6/15, 4.4/16, 5.2/20, 6.0/24} {\node[ok] at (\x,3) {\n};}
+  % Row 2: deg 10..12 -> 11, 13 proved; 21, 28, 36 open
+  \node[ok] at (2.0,2) {11}; \node[ok] at (2.8,2) {13};
+  \foreach \x/\n in {3.6/21, 4.4/28, 5.2/36} {\node[op] at (\x,2) {\n};}
+  % Row 1: deg 16 -> 32 disproved; 17, 40, 48, 60 open
+  \node[no] at (2.0,1) {32};
+  \foreach \x/\n in {2.8/17, 3.6/40, 4.4/48, 5.2/60} {\node[op] at (\x,1) {\n};}
+  % Row 0: deg 18..24 -> 19, 27 (18); 25, 33, 44 (20); 35, 45, 84 (24)
+  \foreach \x/\n in {2.0/19, 2.8/27, 3.6/25, 4.4/33, 5.2/44, 6.0/35, 6.8/45, 7.6/84} {\node[op] at (\x,0) {\n};}
+  % Legend on right
+  \node[ok] at (9.3,4) {\phantom{0}}; \node[anchor=west] at (9.75,4) {proved norm-Euclidean (14)};
+  \node[no] at (9.3,3) {\phantom{0}}; \node[anchor=west] at (9.75,3) {proved \emph{not} norm-Euclidean (1: \(n=32\))};
+  \node[op] at (9.3,2) {\phantom{0}}; \node[anchor=west] at (9.75,2) {still open (15 conductors)};
+  \node[anchor=west,black!70,text width=5.4cm] at (8.95,0.6) {All 30 are Euclidean for \emph{some} Euclidean function unconditionally (Harper 2004).};
+\end{tikzpicture}\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Which cyclotomic rings \(\mathbf{Z}[\zeta_n]\) are norm-Euclidean?}
+
+\begin{Question}
+For a positive integer \(n \not\equiv 2 \pmod 4\), let \(\zeta_n = e^{2\pi i/n}\) and \(K_n = \mathbf{Q}(\zeta_n)\), whose ring of integers is \(\mathbf{Z}[\zeta_n]\) and whose degree is \(\varphi(n)\). The ring \(\mathbf{Z}[\zeta_n]\) is \emph{norm-Euclidean} if for every \(\alpha \in K_n\) there exists \(\beta \in \mathbf{Z}[\zeta_n]\) with \(|N_{K_n/\mathbf{Q}}(\alpha - \beta)| < 1\); equivalently, if the Euclidean minimum
+\[M(K_n) = \sup_{\alpha \in K_n} \inf_{\beta \in \mathbf{Z}[\zeta_n]} |N_{K_n/\mathbf{Q}}(\alpha - \beta)|\]
+is less than \(1\) (or equals \(1\) without being attained). A necessary condition is class number \(h(K_n) = 1\), which holds for exactly 30 conductors \(n \not\equiv 2 \pmod 4\) (Masley--Montgomery 1976). Fourteen are proved norm-Euclidean and \(n = 32\) is not.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=0pt,topsep=2pt]
+\item \textbf{Complete the list.} Exactly which of the remaining 15 class-number-1 conductors
+\[n \in \{17,\, 19,\, 21,\, 25,\, 27,\, 28,\, 33,\, 35,\, 36,\, 40,\, 44,\, 45,\, 48,\, 60,\, 84\}\]
+have norm-Euclidean ring of integers \(\mathbf{Z}[\zeta_n]\)?
+\item \textbf{First open frontiers.} In particular, decide the smallest open degree-12 rings (\(n = 21, 28, 36\)) and Kummer's conjectured prime conductors \(n = 17\) (degree~16) and \(n = 19\) (degree~18).
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Eisenstein's inequality \(f(\omega)f(\omega^3)f(\omega^5)f(\omega^7) < 1\) for \(\alpha - \beta\) is verbatim the norm-Euclidean condition for \(\mathbf{Z}[\zeta_8]\). Writing \(\alpha = \alpha_0 + \alpha_1\omega\) with \(\alpha_0, \alpha_1 \in \mathbf{Q}(i)\) and rounding each component in \(\mathbf{Z}[i]\), he gets \(\sqrt{\Pi} \le N(\alpha_0 - k) + N(\alpha_1 - l) < 1\) except at the half-integer corner \(\frac{1}{2}(1+i)(1+\omega)\), which directly gives \(\Pi = \frac{1}{2}\). His warning was doubly prophetic: unique factorization itself fails at \(n = 23\) (Kummer 1844--47), and even when \(h(K_n) = 1\), the norm fails to be Euclidean at \(n = 32\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item 1974--1978: J.\,M.~Masley and H.\,L.~Montgomery (\emph{Crelle} 286/287, 1976) proved \(h(K_n) = 1\) holds for exactly the 30 conductors \(n \not\equiv 2 \pmod 4\) shown opposite. H.\,W.~Lenstra Jr.\ (\href{https://doi.org/10.1112/jlms/s2-10.4.457}{\emph{J.\ London Math.\ Soc.}\ 10, 1975, 457--465}; Report 74-01, 1974) vindicated Eisenstein by proving \(M(\mathbf{Q}(\zeta_{32})) \ge 97/64 > 1\)---so \(\mathbf{Z}[\zeta_{32}]\) is \emph{not} norm-Euclidean---while settling \(n = 7, 9, 11, 15, 20\) via Gauss's measure in the same paper, introducing exceptional sequences for higher-degree fields (\href{https://doi.org/10.1007/BF01403131}{\emph{Invent.\ Math.}\ 38, 1977}), and settling \(n = 24\) (with constructive proofs for \(n = 15, 20\)) via the \(E_8\) root lattice (\emph{C.\ R.\ Acad.\ Sci.\ Paris} 286, 1978, 683--685). T.~Ojala (\emph{Math.\ Comp.}\ 31, 1977, 268--273) proved \(n = 16\).
+\item 1988--2004: R.\,G.~McKenzie (Ph.D.\ thesis, Michigan State Univ., 1988) proved \(n = 13\) is norm-Euclidean, bringing the known count to 14: \(\{1,3,4,5,7,8,9,11,12,13,15,16,20,24\}\) (F.~Lemmermeyer, \emph{Expo.\ Math.}\ 13, 1995, updated survey \S\,8, notes that \(n = 21\) had been mislisted in an earlier draft). M.~Harper (\href{https://doi.org/10.4153/CJM-2004-003-9}{\emph{Canad.\ J.\ Math.}\ 56, 2004, Thm.~C}) proved \emph{unconditionally} (no GRH needed) that all 30 class-number-1 rings \(\mathbf{Z}[\zeta_n]\) are Euclidean for \emph{some} Euclidean function.
+\item 2011--2026: N.~Kaiblinger (\emph{JP J.\ Algebra} 23, 2011, Thm.~1) proved simple coordinate rounding in the power basis is 1-step norm-Euclidean only for \(n \in \{1,3,4,8,12\}\). P.~Lezowski (\href{https://doi.org/10.1090/S0025-5718-2013-02746-9}{\emph{Math.\ Comp.}\ 83, 2014}) computed exact Euclidean minima \(M(K_n) = \frac{1}{16}, \frac{1}{5}, \frac{1}{4}\) for \(n = 15, 20, 24\). C.~Levrat (\href{https://arxiv.org/abs/2602.12824}{arXiv:2602.12824}, Feb.\ 2026, unrefereed preprint) turns Lenstra's \(E_8\) proof into an \(O(b\log b)\)-bit division algorithm for \(n = 15, 20, 24\) and confirms that all 15 higher conductors remain open.
+\end{itemize}
+
+\Part{Why it is hard.} Finding \(\beta\) with \(|N(\alpha-\beta)| < 1\) is a covering problem for the non-convex star body \(\{|N(x)| < 1\}\) in \(\mathbf{R}^{\varphi(n)}\). Quadratic AM--GM bounds (Gauss's measure \(\frac{1}{\varphi(n)}\sum|\sigma(x)|^2\)) force the lattice covering radius below~1 and stall once \(\varphi(n) \ge 12\); Lenstra's exceptional-sequence method needs \(\gg \sqrt{|d_{K_n}|}\) elements with unit differences, while their length cannot exceed the least non-trivial ideal norm \(\Lambda(K_n)\). Conversely, disproving norm-Euclideanity as at \(n = 32\) needs a congruence obstruction where no unit hits a coset modulo a small ideal.
+
+\Part{A first evening.} Run \texttt{06\_cyclotomic\_norm.py}: in the power basis \(\{1,\zeta_n,\dots,\zeta_n^{\varphi(n)-1}\}\), testing half-integer corners \(x \in \{\pm\tfrac{1}{2}\}^{\varphi(n)}\) reproduces Eisenstein's bound and Kaiblinger's cutoff at a glance:
+
+\vspace{2pt}
+{\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+Conductor \(n\) & 3 & 4 & 5 & 8 & 12 & 13 & 15 & 16 & 17 (open) & 32 (not NE)\\\midrule
+Degree \(\varphi(n)\) & 2 & 2 & 4 & 4 & 4 & 12 & 8 & 8 & 16 & 16\\
+Max \(|N|\) on \(\{\pm\tfrac{1}{2}\}^{\varphi(n)}\) & 0.75 & 0.50 & 1.56 & 0.50 & 0.81 & 1178 & 89.1 & 8.50 & \(1.06\times 10^5\) & \(3.5\times 10^4\)\\\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+For \(n = 32\), note why \(97/64\) appears: \(2\) totally ramifies as \(\mathfrak{p}_2^{16}\) (\(N\mathfrak{p}_2 = 2\)), while the smallest odd prime ideal has norm~97 (\(97 \equiv 1 \pmod{32}\) splits, whereas \(17\) has norm \(17^2 = 289\)); an invertible coset mod \(\mathfrak{p}_2^6\) (norm~64) missed by all units forces every representative to have norm \(\ge 97\). Try the same ideal-norm check for \(n = 21\) or \(n = 28\).
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: \href{https://github.com/KokunoYumeto/eisenstein-mathematical-papers}{Eisenstein, \emph{Mathematical Papers}}, E43 \S\,8, pp.~414--420 (German) and 929--934 (English). OpenAlex, arXiv (through Feb.\ 2026), web, and Left to Solve catalogue (0 direct hits). \emph{Read:} Lemmermeyer's updated survey (\S\,8, \S\,10); Levrat (\href{https://arxiv.org/abs/2602.12824}{arXiv:2602.12824v1}, unrefereed). \emph{Not read (verified via Lemmermeyer/Levrat/abstracts):} Masley--Montgomery 1976; Lenstra 1974/1975/1977/1978; Ojala 1977; McKenzie 1988; Harper 2004; Kaiblinger 2011; Lezowski 2014; Wantzel 1847.
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

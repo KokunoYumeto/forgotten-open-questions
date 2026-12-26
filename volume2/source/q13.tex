@@ -1,0 +1,88 @@
+% Question 13 of Volume II
+% Volume II, Question 13: Weber (1895), Lehrbuch der Algebra I § 84, self-Bezoutiant inequalities for complex roots.
+\LeftPage{Ungleichheitsbedingungen, die aber zur Zeit\\ noch nicht bekannt sind}{inequalities among the coefficients, which are not yet known}{Heinrich Weber (1842--1913), in \emph{Lehrbuch der Algebra}, vol.~I (Braunschweig 1895), \hyperlink{reading}{\textcolor{ink}{chapter~7, \S\,84}}, `Anwendung auf die Bezoutiante' (pp.~265--269; reader German pp.~182--184, English pp.~1610--1612). After establishing Sylvester's inertia rule for counting complex root pairs via the self-B\'ezoutiant \(B(f)\), Weber points out that its negative index \(\nu\) can never exceed \(\frac{1}{2}n\) and observes that the explicit algebraic inequalities enforcing this restriction are unknown beyond \(n = 3\).}
+
+\who{Lehrbuch der Algebra, Vol.\ I, \S\,84 (pp.~265--266)}
+\begin{Speak}{ngerman}
+Die genaue Discussion der Tr\"agheit der quadratischen Formen hatte f\"ur uns nur den Zweck, die Anzahl der reellen und imagin\"aren Wurzeln einer algebraischen Gleichung durch Abz\"ahlung der positiven und negativen Quadrate der Bezoutiante zu bestimmen. Ist \(n\) der Grad der Gleichung, so ist ihre Bezoutiante eine quadratische Form von \(n - 1\) Ver\"anderlichen, und im \S.\,73 haben wir sie f\"ur \(n = 3, 4, 5\) vollst\"andig gebildet und die Wege kennen gelernt, wie man auch in anderen F\"allen zu ihrer Berechnung gelangen kann.
+
+Wir haben schon fr\"uher bemerkt, dass die Bezoutiante nicht eine allgemeine quadratische Form ist, sondern dass sie die besondere Eigenth\"umlichkeit hat, dass die Anzahl \(\nu\) ihrer negativen Quadrate niemals gr\"osser als \(\frac{1}{2}n\) werden kann. Diese Eigenth\"umlichkeit muss in gewissen \textbf{Ungleichheitsbedingungen} zwischen den Co\"efficienten ihren Ausdruck finden, \textbf{die aber zur Zeit noch nicht bekannt sind}. Nur in dem Falle \(n = 3\) k\"onnen wir den algebraischen Charakter dieser Beschr\"ankung vollst\"andig angeben.
+
+F\"ur die cubische Gleichung \(f(x) = a_0 x^3 + a_1 x^2 + a_2 x + a_3 = 0\) ist die Bezoutiante nach \S.\,73, (13) nichts Anderes, als die Hessesche Covariante \(-\frac{2}{3}H(t_1, t_0) = -\frac{2}{3}(A_0 t_1^2 + A_1 t_1 t_0 + A_2 t_0^2)\). Es besteht aber, wenn \(D\) die Discriminante, also \(3D = 4A_0 A_2 - A_1^2\) ist, die Relation [\S.\,62, (4), (12)] \(4H^3 + Q^2 + 27Df^2 = 0\), mithin, wenn wir darin \(t_0 = 0\) setzen,
+\[4A_0^3 + q_0^2 + 27Da_0^2 = 0,\]
+wenn \(q_0 = 27a_0^2 a_3 - 9a_0 a_1 a_2 + 2a_1^3\) ist. Diese Relation zeigt, dass \(A_0\) und \(D\) nicht zugleich positiv sein k\"onnen; und dass also die Form \(-H\) nicht in zwei negative Quadrate zerlegbar ist.
+\switchcolumn
+\selectlanguage{english}
+Our detailed discussion of the inertia of quadratic forms had just one purpose: to determine the number of real and imaginary roots of an algebraic equation by counting the positive and negative squares of the Bezoutiant. If \(n\) is the degree of the equation, its Bezoutiant is a quadratic form in \(n - 1\) variables, and in \S\,73 we formed it in full for \(n = 3, 4, 5\) and learned how we can calculate it in other cases as well.
+
+We have already noted that the Bezoutiant is not a general quadratic form, but has the particular feature that the number \(\nu\) of its negative squares can never be greater than \(\frac{1}{2}n\). This feature must find expression in certain \textbf{inequalities} among the coefficients, \textbf{but these are not yet known}. It is only in the case \(n = 3\) that we can give the algebraic character of this restriction in full.
+
+For the cubic equation \(f(x) = a_0 x^3 + a_1 x^2 + a_2 x + a_3 = 0\), the Bezoutiant, by \S\,73, (13), is nothing other than the Hessian covariant \(-\frac{2}{3}H(t_1, t_0) = -\frac{2}{3}(A_0 t_1^2 + A_1 t_1 t_0 + A_2 t_0^2)\). Now if \(D\) is the discriminant, so that \(3D = 4A_0 A_2 - A_1^2\), we have the relation [\S\,62, (4), (12)] \(4H^3 + Q^2 + 27Df^2 = 0\). So if we set \(t_0 = 0\) in it, we find
+\[4A_0^3 + q_0^2 + 27Da_0^2 = 0,\]
+where \(q_0 = 27a_0^2 a_3 - 9a_0 a_1 a_2 + 2a_1^3\). This relation shows that \(A_0\) and \(D\) cannot both be positive, and hence that the form \(-H\) cannot be decomposed into two negative squares.
+\end{Speak}
+
+\begin{Words}
+\emph{Bezoutiante}: for a real degree-\(n\) polynomial \(f(x)\), the symmetric \((n - 1)\times(n - 1)\) quadratic form \(B(f)\) obtained from \(\frac{f'(x)g(y) - g(x)f'(y)}{n(x - y)}\) with \(g(x) = nf(x) - xf'(x)\) (equivalently the Hermite--B\'ezout form on \(n - 1\) variables after eliminating \(x^n\)).\enskip
+\emph{Tr\"agheit} (\(\pi, \nu\)): Sylvester inertia of \(B(f)\); for squarefree \(f\), \(\nu\) equals the number of conjugate complex root pairs of \(f\), so \(\nu \le \lfloor n/2 \rfloor\) and \(\pi = n - 1 - \nu \ge \lceil n/2 \rceil - 1\).\enskip
+\emph{Hessesche Covariante}: for \(n = 3\), \(B(f) = -\frac{2}{3}H\), and its syzygy \(4H^3 + Q^2 + 27Df^2 = 0\) forces \(6\det B \le B_{11}^3\) for monic cubics, directly excluding \(\nu = 2\). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[scale=0.88]
+  % Grid of possible vs realized negative inertia nu for n = 2..8
+  \foreach \n in {2,3,4,5,6,7,8}{
+    \node[font=\scriptsize] at (\n, -0.45) {\(n=\n\)};
+    \pgfmathtruncatemacro{\maxnu}{\n - 1}
+    \pgfmathtruncatemacro{\allow}{int(\n / 2)}
+    \foreach \k in {0,...,\maxnu}{
+      \ifnum\k>\allow
+        \draw[ink!70,fill=ink!15] (\n-0.32,\k*0.42-0.14) rectangle (\n+0.32,\k*0.42+0.14);
+        \node[font=\tiny,ink] at (\n,\k*0.42) {\(\times\)};
+      \else
+        \fill[black!72] (\n-0.32,\k*0.42-0.14) rectangle (\n+0.32,\k*0.42+0.14);
+      \fi
+    }
+  }
+  \foreach \k in {0,1,2,3,4,5,6,7}{
+    \node[font=\tiny,left] at (1.55,\k*0.42) {\(\nu=\k\)};
+  }
+  \fill[black!72] (1.85,2.60) rectangle (2.25,2.85); \node[font=\scriptsize,right] at (2.32,2.72) {realized (\(\nu \le \lfloor n/2 \rfloor\))};
+  \draw[ink!70,fill=ink!15] (1.85,2.16) rectangle (2.25,2.41); \node[font=\scriptsize,right,ink] at (2.32,2.28) {forbidden for \(B(f)\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Negative inertia \(\nu\) of an \((n-1)\times(n-1)\) symmetric matrix versus a self-B\'ezoutiant \(B(f)\): forbidden cells (\(\times\)) grow as \(\lceil n/2 \rceil - 1\) starting at \(n = 3\).\par}
+\end{center}
+
+\RightPage{Self-B\'ezoutiant inequalities for complex roots}
+
+\begin{Question}
+For a real degree-\(n\) polynomial \(f(x) = a_0 x^n + \dots + a_n\) (\(a_0 \neq 0\)), let \(B(f) \in \mathrm{Sym}_{n-1}(\mathbf{R})\) be its \((n - 1)\times(n - 1)\) self-B\'ezoutiant (whose negative inertia \(\nu(B(f))\) counts conjugate complex root pairs of squarefree \(f\), hence always satisfies \(\nu \le \lfloor n/2 \rfloor\)). Abstractly, the image \(\mathcal{B}_n = \{B(f) : f \in \mathbf{R}[x]_n\}\) is semialgebraic by Tarski--Seidenberg.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item For \(n \ge 4\) (and especially \(n = 5\), where both \(\nu = 3\) and \(\nu = 4\) are forbidden), find an \textbf{explicit, minimal} system of algebraic (or \(\mathrm{SL}_2\)-invariant / sum-of-squares) identities and inequalities in the entries or principal minors of \(B(f)\) that enforces \(\nu(B(f)) \le \lfloor n/2 \rfloor\)---generalizing Weber's cubic syzygy \(4A_0^3 + q_0^2 + 27Da_0^2 = 0\).
+\item More sharply, give an explicit minimal polynomial description of the semialgebraic image \(\mathcal{B}_n \subset \mathrm{Sym}_{n-1}(\mathbf{R})\) for each fixed signature \((\pi, \nu)\) with \(0 < \nu \le \lfloor n/2 \rfloor\). Here minimize the number of distinct polynomial sign tests in a Boolean description, with no auxiliary variables.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+Weber poses this directly in \S\,84: noting that \(\nu \le \frac{1}{2}n\) restricts \(B(f)\) among general \((n-1)\)-variable quadratic forms, he writes that the algebraic inequalities expressing this restriction are not yet known beyond \(n = 3\). Because Tarski--Seidenberg guarantees abstract semialgebraic definability, our modern statement sharpens his question to an \emph{explicit, minimal} invariant-theoretic or sum-of-squares system directly in the entries and minors of \(B(f)\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{All-real roots (\(\nu = 0\)):} Building on J.\,J.~Sylvester (\emph{Phil.\ Trans.}\ 143, 1853, \href{https://doi.org/10.1098/rstl.1853.0018}{\textcolor{ink}{doi:10.1098/rstl.1853.0018}}), C.~Procesi and G.~Schwarz (\emph{Invent.\ Math.}\ 81, 1985, \href{https://doi.org/10.1007/bf01388587}{\textcolor{ink}{doi:10.1007/bf01388587}}) characterized the orbit-space image of real-rooted polynomials (\(\nu = 0\)) by positive semidefiniteness of the Hermite--B\'ezout matrix \(B(f) \succeq 0\); A.~Parusi\'nski and A.~Rainer (2025, \href{https://doi.org/10.1007/978-3-031-68711-2_3}{\textcolor{ink}{doi:10.1007/978-3-031-68711-2\_3}}) survey smooth root-lifting across the hyperbolic cone.
+\item \textbf{Pair B\'ezoutians \(B(f, g)\):} F.\,I.~Lander (1974), U.~Helmke and P.\,A.~Fuhrmann (\emph{Linear Algebra Appl.}\ 122--124, 1989, \href{https://doi.org/10.1016/0024-3795(89)90684-8}{\textcolor{ink}{doi:10.1016/0024-3795(89)90684-8}}), and T.~Ehrhardt and K.~Rost (\emph{Linear Algebra Appl.}\ 439, 2013, \href{https://doi.org/10.1016/j.laa.2012.08.021}{\textcolor{ink}{doi:10.1016/j.laa.2012.08.021}}; \emph{Oper.\ Matrices} 16, 2022, \href{https://doi.org/10.7153/oam-2022-16-59}{\textcolor{ink}{doi:10.7153/oam-2022-16-59}}) characterize general two-polynomial B\'ezoutians \(B(f, g)\) via Hankel inverses and displacement equations---but pair B\'ezoutians realize \emph{every} signature, erasing the self-B\'ezoutiant bound \(\nu \le \lfloor n/2 \rfloor\). E.~Shamovich and V.~Vinnikov (\emph{Adv.\ Math.}\ 353, 2019, \href{https://doi.org/10.1016/j.aim.2019.05.027}{\textcolor{ink}{doi:10.1016/j.aim.2019.05.027}}) treat multivariate generalizations. No explicit minimal inequality system for \(\nu \le \lfloor n/2 \rfloor\) on \(B(f)\) for \(n \ge 5\) was found.
+\end{itemize}
+
+\Part{Why it is hard.}
+Positive semidefiniteness tests whether an ambient matrix has \(\nu=0\). It does not tell us whether the matrix comes from a polynomial \(f\). The entries must satisfy additional relations. With negative eigenvalues allowed, can one make those relations explain the inertia bound directly?
+
+\Part{A first evening.}
+Our SymPy script \texttt{14\_bezoutiant.py} verifies Weber's \(n = 3\) cubic syzygy (\(6\det B = B_{11}^3 - 54q^2 \le B_{11}^3\) for \(x^3 + px + q\)), confirms the editorial \(\frac{1}{4}\) factor in his quartic minor (\(\det B_4 = \frac{1}{4}D\) for \(x^4 + ax^2 + bx + c\), versus printed `\(D\)' in the 1895 German text), and observes that \textbf{Weber's own \S\,84 identity (orig.\ p.~268) already gives an explicit \(n = 4\) algebraic certificate forbidding \(\nu = 3\) for depressed monic quartics}. Writing \(M_1 = B_{22} = -2a\), \(M_2 = B_{22}B_{11} - B_{12}^2 = -2a^3 + 8ac - 9b^2\), and \(M_3 = \det B_4 = \frac{1}{4}D\):
+\[108\,M_3 = 4(M_1^2 - 3B_{11})^3 - \bigl(2M_1(M_1^2 - 3B_{11}) - 3M_2\bigr)^2.\]
+If \(B_4\) were negative definite (\(\nu = 3\)), then \(M_1 < 0\) and \(M_2 > 0\), forcing \(B_{11} = (M_2 + B_{12}^2)/M_1 < 0\); setting \(u = -M_1 > 0\), \(v = -3B_{11} > 0\), \(w = 3M_2 \in (0, uv]\) minimizes the right-hand side at \(w = uv\), giving \(108\,M_3 \ge v^2(3u^2 + 4v) > 0\)---contradicting \(M_3 < 0\)!
+
+At \textbf{\(n = 5\)}, where \(B_5(f)\) is \(4\times 4\) (and \(\det B_5 = \frac{1}{5}D\) for Weber's \(x^5 + x^2 + a\)), exact Descartes-rule inertia over 300 random depressed quintics yields \((\pi, \nu, \rho) \in \{(4,0,0)\text{ [1]}, (3,1,0)\text{ [117]}, (2,2,0)\text{ [177]}, (2,1,1)\text{ [5]}\}\), with \(\nu \in \{3, 4\}\) strictly absent---yet no Weber-style single identity excluding \(\nu \ge 3\) is known for \(n = 5\).
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, the web, and the Left to Solve catalogue (0 hits). \emph{Read:} Weber, \emph{Lehrbuch der Algebra} I, \S\,84 (German pp.~182--184, English pp.~1610--1612). \emph{Not opened} (paywalled): full PDFs of Procesi--Schwarz (1985) and Ehrhardt--Rost (2013, 2022).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

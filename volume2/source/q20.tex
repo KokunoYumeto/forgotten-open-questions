@@ -1,0 +1,114 @@
+% Question 20 of Volume II
+% Volume II, Question 20: Steinitz (1928, Crelle 159 sec. 12) — Sharp constant c_0 in F^3 r >= c_0 V^2 s
+\LeftPage{Der wahre Wert von \(c_0\), der uns nicht weiter interessiert}{The true value of \(c_0\), which is of no further interest to us}{Ernst Steinitz (1871--1928), in \S\,12 of \emph{\"Uber isoperimetrische Probleme bei konvexen Polyedern (Fortsetzung)}, Crelle's \emph{Journal f\"ur die reine und angewandte Mathematik} 159 (1928), pp.~133--143 (reader German p.~424, English pp.~873--874). Needing only a compactness bound to prove that an isoperimetrically best polyhedron with fixed face or vertex count exists, Steinitz bounds \(F^3 r / (V^2 s)\) from below by \(1/512\) and waves away the sharp constant.}
+
+\who{Steinitz, 1928. \S\,12: the compactness lemma for \(\kappa/\nu = F^3 r / (V^2 s)\)}
+\begin{Speak}{ngerman}
+Es sei \(K\) ein konvexer K\"orper, d.\,h.\ eine konvexe, beschr\"ankte und abgeschlossene Punktmenge, die nicht ganz in einer Ebene liegt. Es bezeichne \(s\) die obere Grenze f\"ur den Abstand zweier innerhalb der Menge variabler Punkte, \(r\) die obere Grenze f\"ur die Radien der ganz in \(K\) enthaltenen Kugeln, \(V\) das Volumen, \(F\) die Oberfl\"ache von \(K\). Wird \(K\) durch einen \"ahnlichen K\"orper ersetzt, so bleiben die Quotienten
+\[\kappa = \frac{F^3}{V^2} \qquad \text{und} \qquad \nu = \frac{s}{r}\]
+unge\"andert. Wir werden zeigen, da\ss{} \(\frac{\kappa}{\nu}\) f\"ur alle konvexen K\"orper oberhalb einer positiven unteren Grenze \(c_0\) bleibt. \om{}
+
+Der Inhalt dieses Parallelepipeds ist \(4stu\), seine Oberfl\"ache \(4st + 4su + 8tu \leqq 16st\). \om{} Es ist also \(V \leqq 4stu\), \(F \leqq 16st\). Die Ebene \(\varepsilon = ABC\) schneidet aus \(K\) ein Fl\"achenst\"uck aus, in dem das Dreieck \(ABC\) enthalten ist \om{} so da\ss{} wir f\"ur die Oberfl\"ache \(F\) die Ungleichung \(F \geqq st\) erhalten. \om{} F\"ur das Volumen \(V_1\) und die Oberfl\"ache \(F_1\) des Tetraeders gilt: \(V_1 = \frac{1}{3}\varrho F_1\), und da \(V_1 = \frac{1}{6}stu\), \(F_1 < F \leqq 16st\) ist, so folgt
+\[r \geqq \varrho = \frac{3V_1}{F_1} \geqq \frac{1}{2}stu : 16st = \frac{1}{32}u,\]
+also \(r \geqq \frac{1}{32}u\), \(\nu = \frac{s}{r} \leqq \frac{32s}{u}\),
+\[\frac{\kappa}{\nu} \geqq \frac{1}{16}\frac{st}{u^2} : \frac{32s}{u} = \frac{1}{512}\frac{t}{u} \geqq \frac{1}{512}.\]
+Damit ist unsere Behauptung bewiesen: \(\frac{\kappa}{\nu}\) liegt f\"ur alle konvexen K\"orper oberhalb einer positiven untern Grenze \(c_0\). \textbf{(Der wahre Wert von \(c_0\), der uns nicht weiter interessiert, ist nat\"urlich erheblich gr\"o\ss er als \(\frac{1}{512}\).)}
+\switchcolumn\selectlanguage{english}
+Let \(K\) be a convex body, that is, a convex, bounded, and closed set of points which does not lie entirely in a plane. Let \(s\) denote the upper bound for the distance between two variable points within the set, \(r\) the upper bound for the radii of the spheres wholly contained in \(K\), \(V\) the volume, and \(F\) the surface area of \(K\). If \(K\) is replaced by a similar body, the quotients
+\[\kappa = \frac{F^3}{V^2} \qquad \text{and} \qquad \nu = \frac{s}{r}\]
+remain unchanged. We shall show that \(\frac{\kappa}{\nu}\) remains above a positive lower bound \(c_0\) for all convex bodies. \om{}
+
+The volume of this parallelepiped is \(4stu\), and its surface area is \(4st + 4su + 8tu \leqq 16st\). \om{} Thus \(V \leqq 4stu\), \(F \leqq 16st\). The plane \(\varepsilon = ABC\) cuts from \(K\) a plane region which contains the triangle \(ABC\) \om{} so that for the surface area \(F\) we obtain the inequality \(F \geqq st\). \om{} For the volume \(V_1\) and surface area \(F_1\) of the tetrahedron we have \(V_1 = \frac{1}{3}\varrho F_1\), and since \(V_1 = \frac{1}{6}stu\), \(F_1 < F \leqq 16st\), it follows that
+\[r \geqq \varrho = \frac{3V_1}{F_1} \geqq \frac{1}{2}stu : 16st = \frac{1}{32}u,\]
+hence \(r \geqq \frac{1}{32}u\), \(\nu = \frac{s}{r} \leqq \frac{32s}{u}\),
+\[\frac{\kappa}{\nu} \geqq \frac{1}{16}\frac{st}{u^2} : \frac{32s}{u} = \frac{1}{512}\frac{t}{u} \geqq \frac{1}{512}.\]
+Our assertion is thereby proved: for every convex body, \(\frac{\kappa}{\nu}\) lies above a positive lower bound \(c_0\). \textbf{(The true value of \(c_0\), which is of no further interest to us, is of course considerably greater than \(\frac{1}{512}\).)}
+\end{Speak}
+
+\begin{Words}
+\(F, V, s, r\): surface area, volume, diameter, and inradius of a 3D convex body \(K\).\enskip
+\(\kappa = F^3/V^2\): the isoperimetric quotient (minimum \(36\pi\) for a ball).\enskip
+\(\nu = s/r\): the elongation ratio (minimum \(2\) for a ball, giving \(\kappa/\nu = 18\pi \approx 56.55\)).\enskip
+Steinitz's \(A, B, C, D\) are chosen greedily so \(|AB| = s\), \(C\) maximizes distance \(t\) from line \(AB\), and \(D\) maximizes distance \(u\) from plane \(ABC\) (\(s > t \ge u\)). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+{\centering
+\begin{tikzpicture}[x=1cm,y=0.62cm,font=\scriptsize]
+  % Left: Cross-section stadium S(rho, w) with half-width b = rho + w/2
+  \begin{scope}[shift={(1.8,1.55)}]
+    \fill[ink!10] (-0.95,-0.75) rectangle (0.95,0.75);
+    \fill[ink!10] (0.95,-0.75) arc (-90:90:0.75) -- cycle;
+    \fill[ink!10] (-0.95,0.75) arc (90:270:0.75) -- cycle;
+    \draw[ink,thick] (-0.95,-0.75) -- (0.95,-0.75) arc (-90:90:0.75) -- (-0.95,0.75) arc (90:270:0.75);
+    \draw[<->,black!70] (0,-0.75) -- (0,0.75) node[midway,right=-1pt] {\(2\rho\)};
+    \draw[<->,black!70] (-0.95,1.02) -- (0.95,1.02) node[midway,above=-1pt] {\(w\)};
+    \draw[<->,ink] (0,-1.08) -- (1.7,-1.08) node[midway,below=-1pt] {\(b = \rho + \tfrac{w}{2}\)};
+    \node[below=1pt,black!75] at (0,-1.6) {Stadium section \(S(\rho, w)\)};
+  \end{scope}
+  % Right: Piecewise-linear profile of our verified 5-slice convex needle (I -> 18.74)
+  \begin{scope}[shift={(5.0,0.45)},xscale=2.60,yscale=0.92]
+    \draw[black!55,->] (-0.05,0) -- (2.22,0) node[right] {\(t = 2z/L\)};
+    \draw[black!55,->] (1.05,-0.1) -- (1.05,3.20) node[above=1pt] {profile};
+    % Map t in [-1, 1] to x = 1.05 + t in [0.05, 2.05]
+    % b(t) = 2.739*(1 - |t|)
+    \fill[ink!9] (0.05,0) -- (1.05,2.739) -- (2.05,0) -- cycle;
+    % rho(t) = min(1, (1-|t|)/(1-0.552))
+    \fill[ink!22] (0.05,0) -- (0.498,1.0) -- (1.602,1.0) -- (2.05,0) -- cycle;
+    \draw[ink,thick] (0.05,0) -- (1.05,2.739) -- (2.05,0);
+    \draw[ink!85,thick,dashed] (0.05,0) -- (0.498,1.0) -- (1.602,1.0) -- (2.05,0);
+    \draw[black!50,dotted] (0.498,0) -- (0.498,1.23) (1.602,0) -- (1.602,1.23);
+    \node[below] at (0.05,0) {\(-1\)}; \node[below] at (0.498,0) {\(-a\)};
+    \node[below] at (1.602,0) {\(a\)}; \node[below] at (2.05,0) {\(1\)};
+    \node[ink,above right=1pt] at (1.28,2.10) {\(b(t) = b_0(1 - |t|)\)};
+    \node[ink] at (1.05,0.48) {\(\rho(t) \le 1\)};
+    \node[anchor=west,text width=4.4cm,align=left,black!80] at (2.68,1.65) {%
+      \textbf{5-slice convex needle:}\\
+      \(a \approx 0.552\), \(b_0 \approx 2.739\).\\
+      Concavity of \(\rho\) and \(b\) guarantees exact 3D convexity and gives \(I \to \mathbf{18.74} \approx 5.96\,\pi\).%
+    };
+  \end{scope}
+\end{tikzpicture}\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{The sharp constant in \(F^3 r \ge c_0 V^2 s\)}
+
+\begin{Question}
+For a convex body \(K \subset \mathbf{R}^3\) (compact, convex, with nonempty interior), let \(F\) be its surface area, \(V\) its volume, \(s\) its diameter, and \(r\) its inradius (the radius of the largest ball contained in \(K\)). Consider the scale-invariant ratio \(I(K) = \frac{F^3 r}{V^2 s}\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Sharp constant:} Determine the exact greatest constant
+\[c_0 = \inf_{K \subset \mathbf{R}^3\text{ convex}} \frac{F(K)^3 r(K)}{V(K)^2 s(K)}.\]
+\item \textbf{Extremal shape:} Is \(c_0\) attained by a finite convex body, or only in the limit of infinitely long tapered bodies (\(s/r \to \infty\))? Describe the optimal cross-sectional profile.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Steinitz states the equivalent inequality \(\kappa/\nu = F^3 r / (V^2 s) \ge c_0\) directly in \S\,12, proves \(c_0 \ge 1/512\), and explicitly remarks that the true value of \(c_0\) is considerably larger while waving it aside as outside his immediate purpose. Because \(I(K) = (F^3/V^2)/(s/r)\) pits the isoperimetric quotient against elongation, the ball is far from optimal (\(18\pi \approx 56.55\)), and long, flattened, tapered needles drive the ratio below \(19\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{2D and 3D Blaschke--Santal\'o diagrams:} Relations among \((A, P, D, r, R, w)\) in the plane were surveyed by P.\,R.~Scott and P.\,W.~Awyong (\emph{JIPAM} 1, 2000) and refined by A.~Delyon, A.~Henrot, and Y.~Privat (\emph{Ann.\ Inst.\ Fourier} 72, 2022, \href{https://doi.org/10.5802/aif.3484}{\textcolor{ink}{doi:10.5802/aif.3484}}). In \(\mathbf{R}^3\), Y.~Yang and D.~Zhang (\emph{Bull.\ Aust.\ Math.\ Soc.}\ 93, 2016, \href{https://doi.org/10.1017/s0004972715000799}{\textcolor{ink}{doi:10.1017/s0004972715000799}}) and R.~Brandenberg and B.~Gonz\'alez Merino (\emph{Math.\ Inequal.\ Appl.}\ 20, 2017, \href{https://doi.org/10.7153/mia-20-22}{\textcolor{ink}{doi:10.7153/mia-20-22}}) established sharp inequalities for selected triples such as \((V, s, r)\) or \((F, s, r)\).
+\item \textbf{2023--2026 frontier:} B.~Gonz\'alez Merino (\href{https://arxiv.org/abs/2309.07772}{\textcolor{ink}{arXiv:2309.07772}}, 2023), R.~Brandenberg, B.~Gonz\'alez Merino, and M.~Runge (June 2026, \href{https://arxiv.org/abs/2606.15823}{\textcolor{ink}{arXiv:2606.15823}}, unrefereed preprint), and M.~Runge's 2026 TU Munich thesis map 3D Blaschke--Santal\'o diagrams for triples including \((r, R, s)\) and \((V, s, r)\). Even 3-functional 3D diagrams involving \((V, F, r)\) or \((V, F, s)\) remain incomplete, and the 4-functional sharp constant \(c_0 = \inf F^3 r / (V^2 s)\) was not determined in the sources we found.
+\end{itemize}
+
+\Part{Why it is hard.} Steiner symmetrization preserves \(V\) and can reduce \(F\), but increasing \(r\) or decreasing \(s\) works against that gain. For a long cylinder of length \(L \to \infty\) over a 2D section \(C\) of inradius~1, perimeter \(P\), and area \(A\), one gets \(I \to P^3/A^2\). By Bonnesen's planar inequality \(P \ge A + \pi\), the minimum of this limiting expression is attained at \(A = 2\pi\) by a \emph{stadium} (rectangle \(2 \times \frac{\pi}{2}\) plus two unit half-disks), beating the circular cylinder (\(27\pi/4 \approx 21.21\) vs.\ \(8\pi \approx 25.13\)). Tapering toward the tips lowers \(I(K)\) still further, leaving a coupled variational problem over concave families of 2D cross-sections.
+
+\Part{A first evening.} Run \texttt{20\_steinitz\_c0.py}. A stadium section \(S(\rho, w)\) has support function \(h(\theta) = (1 - |\cos\theta|)\rho + |\cos\theta|b\) with half-width \(b = \rho + w/2\), so a 3D stadium-section body is convex \emph{if and only if} \(\rho(t)\) and \(b(t)\) are both concave with \(b \ge \rho \ge 0\) (weaker than requiring \(w\) itself to be concave!):
+
+\vspace{2pt}
+{\centering\footnotesize
+\begin{tabular}{@{}lrr@{}}\toprule
+Convex body \(K \subset \mathbf{R}^3\) & Exact / asymptotic \(I(K)\) & Numerical value\\\midrule
+Steinitz (1928) lower bound & \(1/512\) & \(0.00195\)\\
+Sphere & \(18\pi\) & \(56.5487\)\\
+Long circular cylinder & \(8\pi\) & \(25.1327\)\\
+Optimal long stadium cylinder (rect.\ \(2 \times \frac{\pi}{2}\)) & \(27\pi/4\) & \(21.2058\)\\
+Tapered stadium needle (\(\rho, w\) both concave) & \(\approx 6.2041\,\pi\) & \(19.4907\)\\
+5-slice convex hull (\(\rho\) plateau+ramp, \(b\) linear) & \(\approx 5.9644\,\pi\) & \(\mathbf{18.7377}\)\\\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+For the last row put \(t=2|z|/L\), \(a=0.552\), \(b_0=2.739\), \(\rho=\min(1,(1-t)/(1-a))\), \(b=b_0(1-t)\). For large \(L\) the body contains a unit ball and lies in a slab of width two. Thus \(r=1\), while \(s/L\to1\). The lateral slopes are \(O(1/L)\), so \(F/L\to\int_0^1(2\pi\rho+2w)\,dt\) and \(V/L=\int_0^1(\pi\rho^2+2w\rho)\,dt\). Integrate on either side of \(a\) to obtain \(I\to18.7378\) (rounded), hence \(c_0<18.74\). The polygonal simulation at \(L=100\) gives about \(18.775\).
+
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: Steinitz, \emph{J.\ Reine Angew.\ Math.}\ 159 (1928), \S\,12, reader German p.~424, English pp.~873--874. OpenAlex, arXiv (through Dec.\ 2026), web, and Left to Solve (0 direct hits). \emph{Not opened (verified via abstracts/metadata):} Scott--Awyong 2000, Yang--Zhang 2016, Brandenberg--Gonz\'alez Merino 2017, Delyon--Henrot--Privat 2022, Gonz\'alez Merino 2023, Brandenberg--Gonz\'alez Merino--Runge 2026 (\texttt{arXiv:2606.15823}, unrefereed), Runge 2026 thesis.
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

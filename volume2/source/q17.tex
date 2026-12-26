@@ -1,0 +1,93 @@
+% Question 17 of Volume II
+% Volume II, Question 17: Steinitz (1910) & Grunbaum — Realizability & rational coordinates of (n_3) configurations
+\LeftPage{doch ist diese Frage noch nicht entschieden}{but the question has not yet been settled}{Ernst Steinitz (1871--1928), in \S\,4 (\emph{Geometrische Eigenschaften der Konfigurationen \(n_3\)}) of \emph{Konfigurationen der projektiven Geometrie}, \emph{Enzyklop\"adie der mathematischen Wissenschaften} III\,AB\,5a (1910), p.~490 (reader German p.~454, English pp.~901--902). Steinitz explicitly leaves open the real geometric realizability of \((n_3)\) configurations for \(n > 10\); the companion conjecture that every geometrically realizable \((n_3)\) admits \emph{rational} coordinates was posed later by Branko Gr\"unbaum.}
+
+\who{Steinitz, 1910. \S\,4: geometric realizability and constructions of configurations \(n_3\)}
+\begin{Speak}{ngerman}
+4. \emph{Geometrische Eigenschaften der Konfigurationen \(n_3\).} Die Konfiguration \(7_3\) ist geometrisch nicht ausf\"uhrbar. Die Konfiguration \(8_3\) kann aufgefa\ss t werden als ein System von zwei einander ein- und umbeschriebenen Vierecken. Da\ss{} ein solches System nicht vollst\"andig reell sein kann, zeigte schon M\"obius, doch existiert eine imagin\"are Konfiguration, welche dem Schema entspricht. \om{} Die 3 Konfigurationen \(9_3\) existieren s\"amtlich reell. Von den 10 Konfigurationen \(10_3\) existieren nur 9 geometrisch, w\"ahrend die Konfigurationen \(11_3\) wieder s\"amtlich geometrisch, und zwar reell konstruierbar sind. \textbf{Anscheinend ist dies f\"ur alle Konfigurationen \(n_3\), \(n > 10\) der Fall; doch ist diese Frage noch nicht entschieden.} Was nun die Konstruktion selbst betrifft, so zog bereits Martinetti aus der Aufl\"osbarkeit der Konfigurationen \(n_3\) in Systeme von Polygonen den Schlu\ss{}, da\ss{} dieselbe stets auf die Aufgabe der Ermittelung der Doppelelemente inzidenter projektiver Punktreihen zur\"uckgef\"uhrt, also mit Zirkel und Lineal geleistet werden k\"onne. Viele Konfigurationen \(n_3\) lassen sich indes auch linear konstruieren. So die 3 Konfigurationen \(9_3\), sowie allgemeiner alle diejenigen, welche sich als Cyklen von Dreiecken auffassen lassen, deren jedes dem folgenden umbeschrieben ist, ferner die irreduziblen Konfigurationen der zweiten Klasse, einige Konfigurationen \(10_3\), \(11_3\) usf. Ist eine allgemeine lineare Konstruktion nicht m\"oglich, so werden doch in vielen F\"allen spezielle Konfigurationen der vorgeschriebenen Art linear ausf\"uhrbar sein.
+\switchcolumn\selectlanguage{english}
+4. \emph{Geometric properties of configurations \(n_3\).} The configuration \(7_3\) cannot be realized geometrically. The configuration \(8_3\) can be viewed as a system of two quadrangles inscribed in and circumscribed about one another. M\"obius already showed that such a system cannot be entirely real, but there is an imaginary configuration that fits the schema. \om{} All 3 configurations \(9_3\) exist over the reals. Of the 10 configurations \(10_3\), only 9 exist geometrically, whereas the configurations \(11_3\) can again all be constructed geometrically, and over the reals at that. \textbf{Apparently this holds for all configurations \(n_3\), \(n > 10\); but the question has not yet been settled.} As for the construction itself, Martinetti had already concluded, from the fact that configurations \(n_3\) can be resolved into systems of polygons, that it can always be reduced to finding the double elements of incident projective point-rows, and can therefore be carried out with compass and straightedge. Many configurations \(n_3\), though, can also be constructed linearly. This is so for the 3 configurations \(9_3\) and, more generally, for all those that can be viewed as cycles of triangles each circumscribed about the next, as well as for the irreducible configurations of the second class, some configurations \(10_3\), \(11_3\), and so on. Even when a general linear construction is not possible, special configurations of the prescribed kind can in many cases still be constructed linearly.
+\end{Speak}
+
+\begin{Words}
+\emph{Konfiguration \(n_3\)}: an incidence structure of \(n\) points and \(n\) lines with 3 points on each line, 3 lines through each point, and at most one line through any two points.\enskip
+\emph{reell konstruierbar}: realizable by straight lines in the real projective plane \(\mathbf{RP}^2\) (unlike \(7_3\), which needs characteristic~2, and \(8_3\), which exists over \(\mathbf{C}\) but not \(\mathbf{R}\)).\enskip
+\emph{mit Zirkel und Lineal} vs.\ \emph{linear}: Martinetti's polygon method reduces realizability to fixed points of a projectivity (a quadratic equation, needing square roots in general), whereas a \emph{linear} (straightedge-only) construction produces rational coordinates from rational starting points. Bold type is ours.
+\end{Words}
+
+\vspace{10pt}
+{\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize]
+  % Left: Fano plane (7_3) — 6 straight lines + 1 forced curved circle
+  \begin{scope}[shift={(2.2,1.50)},scale=1.22]
+    \coordinate (A) at (0,1.25);
+    \coordinate (B) at (-1.15,-0.75);
+    \coordinate (C) at (1.15,-0.75);
+    \coordinate (AB) at (-0.575,0.25);
+    \coordinate (AC) at (0.575,0.25);
+    \coordinate (BC) at (0,-0.75);
+    \coordinate (G) at (0,-0.083);
+    \draw[black!75,thick] (A)--(B)--(C)--cycle (A)--(BC) (B)--(AC) (C)--(AB);
+    \draw[ink,thick,dashed] (G) circle (0.665);
+    \foreach \p in {A,B,C,AB,AC,BC,G} \fill[ink] (\p) circle (2pt);
+    \node[below=2pt,black!75] at (0,-1.05) {Fano \((7_3)\): 7th line cannot be straight (\(\det = -2\))};
+  \end{scope}
+  % Right: Exact rational Pappus (9_3)_1 verified by 17_configs_n3.py
+  \begin{scope}[shift={(7.1,0.62)},xscale=1.38,yscale=2.18]
+    \coordinate (A0) at (0,1);    \coordinate (A1) at (1,1);    \coordinate (A2) at (4,1);
+    \coordinate (B0) at (0,0);    \coordinate (B1) at (2,0);    \coordinate (B2) at (5,0);
+    \coordinate (C0) at (3,0.5);
+    \coordinate (C1) at (2.2222,0.5556);
+    \coordinate (C2) at (0.6667,0.6667);
+    \draw[black!70] (-0.25,1)--(4.4,1) (-0.25,0)--(5.25,0);
+    \draw[black!55] (A1)--(B2) (A2)--(B1) (A2)--(B0) (A0)--(B2) (A0)--(B1) (A1)--(B0);
+    \draw[ink,thick] (-0.1,0.7214)--(4.1,0.4214); % Exact Pappus line y = 5/7 - x/14 through C2, C1, C0
+    \foreach \p in {A0,A1,A2,B0,B1,B2} \fill[black!85] (\p) circle (1.5pt);
+    \foreach \p in {C0,C1,C2} \fill[ink] (\p) circle (1.9pt);
+    \node[above=1pt] at (A0) {\tiny\((0,1)\)}; \node[above=1pt] at (A1) {\tiny\((1,1)\)}; \node[above=1pt] at (A2) {\tiny\((4,1)\)};
+    \node[below=1pt] at (B0) {\tiny\((0,0)\)}; \node[below=1pt] at (B1) {\tiny\((2,0)\)}; \node[below=1pt] at (B2) {\tiny\((5,0)\)};
+    \node[below=1pt,black!75] at (2.5,-0.25) {Rational Pappus \((9_3)_1\): 9 lines in \(\mathbf{Q}^2\), 0 extra collinearities};
+  \end{scope}
+\end{tikzpicture}\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Which configurations \((n_3)\) have rational coordinates?}
+
+\begin{Question}
+An abstract \((n_3)\) configuration consists of \(n\) points and \(n\) lines such that every line contains \(3\) points, every point lies on \(3\) lines, and any two points determine at most one line. It is \emph{geometrically realizable} if it can be drawn with \(n\) distinct points and \(n\) distinct straight lines in \(\mathbf{R}^2\) (or \(\mathbf{RP}^2\)), with exactly the specified point--line incidences, and \emph{rationally realizable} if all coordinates can be chosen in \(\mathbf{Q}^2\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Geometric realizability (after Steinitz, 1910):} Characterize which abstract (in particular, connected) \((n_3)\) configurations admit straight-line realizations in \(\mathbf{R}^2\).
+\item \textbf{Gr\"unbaum's rational-coordinates conjecture:} Does every geometrically realizable \((n_3)\) configuration admit a realization with \emph{rational} coordinates?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Steinitz (1910, p.~490) directly left open which \((n_3)\) configurations for \(n > 10\) exist over \(\mathbf{R}\), guessing that all do. Connectedness matters already at \(n = 14\): the disjoint union of two Fano planes \((7_3) \sqcup (7_3)\) is an abstract \((14_3)\) with no straight-line drawing in \(\mathbf{R}^2\). Steinitz's ensuing contrast between Martinetti's quadratic constructions and linear (straightedge) ones anticipates the second question, which Branko Gr\"unbaum later formulated explicitly and called the most important open problem on \((n_3)\) configurations.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Small \(n \le 12\):} Nineteenth-century work already knew \((7_3)\) (Fano), \((8_3)\) (M\"obius--Kantor, complex-only), and the unique non-realizable \((10_3)\) (Kantor/Schroeter), while all three \((9_3)\) are rational. For \(n = 11, 12\), B.~Sturmfels and N.~White (\emph{Aequationes Math.}\ 39, 1990, 254--260, \href{https://doi.org/10.1007/bf01833153}{\textcolor{ink}{doi:10.1007/bf01833153}}) proved that every \((11_3)\) and \((12_3)\) configuration is realizable over \(\mathbf{Q}\).
+\item \textbf{Gr\"unbaum's monograph and \(n = 13\):} B.~Gr\"unbaum (\emph{Configurations of Points and Lines}, AMS, 2009) framed rational realizability of \((n_3)\) as the central open conjecture (by contrast, non-rational planar point-line arrangements exist with higher incidences, notably Perles's 9-point arrangement; cf.\ J.~Solymosi 2025, \href{https://doi.org/10.1137/24m1686851}{\textcolor{ink}{doi:10.1137/24m1686851}}). W.\,L.~Kocay (\emph{Art Discrete Appl.\ Math.}\ 1, 2018; \emph{ADAM} 4, Dec.\ 2021, \#P3.15, \href{https://doi.org/10.26493/2590-9770.1327.9ea}{\textcolor{ink}{doi:10.26493/2590-9770.1327.9ea}}) proved that all \textbf{2,036} abstract \((13_3)\) configurations admit both geometric and rational realizations, and constructed rational realizations for Fano-type \((14_3)\) (Thm.~5.1).
+\item \textbf{Status through Dec.\ 2026:} While W.~Lu (\href{https://arxiv.org/abs/2610.14099}{\textcolor{ink}{arXiv:2610.14099}}, Oct.\ 2026, unrefereed) reports existence of geometric \((n_4)\) configurations for all admissible \(n\), neither a general characterization of geometrically realizable \((n_3)\) nor a proof or counterexample to Gr\"unbaum's rational-coordinates conjecture for \((n_3)\) has been found.
+\end{itemize}
+
+\Part{Why it is hard.} For arbitrary point-line incidence structures, Mn\"ev's universality theorem shows that realizability over \(\mathbf{R}\) or \(\mathbf{Q}\) can encode any real algebraic number, even \(\sqrt{5}\) in Perles's 9-point figure. Yet imposing the uniform \((n_3)\) degree constraint leaves \(n - 8\) naive projective degrees of freedom (after dividing by \(\mathrm{PGL}_3\)), creating a delicate intermediate regime: eliminating points step by step via Martinetti's polygon decomposition yields polynomial closure equations whose real loci may still hide dense rational points---or fail to do so only at large \(n\) beyond exhaustive enumeration.
+
+\Part{A first evening.} Run \texttt{17\_configs\_n3.py}: fixing a projective frame of four general points makes the jump from characteristic~2 to \(\mathbf{C}\) to \(\mathbf{Q}\) completely concrete in exact arithmetic:
+
+\vspace{2pt}
+{\centering\footnotesize
+\begin{tabular}{@{}llll@{}}\toprule
+Configuration & Forced closure condition & Realizable over & Exact witness / obstruction\\\midrule
+Fano \((7_3)\) & \(\det(P_2, P_4, P_5) = -2 = 0\) & \(\operatorname{char} = 2\) only & Impossible in \(\mathbf{R}^2\) or \(\mathbf{C}^2\)\\
+M\"obius--Kantor \((8_3)\) & \(-t^2 + t - 1 = 0\) (\(\Delta = -3\)) & \(\mathbf{Q}(\sqrt{-3}) \subset \mathbf{C}\) & Complex only, not \(\mathbf{R}^2\)\\
+Pappus \((9_3)_1\) & Automatic (Pappus's theorem) & \(\mathbf{Q}^2\) & \(A=(0,1),(1,1),(4,1)\); \(B=(0,0),(2,0),(5,0)\)\\
+Cyclic \((9_3)_2\) & \(-(c+1)(u^2 - cu - c) = 0\) & \(\mathbf{Q}^2\) & \(c=2 \Rightarrow u = 1\pm\sqrt{3}\); \(u=2, c=\tfrac{4}{3} \Rightarrow \mathbf{Q}^2\)\\\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+Notice the last line: for the cyclic configuration \(\{i, i+1, i+3\} \bmod 9\), fixing a naive rational parameter \(c = 2\) forces the irrational quadratic \(u^2 - 2u - 2 = 0\), yet solving linearly for \(c = u^2/(u+1)\) at \(u = 2\) gives an all-rational realization with zero spurious collinearities. The open question is whether such a rational bypass always exists for every geometrically realizable \((n_3)\).
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: Steinitz, \emph{Enzykl.\ Math.\ Wiss.}\ III\,AB\,5a (1910), p.~490 (reader German p.~454, English pp.~901--902). OpenAlex (citations of Kocay 2018/2021 and Gr\"unbaum 2009), arXiv (through Dec.\ 2026), web, and Left to Solve (0 hits). \emph{Read:} full PDF of Kocay (2021, \emph{ADAM} 4). \emph{Not opened (verified via Kocay 2021):} full PDFs of Sturmfels--White (1990) and Kocay (2018).
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

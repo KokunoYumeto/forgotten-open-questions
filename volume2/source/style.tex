@@ -1,0 +1,22 @@
+% gift.sty (Vol. II): the form of the pages of "Forgotten open questions, Volume II". pdfLaTeX.
+\RequirePackage[T1]{fontenc}\RequirePackage[utf8]{inputenc}
+\RequirePackage[latin,french,italian,ngerman,english]{babel}
+\RequirePackage{amsmath}\RequirePackage{ebgaramond}
+\RequirePackage[a4paper,margin=15mm,top=12mm,bottom=13mm]{geometry}
+\RequirePackage{graphicx,xcolor,paracol,booktabs,microtype,enumitem,amssymb,tikz}
+\RequirePackage[most]{tcolorbox}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\setlength{\columnsep}{6mm}
+\definecolor{ink}{RGB}{120,32,22}
+\newcommand{\kicker}[1]{{\footnotesize\scshape\color{ink}#1}\par}
+\newcommand{\who}[1]{\par\vspace{5pt}{\color{ink}\scshape #1}\par\vspace{1pt}}
+\newcommand{\om}{[\,\dots]}
+\newcommand{\GiftNo}{Question}
+% \LeftPage{phrase of the author, original language}{the same in English}{one or two sentences: who speaks, in which work, where and when}
+\newcommand{\LeftPage}[3]{\newpage\normalsize\setlength{\parskip}{3pt}{\centering\kicker{Forgotten open questions II\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad the authors}\vspace{1pt}{\fontsize{25}{29}\selectfont\itshape #1\par}\vspace{2pt}{\large `#2'\par}}\vspace{6pt}#3\par}
+% \begin{Speak}{ngerman} original words \switchcolumn \selectlanguage{english} English words \end{Speak}
+\newenvironment{Speak}[1]{\begin{paracol}{2}\small\raggedright\selectlanguage{#1}}{\end{paracol}\selectlanguage{english}}
+\newenvironment{Words}{\par\vspace{4pt}\begin{tcolorbox}[enhanced,colback=white,colframe=ink!55,boxrule=0.4pt,arc=1pt,left=4pt,right=4pt,top=2pt,bottom=2pt,fontupper=\footnotesize]\textbf{Their words, as they used them.}\enskip}{\end{tcolorbox}}
+% \RightPage{the question of today as a title}
+\newcommand{\RightPage}[1]{\newpage\normalsize\setlength{\parskip}{4pt}{\centering\kicker{Forgotten open questions II\quad\textperiodcentered\quad \GiftNo\quad\textperiodcentered\quad today}\vspace{1pt}{\fontsize{19}{23}\selectfont #1\par}}\vspace{5pt}}
+\newenvironment{Question}{\begin{tcolorbox}[colback=ink!4,colframe=ink!70,boxrule=0.5pt,arc=1pt,left=5pt,right=5pt,top=3pt,bottom=3pt]\textbf{The question} (our wording). }{\end{tcolorbox}}
+\newcommand{\Part}[1]{\par\textbf{#1}\enskip}

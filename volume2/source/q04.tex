@@ -1,0 +1,87 @@
+% Question 4 of Volume II
+% Volume II, Question 4: Dirichlet (1847), converse of Kummer's lemma on cyclotomic units.
+\LeftPage{dar\"uber wage ich f\"ur jetzt nicht zu entscheiden}{I do not venture to decide for now}{Peter Gustav Lejeune Dirichlet (1805--1859), in \emph{Bemerkungen zu Kummer's Beweis des Fermat'schen Satzes} (`Remarks on Kummer's proof of Fermat's theorem'), \emph{Monatsberichte der K\"oniglich Preussischen Akademie der Wissenschaften zu Berlin} (1847), pp.~139--141 (\emph{Werke} II, Paper~XXIII, pp.~254--255; reader German pp.~144--145, English pp.~371--372). Dirichlet comments on the two assumptions (A) and (B) of Kummer's 1847 letter on Fermat's Last Theorem; Kummer soon proved (A) \(\Rightarrow\) (B), while the converse (B) \(\Rightarrow\) (A) on the next page is our modern question prompted by Dirichlet's closing remark.}
+
+\who{Monatsbericht 1847 (Werke II, pp.~254--255): Kummer's assumption (B) on units}
+\begin{Speak}{ngerman}
+Was die zweite der beiden Voraussetzungen betrifft, welche dem scharfsinnigen Beweise des Herrn Kummer zu Grunde liegen, so l\"asst sich deren Richtigkeit f\"ur jeden besonderen Werth von \(\lambda\) mit H\"ulfe der allgemeinen Theorie der complexen Einheiten pr\"ufen \om{} Ist dieser Ausdruck, der \(\frac{\lambda-3}{2}\) zu unbestimmten Potenzen erhobene Fundamentaleinheiten enth\"alt, bekannt, so l\"asst sich ohne grosse M\"uhe bald entscheiden, ob die in der Voraussetzung (B.) ausgesprochene Bedingung erf\"ullt ist, d.\,h.\ ob der Ausdruck nur dann nach dem Modul \(\lambda\) einer reellen Zahl congruent werden kann, wenn alle Exponenten durch \(\lambda\) aufgehen.
+\switchcolumn
+\selectlanguage{english}
+As for the second of the two assumptions on which Mr.\ Kummer's ingenious proof rests, we can check whether it holds for each particular value of \(\lambda\) by using the general theory of complex units. \om{} Once this expression, which contains \(\frac{\lambda-3}{2}\) fundamental units raised to undetermined powers, is known, we can decide quickly and without much effort whether the condition stated in assumption (B.) is satisfied, that is, whether the expression can be congruent to a real number modulo \(\lambda\) only when all the exponents are divisible by \(\lambda\).
+\end{Speak}
+
+\who{Monatsbericht 1847 (Werke II, p.~255): relating assumptions (A) and (B)}
+\begin{Speak}{ngerman}
+Der von mir f\"ur die Anzahl der Formen \((\lambda - 1)\)-ten Grades gefundene Ausdruck, welcher, wie die Analogie mit den quadratischen Formen vorhersehen liess, die oben erw\"ahnten \(\frac{\lambda-3}{2}\) Fundamentaleinheiten enth\"alt, giebt, sobald diese bekannt sind, das Mittel, durch eine ziemlich einfache numerische Rechnung die Voraussetzung (A.) zu pr\"ufen. Ob es aber m\"oglich sein werde, aus der Art, wie die Fundamentaleinheiten in den Ausdruck f\"ur die Formenzahl eingehen, etwas Allgemeines \"uber den Zusammenhang der beiden Voraussetzungen abzuleiten und die von Herrn Kummer am Ende seines Briefes ausgesprochene Vermuthung zu pr\"ufen, dass die erste Voraussetzung die zweite immer involvire, \textbf{dar\"uber wage ich f\"ur jetzt nicht zu entscheiden}. Eine solche Entscheidung wird nur das Ergebniss einer sorgf\"altigen aus dem eben besprochenen Gesichtspunkte vorzunehmenden Discussion des Ausdruckes f\"ur die Formenzahl sein k\"onnen.
+\switchcolumn
+\selectlanguage{english}
+The expression I found for the number of forms of degree \((\lambda - 1)\) contains, as the analogy with quadratic forms would lead one to expect, the \(\frac{\lambda-3}{2}\) fundamental units mentioned above. Once these are known, the expression provides a way to test assumption (A.) by a fairly simple numerical calculation. But \textbf{I do not venture to decide for now} whether the way the fundamental units enter the expression for the number of forms will allow us to infer anything general about the relation between the two assumptions and to test Mr.\ Kummer's conjecture, stated at the end of his letter, that the first assumption always implies the second. Only a careful examination of the expression for the number of forms from the point of view just described can decide that.
+\end{Speak}
+
+\begin{Words}
+\(\lambda\): an odd prime; \(\zeta\) (Dirichlet writes \(\alpha\)) is a primitive \(\lambda\)-th root of unity.\enskip
+\emph{Voraussetzung (A.)}: \(\lambda\) does not divide the `number of forms' (\emph{Formenzahl}) of degree \(\lambda - 1\), that is, the ideal class number \(h(\mathbf{Q}(\zeta))\) (regularity).\enskip
+\emph{Voraussetzung (B.)}: every unit in \(\mathbf{Z}[\zeta]^\times\) congruent modulo \(\lambda\) to a rational integer (`einer reellen Zahl' here contrasts rational integers in \(\mathbf{Z}\) with complex cyclotomic integers) is the \(\lambda\)-th power of a unit.\enskip
+\emph{\(\frac{\lambda-3}{2}\) Fundamentaleinheiten}: Dirichlet's unit theorem (1846) for the unit group of \(\mathbf{Q}(\zeta)\), whose free rank is \(\frac{\lambda-3}{2}\). Bold type is ours.
+\end{Words}
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[scale=1.0,>=stealth]
+  % Valuation interval bar for each even i in {2, 4, ..., lambda-3}
+  \draw[thick,black!65] (0,0) -- (10.2,0);
+  \fill[black] (0,0) circle (2.2pt) node[below=4pt,font=\footnotesize] {\(0\)};
+  \fill[ink] (4.6,0) circle (2.5pt) node[below=4pt,font=\footnotesize,ink] {\(v_\lambda\!\bigl(\#\mathrm{Cl}(K^+)^{(i)}\bigr)\)};
+  \fill[black] (10.2,0) circle (2.2pt) node[below=4pt,font=\footnotesize] {\(v_\lambda\!\bigl(L_\lambda(1,\omega^i)\bigr)\)};
+  \draw[|<->|,ink!75,thick] (0,0.45) -- (4.6,0.45) node[midway,above=1pt,font=\scriptsize] {\(=0\) for all \(i\): Vandiver};
+  \draw[|<->|,black!75,thick] (4.6,0.45) -- (10.2,0.45) node[midway,above=1pt,font=\scriptsize] {\(=0\) for all \(i\): assumption (B)};
+  \draw[|<->|,black!70] (0,1.15) -- (10.2,1.15) node[midway,above=1pt,font=\scriptsize] {\(=0\) for all \(i\): regularity (A) (Kummer's lemma: (A) \(\Rightarrow\) (B))};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize In every even eigenspace \(i \in \{2, 4, \dots, \lambda - 3\}\), assumption (B) holds iff the right gap vanishes, so Vandiver's conjecture forces (B) \(\Rightarrow\) (A); a counterexample to (B) \(\Rightarrow\) (A) must have the middle dot hit the right endpoint at every irregular index \(i\).\par}
+\end{center}
+
+\RightPage{The converse of Kummer's lemma on cyclotomic units}
+
+\begin{Question}
+Let \(\lambda\) be an odd prime, \(\zeta = e^{2\pi i/\lambda}\), \(K = \mathbf{Q}(\zeta)\), and \(K^+ = \mathbf{Q}(\zeta + \zeta^{-1})\). Consider Kummer's two conditions:
+\begin{itemize}[leftmargin=24pt,itemsep=0pt,topsep=2pt]
+\item[\textbf{(A)}] \emph{Regularity:} \(\lambda \nmid h(K)\).
+\item[\textbf{(B)}] \emph{Kummer's unit condition:} every unit \(\varepsilon \in \mathbf{Z}[\zeta]^\times\) congruent to a rational integer modulo \(\lambda\mathbf{Z}[\zeta]\) is the \(\lambda\)-th power of a unit in \(\mathbf{Z}[\zeta]^\times\).
+\end{itemize}
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item Does \textbf{(B)} imply \textbf{(A)} for every odd prime \(\lambda\)? That is, must every irregular prime admit a unit \(\varepsilon \in \mathbf{Z}[\zeta]^\times \setminus (\mathbf{Z}[\zeta]^\times)^\lambda\) congruent to a rational integer modulo \(\lambda\)?
+\item Equivalently (via Leopoldt's \(\lambda\)-adic logarithm formula and Mazur--Wiles): can an irregular prime \(\lambda\) satisfy \(v_\lambda\bigl(\#\mathrm{Cl}(K^+)^{(i)}\bigr) = v_\lambda\bigl(L_\lambda(1, \omega^i)\bigr)\) for \emph{every} even \(i \in \{2, 4, \dots, \lambda - 3\}\)?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+In 1847 Kummer conjectured only the forward implication (A) \(\Rightarrow\) (B) (which he soon proved, now called \emph{Kummer's lemma}); Dirichlet remarked in his 1847 Academy response that he did not yet venture to deduce any general link between (A) and (B) from how fundamental units enter his class-number formula. Isolating the \emph{converse} (B) \(\Rightarrow\) (A) is our modern question, prompted by Dirichlet's remark.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{1850:} E.\,E.~Kummer proved (A) \(\Rightarrow\) (B) and showed that \(\lambda\) is regular iff \(\lambda \nmid B_i\) for all even \(i \in \{2, 4, \dots, \lambda - 3\}\).
+\item \textbf{1962--1984 (Leopoldt, Brumer, Mazur--Wiles):} Any unit \(\varepsilon \in \mathbf{Z}[\zeta]^\times\) with \(\varepsilon \equiv c \pmod\lambda\) is automatically real (since \(\varepsilon/\bar\varepsilon = \zeta^{2r} \equiv 1 \pmod\lambda\) forces \(\lambda \mid r\)). For each even \(i \in \{2, \dots, \lambda-3\}\), the \(\omega^i\)-eigenspace of local principal units \(U_1^{(i)} \cong \mathbf{Z}_\lambda\) satisfies \(x \equiv 1 \pmod\lambda \iff x \in (U_1^{(i)})^\lambda\). By Leopoldt's \(\lambda\)-adic logarithm formula (with Brumer's 1967 proof of Leopoldt's conjecture for abelian fields), \([U_1^{(i)} : \overline{C}_1^{(i)}] = \lambda^{v_\lambda(L_\lambda(1,\omega^i))}\) for the closure \(\overline{C}_1\) of cyclotomic units; by Mazur--Wiles (1984; see L.\,C.~Washington, \emph{Introduction to Cyclotomic Fields}, 2nd ed., 1997, Ch.~8 \&~15), \([\overline{E}_1^{(i)} : \overline{C}_1^{(i)}] = \#\mathrm{Cl}(K^+)^{(i)}_\lambda\). Therefore (B) holds iff \([U_1^{(i)} : \overline{E}_1^{(i)}] = 1\) for all even \(i\), i.e., \(v_\lambda(\#\mathrm{Cl}(K^+)^{(i)}) = v_\lambda(L_\lambda(1,\omega^i))\) for every even \(i\).
+\item \textbf{Relation to Vandiver's conjecture:} Since \(v_\lambda(L_\lambda(1,\omega^i)) > 0 \iff \lambda \mid B_i\), Vandiver's conjecture (\(\lambda \nmid \#\mathrm{Cl}(K^+)\)) immediately implies (B) \(\Rightarrow\) (A). Because W.~Hart, D.~Harvey, and W.~Ong (2017) verified Vandiver's conjecture up to \(\lambda < 2^{31}\), no counterexample below \(2^{31}\) exists. We do not know whether the converse holds unconditionally.
+\item \textbf{2004--2025 (Kummer--Leopoldt constant):} The local-to-global unit power defect is measured by the \(p\)-adic Kummer--Leopoldt constant \(\kappa_K\): J.~Assim and T.~Nguyen Quang Do (2004, \emph{Manuscripta Math.}, \href{https://doi.org/10.1007/s00229-004-0482-9}{\textcolor{ink}{doi:10.1007/s00229-004-0482-9}}), G.~Gras (2018, \emph{Int.\ J.\ Number Theory}, \href{https://doi.org/10.1142/s1793042118500203}{\textcolor{ink}{doi:10.1142/s1793042118500203}}), and J.~Assim, Z.~Boughadi, and A.~Driwach (2025, \emph{Ramanujan J.}, \href{https://doi.org/10.1007/s11139-025-01228-x}{\textcolor{ink}{doi:10.1007/s11139-025-01228-x}}). None settles (B) \(\Rightarrow\) (A) unconditionally.
+\end{itemize}
+
+\Part{Why it is hard.}
+A counterexample to (B) \(\Rightarrow\) (A) would be an irregular prime \(\lambda\) for which \emph{every} irregular index \(i\) violates Vandiver's conjecture all the way to the upper bound \(v_\lambda(\#\mathrm{Cl}(K^+)^{(i)}) = v_\lambda(L_\lambda(1, \omega^i)) > 0\) (for a singly irregular prime with \(v_\lambda(L_\lambda(1,\omega^i)) = 1\), simply any Vandiver counterexample). To prove the implication it would suffice to find, for each irregular prime, just one irregular index with strict inequality. Vandiver would force the class-group valuation to vanish at every index.
+
+\Part{A first evening.}
+For any prime \(\lambda\), we can test the cyclotomic units directly inside the finite ring \(\mathbf{Z}[\zeta]/(\lambda) \cong \mathbf{F}_\lambda[\pi]/(\pi^{\lambda-1})\) (\(\zeta = 1 - \pi\)). Let \(g\) be the least primitive root mod \(\lambda\). With \(1/2\) in the exponent taken modulo \(\lambda\), set \(\eta = \zeta^{(1-g)/2}(1-\zeta^g)/(1-\zeta)\), and for each even \(i \in \{2, \dots, \lambda-3\}\) form the \(\omega^i\)-projection \(E_i = \prod_{k=0}^{(\lambda-3)/2} \sigma_{g^k}(\eta)^{r_k}\) with \(r_k \in \{1, \dots, \lambda-1\}\) satisfying \(r_k \equiv g^{-ik} \pmod\lambda\). Our script \texttt{04\_cyclotomic.py} runs this across all 25 odd primes \(5 \le \lambda \le 103\): none of the 20 regular primes yields a constant \(E_i \bmod \lambda\), while all five irregular primes hit a rational integer mod \(\lambda\) at and only at their exact Bernoulli irregular index \(i\) (none is a \(\lambda\)-th power in \(\mathbf{Z}[\zeta]^\times\) since \(\lambda \nmid h^+\), so (B) fails at all five):
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrrrr@{\qquad\qquad}rrrrr@{}}\toprule
+\(\lambda\) & \(g\) & irregular \(i\) (\(\lambda \mid B_i\)) & \(E_i \bmod \lambda\) & (B)? & \(\lambda\) & \(g\) & irregular \(i\) (\(\lambda \mid B_i\)) & \(E_i \bmod \lambda\) & (B)?\\\midrule
+37 & 2 & 32 & 34 & fails & 101 & 2 & 68 & 80 & fails\\
+59 & 2 & 44 & 50 & fails & 103 & 5 & 24 & 23 & fails\\
+67 & 2 & 58 & 10 & fails & \multicolumn{5}{c}{\emph{all 20 regular primes in \([5, 103]\): no \(E_i \equiv c \pmod\lambda\)}}\\\bottomrule
+\end{tabular}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, the web, 2026 corpora, and the Left to Solve catalogue (no direct hit for (B) \(\Rightarrow\) (A); adjacent famous entries for Kummer--Vandiver and regular primes). \emph{Read:} Dirichlet 1847 (German and English); OpenAlex abstracts of Assim--Nguyen Quang Do 2004, Gras 2018, Assim--Boughadi--Driwach 2025. \emph{Not opened} (paywalled): full texts of those three papers and Washington (1997).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

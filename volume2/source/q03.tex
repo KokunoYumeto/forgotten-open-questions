@@ -1,0 +1,104 @@
+% Question 3 of Volume II
+% Volume II, Question 3: Abel (1826), Memoir XI, degree-2 jumps in degree-6 Abel continued fractions.
+\LeftPage{sont en g\'en\'eral \dots\ du degr\'e \(n-1\)}{are in general \dots\ of degree \(n-1\)}{Niels Henrik Abel (1802--1829), in \emph{Sur l'int\'egration de la formule diff\'erentielle \(\varrho\,dx/\sqrt{R}\), \(R\) et \(\varrho\) \'etant des fonctions enti\`eres} (Crelle's \emph{Journal} 1, 1826, pp.~185--221; \emph{\OE uvres} I, Memoir~XI; reader French pp.~93, 95, 104, English pp.~772, 774, 783). Abel reduces elementary logarithmic integration to the periodicity of the continued fraction of \(\sqrt{R}\); his remark that the denominators \(s_k\) have degree \(n-1\) `in general' prompts the modern question on the next page, which is ours and not Abel's.}
+
+\who{\S\,7: the generic degree of the denominators \(s_k\)}
+\begin{Speak}{french}
+Donc si l'\'equation \(p_1^2 N - q^2 R_1 = a\), est r\'esoluble, il faut qu'au moins une des quantit\'es, \(s,\ s_1,\ s_2 \dots s_m\), etc., soit ind\'ependante de \(x\). \om{} \textbf{Les fonctions \(s, s_1, s_2\), etc., sont en g\'en\'eral, comme il est ais\'e de le voir, du degr\'e \(n-1\), lorsque \(NR_1\) est du degr\'e \(2n\).} L'\'equation de condition \(s_m = a\), donnera donc \(n-1\) \'equations entre les coefficiens des fonctions \(N\) et \(R_1\); il n'y a donc que \(n+1\) de ces coefficiens qu'on puisse prendre arbitrairement, les autres sont d\'etermin\'es par les \'equations de condition.
+\switchcolumn
+\selectlanguage{english}
+So if the equation \(p_1^2 N - q^2 R_1 = a\) is solvable, at least one of the quantities \(s,\ s_1,\ s_2 \dots s_m\), etc., must be independent of \(x\). \om{} \textbf{The functions \(s, s_1, s_2\), etc., are in general, as is easy to see, of degree \(n-1\) when \(NR_1\) is of degree \(2n\).} The equation of condition \(s_m = a\) therefore gives \(n-1\) equations among the coefficients of the functions \(N\) and \(R_1\); so only \(n+1\) of these coefficients can be chosen arbitrarily, and the others are determined by the equations of condition.
+\end{Speak}
+
+\who{\S\,9, eq.~(24), and \S\,14: the recurrence for \(N=1\) and the periodicity theorem}
+\begin{Speak}{french}
+\(R = r^2 + s,\ \dots,\ \mu_n = E\!\left(\dfrac{r_n}{s_n}\right),\quad r_n = \mu_n s_n + \varepsilon_n,\quad r_{n+1} = r_n - 2\varepsilon_n,\quad s_{n+1} = s_{n-1} + 4\varepsilon_n \mu_n,\ \dots,\ s_m = a.\) \om{}
+
+\guillemotleft\,Lorsqu'il est possible de trouver pour \(\varrho\) une fonction enti\`ere telle, que
+\[\int \frac{\varrho\,dx}{\sqrt{R}} = \log\frac{y+\sqrt{R}}{y-\sqrt{R}},\]
+la fraction continue r\'esultant de \(\sqrt{R}\) est p\'eriodique, et a la forme suivante:
+\[\sqrt{R} = r + \cfrac{1}{2\mu + \cfrac{1}{2\mu_1 + \cdots + \cfrac{1}{2\mu_1 + \cfrac{1}{2\mu + \cfrac{1}{2r + \cdots}}}}}\]
+et r\'eciproquement \om\,\guillemotright
+\switchcolumn
+\selectlanguage{english}
+\(R = r^2 + s,\ \dots,\ \mu_n = E\!\left(\dfrac{r_n}{s_n}\right),\quad r_n = \mu_n s_n + \varepsilon_n,\quad r_{n+1} = r_n - 2\varepsilon_n,\quad s_{n+1} = s_{n-1} + 4\varepsilon_n \mu_n,\ \dots,\ s_m = a.\) \om{}
+
+``When it is possible to find an integral function for \(\varrho\) such that
+\[\int \frac{\varrho\,dx}{\sqrt{R}} = \log\frac{y+\sqrt{R}}{y-\sqrt{R}},\]
+the continued fraction for \(\sqrt{R}\) is periodic and has the following form:
+\[\sqrt{R} = r + \cfrac{1}{2\mu + \cfrac{1}{2\mu_1 + \cdots + \cfrac{1}{2\mu_1 + \cfrac{1}{2\mu + \cfrac{1}{2r + \cdots}}}}}\]
+and conversely \om''
+\end{Speak}
+
+\begin{Words}
+\emph{fonction enti\`ere}: a polynomial in \(x\).\enskip
+\(E(r_k/s_k)\): the polynomial quotient \(\mu_k\) on dividing \(r_k\) by \(s_k\) with remainder \(\varepsilon_k\) (\(\deg\varepsilon_k < \deg s_k\)); here \(s_{-1} = 1, s_0 = s, r_0 = r\), with \(\deg R = 2n\), \(\deg r = n\), \(\deg s < n\).\enskip
+\emph{p\'eriodique}: when \(s_m = a\) is constant, Abel shows in \S\,13--14 (eq.~(42)) that \(\mu_{m-1-k} = a^{\mp 1}\mu_k\), so the block \((d_0, \dots, d_{m-1})\) is strictly palindromic, followed by \(\mu_m = r/a\) of degree \(n\); the degree sequence repeats every \(m + 1\) steps (and the partial quotients themselves repeat every \(m + 1\) steps if \(a = 1\), or every \(2m + 2\) steps if \(a \ne 1\)).\enskip
+\emph{degree-2 jump}: when \(n = 3\) (\(\deg R = 6\)), \(\deg r_k = 3\) and \(\deg \mu_k = 3 - \deg s_k \in \{1, 2\}\) for every non-constant \(s_k\); generically \(\deg s_k = 2\) and \(d_k = 1\), so \(d_k = 2\) occurs exactly when \(\deg s_k\) drops to \(1\). Bold type is ours.
+\end{Words}
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[x=0.68cm,y=0.58cm]
+  % Palindromic degree-jump bar chart for m=16, pattern 2112111111112112
+  \foreach \k/\d in {0/2,1/1,2/1,3/2,4/1,5/1,6/1,7/1,8/1,9/1,10/1,11/1,12/2,13/1,14/1,15/2}{
+    \ifnum\d=2
+      \fill[ink!80] (\k,0) rectangle (\k+0.72,\d);
+    \else
+      \fill[ink!22] (\k,0) rectangle (\k+0.72,\d);
+    \fi
+    \node[font=\scriptsize] at (\k+0.36,-0.38) {\k};
+  }
+  \draw[black!60] (-0.2,0) -- (16.1,0);
+  \draw[ink!60,dashed] (7.86,-0.15) -- (7.86,2.35);
+  \node[font=\scriptsize,ink] at (7.86,2.58) {palindromic axis (\(m = 16,\ N = 23\))};
+  \node[font=\scriptsize,left] at (-0.2,1) {\(1\)};
+  \node[font=\scriptsize,left,ink] at (-0.2,2) {\(2\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Partial-quotient degrees \(d_k = \deg\mu_k\) for \(R(x) = (x^3 - x^2 + \tfrac{1}{2}x + 1)^2 - 2x\): four degree-2 jumps at \(k = 0, 3, 12, 15\).\par}
+\end{center}
+
+\RightPage{Degree-two jumps in Abel's continued fraction}
+
+\begin{Question}
+Let \(R(x) \in \mathbf{C}[x]\) be a monic squarefree polynomial of degree \(6\) (\(n = 3\)), and let \(\sqrt{R(x)} = [r;\, 2\mu_0, 2\mu_1, \dots]\) be its Abel continued fraction (Memoir~XI, eq.~(24)), with partial-quotient degrees \(d_k = \deg\mu_k = 3 - \deg s_k \in \{1, 2\}\) whenever \(s_k\) is non-constant.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item When \(\sqrt{R(x)}\) is periodic with minimal quasi-period \(m\) (the least \(m \ge 0\) with \(\deg s_m = 0\)), what is the exact maximum \(M_6^{\mathrm{per}}\) of \(\#\{0 \le k < m : d_k = 2\}\) over all periodic squarefree sextics in \(\mathbf{C}[x]\)? In particular, can \(5\) or more degree-2 jumps occur?
+\item When \(\sqrt{R(x)}\) is non-periodic, what is the exact maximum \(M_6^{\mathrm{non}}\) of \(\#\{k \ge 0 : d_k = 2\}\)?
+\item Which palindromic binary sequences \((d_0, \dots, d_{m-1}) \in \{1, 2\}^m\) actually occur for periodic squarefree sextics?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+This question is ours, not Abel's: Abel only noted that generically \(\deg s_k = n - 1\). Geometrically, let \(C : y^2 = R(x)\) be the smooth genus-2 hyperelliptic curve with points \(\infty_+, \infty_-\) above \(x = \infty\), and let \(P = [\infty_+ - \infty_-]\) in its Jacobian \(J(C)\). The continued fraction is periodic if and only if \(P\) has finite order \(N = \deg p_m\) in \(J(C)\) (solving the polynomial Pell equation \(p_m^2 - q_m^2 R = \mathrm{const.}\)), and a degree-2 jump \(d_k = 2\) occurs precisely when a multiple \(jP\) (\(j \ge 3\)) lands on \(C \setminus \{\infty_+, \infty_-\} \hookrightarrow J(C)\) (\(Q \mapsto [Q - \infty_-]\), a translate of the theta divisor). Thus \(M_6^{\mathrm{per}}\) and \(M_6^{\mathrm{non}}\) measure the maximum number of nontrivial hits of the cyclic subgroup \(\langle P \rangle\) on the embedded genus-2 curve.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Finiteness per curve:} For a fixed non-periodic sextic, finiteness of the jump count follows from Faltings's Mordell--Lang theorem. U.~Zannier (2019, \emph{Amer.\ J.\ Math.}, \href{https://doi.org/10.1353/ajm.2019.0000}{\textcolor{ink}{doi:10.1353/ajm.2019.0000}}) proved that for any hyperelliptic curve of genus \(g \ge 2\), the sequence of partial-quotient degrees is eventually periodic (eventual periodicity alone does not exclude recurring jumps in higher genus).
+\item \textbf{Uniform finiteness:} Uniform upper bounds on \(M_6^{\mathrm{per}}\) and \(M_6^{\mathrm{non}}\) across \emph{all} squarefree sextics in \(\mathbf{C}[x]\) follow from uniform Mordell--Lang and Manin--Mumford: V.~Dimitrov, Z.~Gao, and P.~Habegger (2021, \emph{Ann.\ of Math.}, \href{https://doi.org/10.4007/annals.2021.194.1.4}{\textcolor{ink}{doi:10.4007/annals.2021.194.1.4}}) and L.~K\"uhne (2021, \href{https://arxiv.org/abs/2101.10272}{\textcolor{ink}{arXiv:2101.10272}}).
+\item \textbf{Recent 2026 progress:} V.\,P.~Platonov and G.\,V.~Fedorov (2026, \emph{Izv.\ Math.}, \href{https://doi.org/10.4213/im9740e}{\textcolor{ink}{doi:10.4213/im9740e}}) proved that period lengths of hyperelliptic continued fractions are unbounded. In December 2026, D.~Goel (\href{https://hexagonmath.org/abs/2612.00889}{\textcolor{ink}{hexagon:2612.00889}}, \href{https://doi.org/10.5281/zenodo.24991880}{\textcolor{ink}{doi:10.5281/zenodo.24991880}}, \emph{unrefereed preprint}, building on L.~Alp\"oge's Dec.\ 2026 \emph{unrefereed preprint}) reports effective bounds for uniform Manin--Mumford and Abel's Pell problem.
+\end{itemize}
+None of these determines the exact sharp maxima \(M_6^{\mathrm{per}}\), \(M_6^{\mathrm{non}}\), or the realizable jump words.
+
+\Part{Why it is hard.}
+Uniform Manin--Mumford controls torsion hits. The non-torsion case calls for a rank-one bound, as in \href{https://doi.org/10.5802/pmihes.26}{Gao, Ge and K\"uhne}. Such bounds leave a large gap to the examples. On the constructive side, prescribing \(j\) degree-2 jumps together with periodicity imposes coupled high-degree algebraic conditions on a genus-2 curve with a marked pair at infinity; even checking whether a given palindromic word is empty requires ruling out complex solutions of the corresponding elimination ideal.
+
+\Part{A first evening.}
+Local algebra already forbids short patterns: if \(d_0 = 2\) and \(m > 1\), then \(\deg s_0 = 1\) forces \(\varepsilon_0 = c \ne 0\), \(s_1 = 1 + 4c\mu_0\) (degree~2, so \(d_1 = 1\)), and \(r_1 = \frac{s_1 - 1}{4c}s_0 - c\), which leaves \(\varepsilon_1 = -\frac{s_0}{4c} - c\) of degree~1 and \(s_2 = s_0 + 4\varepsilon_1\mu_1 = -s_0^2/(4c^2)\) of degree~2, so \(d_2 = 1\). Thus \(d_0 = 2\) with \(m > 1\) forces \(d_1 = d_2 = 1\) (ruling out \((2,2)\) and \((2,1,2)\)). Our exact rational script \texttt{03\_abel\_cf.py} verifies four explicit periodic sextics reaching \(M_6^{\mathrm{per}} \ge 4\):
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lrrrlr@{}}\toprule
+\(R(x)\) & \(m\) & jumps & \(N\) & pattern \((d_0,\dots,d_{m-1})\) & \(p_m^2 - q_m^2 R\)\\\midrule
+\((x^3 + x + 1)^2 - 4x\) & 4 & 2 & 9 & \texttt{2112} & \(-4\)\\
+\((x^3 - x^2 + x + 1)^2 - 4x\) & 7 & 3 & 13 & \texttt{2112112} & \(1\)\\
+\((x-1)^2(x^2+2x+1)^2 + 4x(x-1)\) & 9 & 3 & 15 & \texttt{111222111} & \(1\)\\
+\((x^3 - x^2 + \tfrac{1}{2}x + 1)^2 - 2x\) & 16 & 4 & 23 & \texttt{2112111111112112} & \(-1/1024\)\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize All four are squarefree (\(\operatorname{disc} = -3\,051\,520;\ 1\,429\,504;\ 1\,134\,592;\ -6\,784\)). Can any sextic reach \(5\) degree-2 jumps? Try extending \texttt{03\_abel\_cf.py} over rational families \((x^3 + ax^2 + bx + c)^2 - dx\).\par}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, arXiv, 2026 corpora, and the Left to Solve catalogue (0 hits). \emph{Read:} Abel, Memoir~XI (French and English); Goel Dec.\ 2026 (\texttt{hexagon:2612.00889}, pp.~1--3); abstracts of Zannier 2019, Dimitrov--Gao--Habegger 2021, K\"uhne 2021, Platonov--Fedorov 2026. \emph{Not opened} (paywalled): full PDFs of Zannier 2019 and Platonov--Fedorov 2026.\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

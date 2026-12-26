@@ -1,0 +1,102 @@
+% Question 5 of Volume II
+% Volume II, Question 5: Eisenstein (1847), E38, minimal generating systems of invariants and covariants.
+\LeftPage{Wie gro\ss\ ist die Anzahl dieser Fundamental-Determinanten}{How many of these fundamental determinants are there}{Gotthold Eisenstein (1823--1852), Privatdozent in Berlin, in \emph{Aufgaben und Lehrs\"atze} (`Problems and theorems', E38), Crelle's \emph{Journal f\"ur die reine und angewandte Mathematik} 35 (1847), pp.~275--276 (\emph{Mathematische Werke}, no.~31; reader German p.~361, English p.~881). Problems~1 and~2 pose directly the foundational problem of classical invariant theory: counting and constructing minimal generating systems of invariants and covariants for forms of arbitrary degree and number of variables.}
+
+\who{Problems 1 and 2 of E38 (Crelle 35, pp.~275--276)}
+\begin{Speak}{ngerman}
+1. Es sei \(F\) eine homogene ganze Function \(n^{\text{ten}}\) Grades mit 2 Variabeln; ihre Co\"efficienten seien \(a, b, c, \dots\) und ihre beiden Variabeln \(x, y\). Setzt man \(x = \alpha\xi + \beta\eta\) und \(y = \gamma\xi + \delta\eta\), wo \(\alpha\delta - \beta\gamma = 1\), so geht \(F\) in eine transformirte Function \(F'\) mit den Variabeln \(\xi, \eta\) \"uber, deren Co\"efficienten ich durch \(a', b', c', \dots\) bezeichne \om{} Jede homogene ganze Function \(\varphi(a, b, c, \dots)\) der Co\"efficienten, welche der Relation
+\[\varphi(a', b', c', \dots) = \varphi(a, b, c, \dots)\]
+gen\"ugt, hei\ss e eine Determinante der Form \(F\). Es l\"a\ss t sich nun immer eine Anzahl von Fundamental-Determinanten aufstellen, aus welchen alle andern Determinanten algebraisch zusammengesetzt werden k\"onnen, welche zugleich die einfachsten ihrer Art sind und selbst aus einander nicht zusammengesetzt werden k\"onnen. \textbf{Wie gro\ss\ ist die Anzahl dieser Fundamental-Determinanten f\"ur ein gegebenes \(n\), und wie werden sie gebildet?} Herr Cayley aus Cambridge, der Erste, welcher so viel ich wei\ss, dieses Problem in Anregung gebracht hat, vermuthet, da\ss\ diese Anzahl entweder \(\frac{1}{2}n\) oder \(\frac{1}{2}(n-1)\) sei, je nachdem \(n\) gerade oder ungerade ist, ohne jedoch einen strengen Beweis dieses Satzes gefunden zu haben. \om{} --- Endlich sollen alle homogenen Verbindungen \(f(a, b, c, \dots, x, y)\) von \(x, y\), deren Co\"efficienten von \(a, b, c, \dots\) abhangen, aufgestellt werden, welche in ihre correspondirenden \(f(a', b', c', \dots, \xi, \eta)\) durch die Transformation \"ubergehen, und welche ich determinirende Verbindungen der Form \(F\) nenne. Ich habe gezeigt, da\ss\ f\"ur \(n = 3\) eine determinirende Verbindung zweiten Grades existirt; Cayley's fruchtbare Principien liefern eine Menge von determinirenden Verbindungen.
+
+2. Dieselben Untersuchungen in Bezug auf homogene Functionen von mehr als 2 Variabeln.
+\switchcolumn
+\selectlanguage{english}
+1. Let \(F\) be a homogeneous polynomial of the \(n\)th degree in 2 variables; let its coefficients be \(a, b, c, \dots\) and its two variables \(x, y\). If we put \(x = \alpha\xi + \beta\eta\) and \(y = \gamma\xi + \delta\eta\), where \(\alpha\delta - \beta\gamma = 1\), \(F\) goes over into a transformed function \(F'\) in the variables \(\xi, \eta\), whose coefficients I denote by \(a', b', c', \dots\) \om{} Call any homogeneous polynomial \(\varphi(a, b, c, \dots)\) in the coefficients that satisfies the relation
+\[\varphi(a', b', c', \dots) = \varphi(a, b, c, \dots)\]
+a determinant of the form \(F\). One can always find a number of fundamental determinants from which all the other determinants can be formed algebraically, which at the same time are the simplest of their kind and cannot themselves be formed from one another. \textbf{How many of these fundamental determinants are there for a given \(n\), and how are they formed?} Mr.\ Cayley of Cambridge, the first person, as far as I know, to raise this problem, conjectures that their number is either \(\frac{1}{2}n\) or \(\frac{1}{2}(n-1)\) according as \(n\) is even or odd, but has found no rigorous proof of this theorem. \om{} --- Finally, the problem is to find all the expressions \(f(a, b, c, \dots, x, y)\) that are homogeneous in \(x, y\), whose coefficients depend on \(a, b, c, \dots\), and that go over into their corresponding \(f(a', b', c', \dots, \xi, \eta)\) under the transformation; these are what I call determining expressions of the form \(F\). I have shown that for \(n = 3\) there is a determining expression of the second degree; Cayley's fruitful principles give a wealth of determining expressions.
+
+2. The same investigations for homogeneous functions of more than 2 variables.
+\end{Speak}
+
+\begin{Words}
+\emph{Determinante der Form \(F\)}: an \(\mathrm{SL}_2\)-invariant of \(F\), generalizing Gauss's determinant \(b^2 - ac\) of a binary quadratic.\enskip
+\emph{Fundamental-Determinanten}: a minimal generating set of the invariant algebra.\enskip
+\emph{determinirende Verbindung}: an \(\mathrm{SL}_2\)-covariant; Eisenstein's 1844 `determining expression of the second degree' for a binary cubic \(ax^3 + 3bx^2y + 3cxy^2 + dy^3\) is its Hessian \(H = (ac-b^2)x^2 + (ad-bc)xy + (bd-c^2)y^2\).\enskip
+Cayley's early guess \(\lfloor n/2 \rfloor\) matches only \(n \le 4\): already for \(n = 5\) there are \(4\) minimal invariants (even the transcendence degree is \(n - 2\) for \(n \ge 3\)). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[x=1.08cm,y=0.45cm]
+  % Log-scaled bars of minimal invariants (dark) and covariants (light) for binary n = 2..10, and open wall at n=11
+  % height = log10(val + 1) * 1.55
+  \foreach \n/\inv/\cov/\hinv/\hcov in {
+    2/1/2/0.47/0.74,
+    3/1/4/0.47/1.08,
+    4/2/5/0.74/1.21,
+    5/4/23/1.08/2.14,
+    6/5/26/1.21/2.22,
+    7/30/147/2.31/3.36,
+    8/9/69/1.55/2.86,
+    9/92/476/3.05/4.15,
+    10/106/510/3.15/4.20%
+  }{
+    \fill[ink!82] (\n-0.36,0) rectangle (\n-0.03,\hinv);
+    \fill[ink!28] (\n+0.03,0) rectangle (\n+0.36,\hcov);
+    \node[font=\tiny,ink,above=-1pt] at (\n-0.21,\hinv) {\inv};
+    \node[font=\tiny,black!75,above=-1pt] at (\n+0.21,\hcov) {\cov};
+    \node[font=\scriptsize] at (\n,-0.45) {\(n=\n\)};
+  }
+  \draw[ink!70,dashed,thick] (10.58,-0.2) -- (10.58,4.55);
+  \node[font=\normalsize\bfseries,ink] at (11.18,2.2) {?};
+  \node[font=\scriptsize,ink] at (11.18,-0.45) {\(n=11\)};
+  \draw[black!60] (1.45,0) -- (11.65,0);
+  \fill[ink!82] (1.55,3.95) rectangle (1.87,4.3); \node[font=\scriptsize,right] at (1.92,4.12) {minimal invariants};
+  \fill[ink!28] (4.55,3.95) rectangle (4.87,4.3); \node[font=\scriptsize,right] at (4.92,4.12) {minimal covariants};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Minimal \(\mathrm{SL}_2\)-generating system sizes for binary \(n\)-ics (log-scaled heights), stopping at the open frontier \(n = 11\).\par}
+\end{center}
+
+\RightPage{Minimal generating systems of invariants and covariants}
+
+\begin{Question}
+Let \(V_{m,n} = \mathrm{Sym}^n(\mathbf{C}^m)^*\) be the space of homogeneous polynomials \(F(x_1, \dots, x_m)\) of degree \(n\) in \(m \ge 2\) variables over \(\mathbf{C}\). Consider the graded algebra \(\mathbf{C}[V_{m,n}]^{\mathrm{SL}_m}\) of \(\mathrm{SL}_m(\mathbf{C})\)-invariants and the algebra \(\mathbf{C}[V_{m,n} \oplus \mathbf{C}^m]^{\mathrm{SL}_m}\) of \(\mathrm{SL}_m(\mathbf{C})\)-covariants.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item Determine the exact minimal number of homogeneous generators---and construct explicit minimal generating systems---for the smallest wide-open cases: \textbf{binary forms of degree \(n = 11\)} (both invariants and covariants), \textbf{ternary quintic invariants \((3, 5)\)}, and \textbf{quaternary quartic invariants \((4, 4)\)}.
+\item For binary forms (\(m = 2\)) and for general \((m, n)\), determine the growth rate or a structural formula for the minimal generator counts as \(n\) and \(m\) increase.
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+Eisenstein poses these questions directly in E38: Problem~1 asks for the number and construction of minimal invariants (`fundamental determinants') and all covariants (`determining expressions') of binary \(n\)-ics, and Problem~2 extends both to \(m > 2\) variables. His intervening question about integral equivalence classes is separate. Fixed invariants alone cannot ensure finiteness on the null cone. For example, the forms \(k x^n\) for positive integers \(k\) have distinct contents and all positive-degree invariants vanish.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Finite generation (existence):} P.~Gordan (1868) gave a constructive transvectant proof for all binary forms (\(m = 2\)); D.~Hilbert (1890, 1893) proved finite generation for all \((m, n)\). Cayley's 1847 guess \(\lfloor n/2 \rfloor\) broke down already at \(n = 5\) (Hermite 1854 found the degree-18 skew invariant, giving 4 minimal invariants).
+\item \textbf{Binary forms (\(m = 2\)), complete through \(n = 10\):} Gordan (1868) found minimal covariant bases for \(n = 5\) (23) and \(n = 6\) (26); T.~Shioda (1967) resolved octavic invariants (\(n = 8\): 9); building on F.~von Gall (1880, 1888), J.~Dixmier and D.~Lazard (1986/1988), H.~Cr\"oni (2002), and L.~Bedratyuk (2006--2009) settled \(n = 7\) (30 invariants, 147 covariants) and \(n = 8\) (69 covariants). A.\,E.~Brouwer and M.~Popoviciu (2010, \emph{J.\ Symb.\ Comput.}, \href{https://doi.org/10.1016/j.jsc.2010.03.003}{\textcolor{ink}{doi:10.1016/j.jsc.2010.03.003}}, \href{https://arxiv.org/abs/1002.0761}{\textcolor{ink}{arXiv:1002.0761}}; \href{https://doi.org/10.1016/j.jsc.2010.03.002}{\textcolor{ink}{03.002}}, \href{https://arxiv.org/abs/1002.1008}{\textcolor{ink}{arXiv:1002.1008}}) computed minimal invariants for \(n = 9\) (92) and \(n = 10\) (106). R.~Lercier and M.~Olive (\emph{Contemp.\ Math.}\ 686, 2017, \href{https://doi.org/10.1090/conm/686/13778}{\textcolor{ink}{doi:10.1090/conm/686/13778}}, \href{https://arxiv.org/abs/1509.08749}{\textcolor{ink}{arXiv:1509.08749}}) then computed complete minimal \emph{covariant} systems for binary nonics (\(n = 9\): 476 generators) and binary decimics (\(n = 10\): 510 generators).
+\item \textbf{Higher variables (\(m \ge 3\)):} Complete minimal invariant rings are known only for tiny \((m, n)\): ternary cubics \((3, 3)\) (Aronhold: 2 invariants), ternary quartics \((3, 4)\) (Shioda 1967, Dixmier 1987, Ohno 2007, Elsenhans 2015: 13 invariants), and quaternary cubics \((4, 3)\) (Salmon--Clebsch: 6 invariants, 5 even of degrees 8--40 plus a degree-100 skew invariant). Binary \(n = 11\), \((3, 5)\), and \((4, 4)\) remain open.
+\end{itemize}
+
+\Part{Why it is hard.}
+The Hilbert--Poincar\'e series of \(\mathbf{C}[V_{m,n}]^{\mathrm{SL}_m}\) can be computed in principle by Molien--Weyl integration (and for \(m = 2\) by Cayley--Sylvester partitions), yet the Hilbert series alone cannot separate newly required generators from cancellations caused by syzygies among products of lower-degree generators. Constructive algorithms (Gordan's transvectant elimination, Derksen's Gr\"obner-basis algorithm) face severe combinatorial growth in generator counts, degrees, and syzygy relations past \(n = 10\) or \((3, 4)\).
+
+\Part{A first evening.}
+For binary \(n\)-ics, the Cayley--Sylvester formula gives \(\dim \mathrm{Cov}_{d,r}(n) = p\bigl(\frac{dn-r}{2}; d, n\bigr) - p\bigl(\frac{dn-r}{2}-1; d, n\bigr)\) (partitions into \(\le d\) parts each \(\le n\)). Our script \texttt{05\_invariants.py} verifies Eisenstein's cubic Hessian \(H\), Jacobian \(T\), discriminant \(\Delta\), and syzygy \(T^2 + 4H^3 = \Delta F^2\) against this formula for all \(d \le 10\), and tabulates \(\dim\mathrm{Inv}_d(n)\) up to the open frontier \(n = 11\):
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrrrrrrrrr@{}}\toprule
+\(n\) & \(d=2\) & \(d=3\) & \(d=4\) & \(d=6\) & \(d=8\) & \(d=10\) & \(d=12\) & \(d=14\) & \(d=16\)\\\midrule
+5 & 0 & 0 & 1 & 0 & 2 & 0 & 3 & 0 & 4\\
+7 & 0 & 0 & 1 & 0 & 4 & 0 & 10 & 4 & 18\\
+9 & 0 & 0 & 2 & 0 & 8 & 5 & 28 & 27 & 84\\
+10 & 1 & 0 & 2 & 6 & 12 & 24 & 52 & 97 & 177\\
+\textbf{11} & 0 & 0 & \textbf{2} & 0 & \textbf{13} & \textbf{13} & \textbf{73} & \textbf{110} & \textbf{320}\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize For the open binary undecimic (\(n = 11\)), all odd degrees and \(d = 2, 6\) vanish: pure degree counting forces \(2\) minimal invariants in degree~4, at least \(13 - 3 = 10\) in degree~8, \emph{all} \(13\) in degree~10 (zero decomposables), at least \(73 - 26 = 47\) in degree~12, and at least \(110 - 26 = 84\) in degree~14---at least \(156\) minimal invariants below degree~16.\par}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, arXiv, the web, and the Left to Solve catalogue (0 hits). \emph{Read:} Eisenstein E38 (German and English); full arXiv LaTeX of Lercier and Olive (\texttt{arXiv:1509.08749}). \emph{Not opened} (paywalled): full texts of Brouwer--Popoviciu 2010, Dixmier--Lazard 1986, and Dixmier--Ohno 2007.\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

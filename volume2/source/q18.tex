@@ -1,0 +1,102 @@
+% Question 18 of Volume II
+% Volume II, Question 18: Wilhelm Ahrens (1921 remark in Gauss Werke XII, p. 342) — C_4-symmetric n-queens
+\LeftPage{solche \glqq doppelt-symmetrische\grqq\ L\"osungen}{such `doubly symmetric' solutions}{Wilhelm Ahrens (1872--1927), in his editorial remarks (\emph{Bemerkungen}, citing the 1921 third edition of his \emph{Mathematische Unterhaltungen}) on Carl Friedrich Gauss's 1850 letters to H.\,C.~Schumacher about the eight-queens problem, published posthumously in Gauss's \emph{Werke}, vol.~XII (G\"ottingen, 1929), pp.~27--29 (reader German pp.~28--29, English pp.~342--343). Gauss himself treated only the \(8 \times 8\) board; it was Ahrens who extended the symmetry count to \(n \times n\) boards and explicitly posed the existence conjecture below.}
+
+\who{Ahrens (Gauss \emph{Werke} XII, 1929, p.~28; reader de~p.~29, en~p.~342): doubly symmetric solutions on \(n \times n\) boards}
+\begin{Speak}{ngerman}
+Eine Ausdehnung der Fragestellung auf andere Schachbretter von \(n^2\) Feldern (\(n = 4, 5, 6, 7, 9, 10, 11, 12 \dots\)) liegt nahe, und f\"ur die angegebenen, kleineren Werte von \(n\) sind die L\"osungen ermittelt \om{}
+
+\"Uber die acht, durch Drehungen und Spiegelungen ineinander \"ubergehenden \glqq Variationen\grqq{} einer L\"osung, von denen Gauss im zweiten seiner Briefe spricht und die sich unter besonderen Symmetrieverh\"altnissen auf \(4\), \(2\) oder \(1\) \glqq reduzieren\grqq{} k\"onnten oder k\"onnen, sei noch folgendes bemerkt: Eine Reduktion auf \(1\) kann freilich --- nach Art der \glqq Bedingungen der Aufgabe\grqq{} --- tats\"achlich nicht vorkommen. Vielmehr muss die Spiegelung zu jeder L\"osung immer eine weitere, davon verschiedene L\"osung hinzuliefern \om{} Auch eine Reduktion der \(8\) \glqq Variationen\grqq{} auf nur \(2\) ist im Falle des gew\"ohnlichen Schachbretts --- und nur diesen Fall betrachtet Gauss ja --- nicht m\"oglich. Dagegen gibt es f\"ur andere quadratische Bretter solche \glqq doppelt-symmetrische\grqq{} L\"osungen, wie man diese L\"osungen mit der \glqq Variationen\grqq-Zahl \(2\) nennen k\"onnte, sehr wohl, so beispielsweise bereits f\"ur \(n = 4\) und \(n = 5\) und \textbf{vielleicht \"uberhaupt f\"ur jedes \(n \equiv \begin{smallmatrix}1\\0\end{smallmatrix} \bmod 4\), ausgenommen \(n = 8\) und \(n = 9\)} (vgl.\ Ahrens, a.\,a.\,O., S.~250/251); \"uber die Existenz \glqq doppelt-symmetrischer\grqq{} L\"osungen s.\ insbesondre auch die Abhandlung von G.~P\'olya bei Ahrens, a.\,a.\,O., Bd.~II (2.~Aufl.), S.~370\,ff.
+\switchcolumn\selectlanguage{english}
+It is natural to extend the question to other chessboards with \(n^2\) squares (\(n = 4, 5, 6, 7, 9, 10, 11, 12 \dots\)), and for the smaller values of \(n\) listed, the solutions have been found \om{}
+
+A further word on the eight ``variations'' of a solution that pass into one another by rotations and reflections. Gauss speaks of them in the second of his letters, and under special symmetry conditions they might, or can, ``reduce'' to \(4\), \(2\), or \(1\). A reduction to \(1\), of course, really cannot occur, given the ``conditions of the problem''. Rather, a reflection must always supply a further solution, different from the one we started with \om{} A reduction of the \(8\) ``variations'' to just \(2\) is also impossible for the ordinary chessboard, and that is, of course, the only case Gauss considers. On other square boards, however, there certainly are such ``doubly symmetric'' solutions, as we might call the solutions with \(2\) ``variations'': for example, already for \(n = 4\) and \(n = 5\), and \textbf{perhaps for every \(n \equiv \begin{smallmatrix}1\\0\end{smallmatrix} \bmod 4\) except \(n = 8\) and \(n = 9\)} (cf.\ Ahrens, loc.\ cit., pp.~250/251). On the existence of ``doubly symmetric'' solutions, see also, in particular, the paper by G.~P\'olya in Ahrens, vol.~II (2nd~ed.), pp.~370\,ff.
+\end{Speak}
+
+\begin{Words}
+\emph{acht Variationen}: the orbit of an \(n\)-queens placement under the 8 symmetries of the square (the dihedral group \(D_4\)).\enskip
+\emph{Reduktion auf 1 unm\"oglich} (\(n \ge 2\)): no reflection can fix a solution---an axial reflection pairs two queens in the same row or column, while a diagonal reflection pairs \((r, c)\) with \((c, r)\), which attack along the anti-diagonal \(x + y = r + c\).\enskip
+\emph{doppelt-symmetrische L\"osung} (2 variations): a solution invariant under \(90^\circ\) rotation (\(C_4\)-symmetric), whose reflection gives the sole other variation; since \(C_4\)-orbits have size~4 except for the center square when \(n\) is odd, necessarily \(n \equiv 0, 1 \pmod 4\). Bold type is ours.
+\end{Words}
+
+\vspace{3pt}
+{\centering
+\begin{tikzpicture}[scale=0.39,font=\scriptsize]
+  % 12 x 12 board showing verified C_4-symmetric solution [4,2,10,5,11,8,3,0,6,1,9,7] (0-indexed)
+  \foreach \r in {0,...,11} {
+    \foreach \c in {0,...,11} {
+      \pgfmathtruncatemacro{\sqpar}{mod(\r+\c,2)}
+      \ifnum\sqpar=1 \fill[ink!10] (\c,11-\r) rectangle (\c+1,12-\r); \fi
+    }
+  }
+  \draw[black!60,thin] (0,0) grid (12,12);
+  \draw[ink,thick] (0,0) rectangle (12,12);
+  % Draw the 3 C_4-orbits in distinct visual markers
+  % Orbit 1: (0,4),(4,11),(11,7),(7,0)
+  \foreach \r/\c in {0/4, 4/11, 11/7, 7/0} {
+    \fill[ink] (\c+0.5,11.5-\r) circle (0.31);
+    \node[white,font=\tiny\bfseries] at (\c+0.5,11.5-\r) {1};
+  }
+  % Orbit 2: (1,2),(2,10),(10,9),(9,1)
+  \foreach \r/\c in {1/2, 2/10, 10/9, 9/1} {
+    \fill[ink!55] (\c+0.5,11.5-\r) circle (0.31);
+    \node[white,font=\tiny\bfseries] at (\c+0.5,11.5-\r) {2};
+  }
+  % Orbit 3: (3,5),(5,8),(8,6),(6,3)
+  \foreach \r/\c in {3/5, 5/8, 8/6, 6/3} {
+    \fill[white] (\c+0.5,11.5-\r) circle (0.31);
+    \draw[ink,thick] (\c+0.5,11.5-\r) circle (0.31);
+    \node[ink,font=\tiny\bfseries] at (\c+0.5,11.5-\r) {3};
+  }
+  % Subtle rotation arrows connecting Orbit 3
+  \draw[->,ink!70,thin,dashed] (5.5,8.5) -- (8.5,6.5);
+  \draw[->,ink!70,thin,dashed] (8.5,6.5) -- (6.5,3.5);
+  \draw[->,ink!70,thin,dashed] (6.5,3.5) -- (3.5,5.5);
+  \draw[->,ink!70,thin,dashed] (3.5,5.5) -- (5.5,8.5);
+  % Right caption block
+  \node[anchor=west,text width=9.6cm,align=left] at (13.2,6.0) {%
+    \textbf{Smallest \(C_4\)-symmetric board past \(n = 8, 9\):}\\[2pt]
+    An explicit \(12\)-queens solution verified by \texttt{18\_c4\_queens.py}: chess ranks \((5, 3, 11, 6, 12, 9, 4, 1, 7, 2, 10, 8)\) across files 1--12 (equivalently, 1-based columns from top to bottom). The 12 queens split into three 4-queen quarter-turn orbits (\textbf{1}, \textbf{2}, \textbf{3}); rotating the board by \(90^\circ\) permutes each orbit cyclically. For \(n = 12\) there are \(8\) such solutions (\(4\) inequivalent under reflection); for \(n = 8\) and \(n = 9\) there are none.%
+  };
+\end{tikzpicture}\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Quarter-turn symmetric \(n\)-queens}
+
+\begin{Question}
+A solution to the \(n\)-queens problem on an \(n \times n\) chessboard is \emph{\(C_4\)-symmetric} (quarter-turn or doubly centrosymmetric) if rotating the board by \(90^\circ\) carries the set of \(n\) queens to itself. Necessarily \(n \equiv 0, 1 \pmod 4\), and exhaustive search rules out \(n = 8\) and \(n = 9\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item \textbf{Ahrens's conjecture:} Does a \(C_4\)-symmetric \(n\)-queens solution exist for every integer \(n \equiv 0, 1 \pmod 4\) with \(n \ge 12\)?
+\item \textbf{Asymptotics:} Let \(a(n)\) be the number of \(C_4\)-symmetric \(n\)-queens solutions (\href{https://oeis.org/A033148}{\textcolor{ink}{OEIS A033148}}). Determine the leading asymptotic growth of \(a(n)\) (and of the scaled count \(a(n)/2^{\lfloor n/4\rfloor}\), \href{https://oeis.org/A260189}{\textcolor{ink}{A260189}}) as \(n \to \infty\).
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.} Gauss reported 76 arrangements on the eight-by-eight board in his first letter. Franz Nauck published all 92 in September 1850 (see \href{https://doi.org/10.1016/0315-0860(77)90076-3}{\textcolor{ink}{P.~J.~Campbell, 1977, pp.~398--399}}). They form eleven orbits of size eight and one of size four. In his editorial commentary on those letters (published 1929, citing his 1921 third edition), Wilhelm Ahrens generalized the symmetry classification to arbitrary \(n\) and explicitly conjectured that solutions with 2 variations---precisely the \(C_4\)-symmetric ones, since reflections never fix a solution for \(n \ge 2\)---exist for every \(n \equiv 0, 1 \pmod 4\) except \(n = 8, 9\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Divisibility and toroidal subcases:} W.~Ahrens (\emph{Math.\ Unterhaltungen}, 2nd~ed.\ I, 1910, pp.~249--258) and M.~Kraitchik (1926) proved necessity \(n \equiv 0, 1 \pmod 4\) and the striking divisibility \(2^{\lfloor n/4\rfloor} \mid a(n)\). G.~P\'olya (1918) and T.~Kl\o ve (\emph{Discrete Math.}\ 36, 1981, \href{https://doi.org/10.1016/s0012-365x(81)80002-7}{\textcolor{ink}{doi:10.1016/s0012-365x(81)80002-7}}) studied \emph{modular (toroidal)} \(90^\circ\)-symmetric solutions; however, toroidal solutions require \(\gcd(n, 6) = 1\), so they can cover at most \(n \equiv 1, 5 \pmod{12}\), never \(n \equiv 0 \pmod 4\) or \(n \equiv 9 \pmod{12}\).
+\item \textbf{Computations and surveys:} D.\,E.~Knuth (\emph{TAOCP} Vol.~4B, \S\,7.2.2, Ex.~11) covers Ahrens's necessity and \(2^{\lfloor n/4\rfloor}\) divisibility without giving a general existence proof. R.\,D.~Chatham, M.~Doyle, R.\,J.~Jeffers, W.\,A.~Kosters, R.\,D.~Skaggs, and J.\,A.~Ward (\emph{Bull.\ ICA} 65, 2012) tabulate counts through \(n = 40\) and explicitly state in \S\,5 that sufficient conditions for centrosymmetric existence remain open future work. Exact counts in \href{https://oeis.org/A033148}{\textcolor{ink}{OEIS A033148}} / \href{https://oeis.org/A260189}{\textcolor{ink}{A260189}} (updated Aug.\ 2026) verify \(a(n) > 0\) for every \(n \equiv 0, 1 \pmod 4\) with \(12 \le n \le 65\), plus \(n = 69\) (\(n = 68\) not yet tabulated).
+\item \textbf{2021--2026 asymptotics and congruences:} C.~Bowtell and P.~Keevash (\href{https://arxiv.org/abs/2109.08083}{\textcolor{ink}{arXiv:2109.08083}}) and M.~Simkin (\href{https://arxiv.org/abs/2107.13460}{\textcolor{ink}{arXiv:2107.13460}}) established the leading asymptotics of \emph{all} \(n\)-queens solutions \(Q(n)\) without addressing \(C_4\)-symmetry. H.~Nielsen (\href{https://arxiv.org/abs/2601.05856}{\textcolor{ink}{arXiv:2601.05856}}, Jan.\ 2026, unrefereed preprint) reports \(4 \mid Q(n)\) for \(n \ge 6\) via an involution showing \(4 \mid a(n)\), without proving \(a(n) > 0\).
+\end{itemize}
+
+\Part{Why it is hard.} Classical explicit staircase constructions for ordinary \(n\)-queens (Pauls 1874; Hoffman--Loessi--Moore 1969) are asymmetric or at best \(180^\circ\)-symmetric, while algebraic modular constructions fail whenever \(2 \mid n\) or \(3 \mid n\). On the probabilistic side, Simkin's and Bowtell--Keevash's randomized absorption proofs control local diagonal capacities, but enforcing simultaneous 4-fold \(C_4\)-orbit coupling across rows, columns, and both diagonal sets has not been carried through.
+
+\Part{A first evening.} Run \texttt{18\_c4\_queens.py}: placing queens one 4-element \(C_4\)-orbit at a time (plus the forced center queen when \(n = 4k + 1\)) reduces the search depth fourfold and reproduces \texttt{A033148} and \texttt{A260189} through \(n = 21\) in a fraction of a second:
+
+\vspace{2pt}
+{\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}\toprule
+Board size \(n\) & 1 & 4 & 5 & 8 & 9 & 12 & 13 & 16 & 17 & 20 & 21\\\midrule
+\(C_4\) solutions \texttt{A033148}\((n)\) & 1 & 2 & 2 & \textbf{0} & \textbf{0} & 8 & 8 & 64 & 128 & 480 & 704\\
+\(D_4\) classes (\(a(n)/2\), \(n>1\)) & 1 & 1 & 1 & 0 & 0 & 4 & 4 & 32 & 64 & 240 & 352\\
+Quotient \texttt{A260189}\((n) = a(n)/2^{\lfloor n/4\rfloor}\) & 1 & 1 & 1 & 0 & 0 & 1 & 1 & 4 & 8 & 15 & 22\\\bottomrule
+\end{tabular}\par}
+\vspace{2pt}
+Why does \(2^{\lfloor n/4\rfloor}\) divide \(a(n)\)? Reflecting any single \(C_4\)-orbit \(\{(r,c), (c, n-1-r), \dots\}\) across the main diagonal yields a disjoint twin orbit using the same four rows, four columns and four diagonals in each direction, so the \(\lfloor n/4\rfloor\) orbits can be flipped independently---for \(n = 12\), all \(8 = 2^3\) solutions arise from one core pattern. Can you design an explicit family of \(C_4\)-orbits covering \(n = 4k\)?
+
+\vspace{2pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: W.~Ahrens in Gauss, \emph{Werke} XII (1929), German pp.~28--29, English pp.~342--343. \emph{Read:} Knuth \emph{TAOCP} 4B \S\,7.2.2 Ex.~11; Chatham et al.\ (2012); Nielsen (\href{https://arxiv.org/abs/2601.05856}{\textcolor{ink}{arXiv:2601.05856}}, unrefereed); Bowtell--Keevash \& Simkin (2021); OEIS \texttt{A033148}/\texttt{A260189}; OpenAlex; Left to Solve (0 direct hits). \emph{Not opened (paywalled/403):} full texts of J.~Bell \& B.~Stevens (\emph{Discrete Math.}\ 309, 2009, \href{https://doi.org/10.1016/j.disc.2007.12.043}{\textcolor{ink}{doi:10.1016/j.disc.2007.12.043}}), T.~Kl\o ve (1981), and T.\,M.~Brown (2016).
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

@@ -1,0 +1,103 @@
+% Question 11 of Volume II
+% Volume II, Question 11: Gauss (1876, Nachlass Analysis residuorum § 251), coinciding Gauss periods mod p.
+\LeftPage{quoniam hic casus perraro occurrere potest,\\ ei immorari nolumus}{since this case can occur only very rarely, we do not wish to dwell on it here}{Carl Friedrich Gauss (1777--1855), in the posthumously published manuscript \emph{Analysis residuorum}, chapter on pure congruences, \S\,251 (\emph{Werke}, vol.~II, G\"ottingen 1876, pp.~157--158; reader Latin pp.~169--170, English pp.~743--744). Gauss computes the remaining cyclotomic periods modulo a prime \(p \equiv 1 \pmod n\) by linear elimination from powers of one period, notes that denominators divisible by \(p\) can occur, and sets that rare singular case aside.}
+
+\who{Analysis residuorum, \S\,251 (Gauss Werke II, pp.~157--158)}
+\begin{Speak}{latin}
+Iam quomodo ex designatione unius periodi ceterae signis suis distinguantur, videamus. Ad hunc vero finem aliam methodum quaerere oportet reliquas periodos inveniendi; namque quatenus reliquae ut ipsa \(A\) radices alicuius congruentiae sunt, nullus in illis ordo cernitur. Ponamus ipsum \(A\) ita esse designatum \((ef * 0)\), ex praecc.\ sequitur, fore
+\[A^2 \text{ formae } M + N(ef*0) + O(ef*1) + P(ef*2) + \dots\]
+\[A^3 \text{ formae } M' + N'(ef*0) + O'(ef*1) + \dots \quad \text{etc.}\]
+\[A^{ef-1} \text{ formae } M^* + N^*(ef*0) + O^*(ef*1) + \dots\]
+His accedit congruentia
+\[(ef*0) + (ef*1) + \dots + (ef*ef-1) \equiv -1.\]
+Habentur itaque \(cf - 1\) congruentiae lineares totidemque quantitates incognitae, quae igitur per eliminationem determinari possunt.
+
+\emph{Annot.} Casus occurrere potest, quo quantitates incognitae per huiusmodi expressiones dantur \(\frac{V}{Wp}\); quomodo vero huic difficultati remedium afferri possit, infra docebimus. Hic, \textbf{quoniam hic casus perraro occurrere potest, ei immorari nolumus}.
+\switchcolumn
+\selectlanguage{english}
+Let us now see how, once one period is labelled, the others are distinguished by their labels. For this purpose, however, we must seek another method of finding the remaining periods: insofar as they, like \(A\) itself, are roots of a congruence, no order is discernible among them. Suppose that \(A\) is denoted by \((ef*0)\). It follows from the preceding discussion that
+\[A^2 \text{ has the form } M + N(ef*0) + O(ef*1) + P(ef*2) + \dots\]
+\[A^3 \text{ has the form } M' + N'(ef*0) + O'(ef*1) + \dots \quad \text{etc.}\]
+\[A^{ef-1} \text{ has the form } M^* + N^*(ef*0) + O^*(ef*1) + \dots\]
+To these is added the congruence
+\[(ef*0) + (ef*1) + \dots + (ef*ef-1) \equiv -1.\]
+We thus have \(ef - 1\) linear congruences and the same number of unknown quantities, which can therefore be determined by elimination.
+
+\emph{Note.} A case may occur in which the unknown quantities are given by expressions of the form \(\frac{V}{Wp}\). We shall show below how this difficulty can be remedied. \textbf{Since this case can occur only very rarely, we do not wish to dwell on it here.}
+\end{Speak}
+
+\begin{Words}
+\emph{periodus} \((e * k)\): for odd primes \(n, p\) with \(p \equiv 1 \pmod n\), a primitive root \(g \pmod n\), and \(r \in \mathbf{F}_p^\times\) of order \(n\), the \(e\)-period \(\eta_k = \sum_{j=0}^{(n-1)/e - 1} r^{g^{ej+k}} \in \mathbf{F}_p\) (Gauss writes \(ef\) for the number of subperiods after subdivision; the 1876 print has a minor misprint `\(cf - 1\)' for `\(ef - 1\)').\enskip
+\emph{expressiones} \(\frac{V}{Wp}\): Cramer-rule quotients whose denominator is divisible by \(p\); as \S\,252 illustrates at \(n = 31, e = 5\) (denominator \(5\)), the elimination determinant is the period index \(\pm I(n, e) = \pm[\mathcal{O}_K : \mathbf{Z}[\eta_0]]\). The 1876 editors (\emph{Werke} II, p.~182; reader p.~194) note that Gauss likely intended lifting modulo higher powers of \(p\). Bold type is ours.
+\end{Words}
+
+\vspace{4pt}
+\begin{center}
+\begin{tikzpicture}[x=0.88cm,y=0.62cm]
+  % Schematic map of period count e = 2..14 showing impossible / drought / first hits
+  \draw[black!55] (1.4,0) -- (14.8,0);
+  % Impossible zone e=2,3,4
+  \fill[black!10] (1.55,0.12) rectangle (4.45,2.05);
+  \node[font=\scriptsize,black!70,align=center] at (3.0,1.10) {\textbf{Impossible}\\ \(p_{\max} < n\)};
+  % Drought zone e=5,6,7
+  \fill[ink!12] (4.55,0.12) rectangle (7.45,2.05);
+  \draw[ink!60,dashed] (4.55,0.12) rectangle (7.45,2.05);
+  \node[font=\scriptsize,ink,align=center] at (6.0,1.10) {\textbf{0 hits found}\\ \(p_{\max} > n\)};
+  % First verified collisions (staggered heights for crisp non-overlapping labels)
+  \foreach \e/\h/\lbl in {8/1.05/{(41,83)}, 10/1.05/{(41,83)}, 11/1.85/{(89,179)}, 12/1.15/{(37,149)}, 14/1.95/{(43,1033)}}{
+    \fill[ink] (\e-0.18,0) rectangle (\e+0.18,\h);
+    \node[font=\tiny,ink,above] at (\e,\h) {\lbl};
+  }
+  \foreach \e in {2,3,4,5,6,7,8,9,10,11,12,13,14}{
+    \node[font=\scriptsize] at (\e,-0.40) {\e};
+  }
+  \node[font=\scriptsize,left] at (1.35,-0.40) {\(e =\)};
+\end{tikzpicture}\par\vspace{1pt}
+{\scriptsize Collisions of Gauss \(e\)-periods in \(\mathbf{F}_p\) (\(p \equiv 1 \pmod n\)): provably impossible for \(e \le 4\), wide-open zero-hit drought for \(e \in \{5,6,7\}\), and selected small collisions \((n, p)\) for \(e \ge 8\).\par}
+\end{center}
+
+\RightPage{Coinciding Gauss periods modulo a prime}
+
+\begin{Question}
+Let \(n\) and \(p\) be odd primes with \(p \equiv 1 \pmod n\), let \(e\) be a divisor of \(n - 1\) with \(3 \le e < (n - 1)/2\), let \(g\) be a primitive root modulo \(n\), and let \(r \in \mathbf{F}_p^\times\) have order \(n\). Form the \(e\) Gauss periods
+\[\eta_k = \sum_{j=0}^{(n-1)/e - 1} r^{g^{ej + k}} \in \mathbf{F}_p \qquad (0 \le k < e).\]
+For the index use the complex periods (replace \(r\) by \(\zeta_n\)), denoted by the same symbols. Two distinct periods coincide in \(\mathbf{F}_p\) iff \(p\) divides the period index \(I(n, e) = [\mathcal{O}_K : \mathbf{Z}[\eta_0]]\) of the degree-\(e\) subfield \(K \subset \mathbf{Q}(\zeta_n)\).
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=3pt]
+\item Can two distinct \(e\)-periods ever coincide in \(\mathbf{F}_p\) (with \(p \equiv 1 \pmod n\)) when \(e = 5\), \(e = 6\), or \(e = 7\)?
+\item Are there infinitely many triples \((n, e, p)\) with \(p \equiv 1 \pmod n\) and \(e < (n - 1)/2\) for which two distinct \(e\)-periods coincide in \(\mathbf{F}_p\)---either for a fixed \(e \ge 5\) or as \(e\) varies?
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+Because \(\{\eta_0, \dots, \eta_{e-1}\}\) is an integral normal basis of \(\mathcal{O}_K\) with \(\sum \eta_k = -1\), the transition matrix from \(\{\eta_k\}\) to \(\{1, \eta_0, \dots, \eta_0^{e-1}\}\) has determinant \(\pm I(n, e)\)---which is identically the determinant of Gauss's \S\,251 elimination system! Thus Gauss's singular \(\frac{V}{Wp}\) case occurs precisely when \(p \mid I(n, e)\). Since \(|\operatorname{disc}(\mathbf{Z}[\eta_0])| = I(n, e)^2 n^{e-1}\) and \(p \nmid n\), this is equivalent to the period polynomial having a repeated root in \(\mathbf{F}_p\), i.\,e., two distinct Gauss periods coinciding modulo \(p\). The exclusion \(e < (n - 1)/2\) is sharp: for \(e = (n - 1)/2\), \(\eta_k = r^{g^k} + r^{-g^k}\) are pairwise distinct in \(\mathbf{F}_p\).
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Exact impossibility for \(e \in \{2, 3, 4\}\):} \(I(n, 2) = 1\); for \(e = 3\), \(I(n, 3) = |M| < \sqrt{4n/27} < n\) where \(4n = L^2 + 27M^2\); for \(e = 4\), writing \(n = a^2 + 4b^2,\ b>0\), \(I(n, 4)\) equals \(b^3/4\) (\(n \equiv 1 \pmod 8\)) or \(b(n - b^2)/4\) (\(n \equiv 5 \pmod 8\)), so every prime divisor is \(< n < p\).
+\item \textbf{Period indices and congruences:} R.\,J.~Evans (\emph{Proc.\ AMS} 87, 1983, \href{https://doi.org/10.1090/s0002-9939-1983-0684624-2}{\textcolor{ink}{doi:10.1090/s0002-9939-1983-0684624-2}}), D.\,H.\ \& E.~Lehmer (\emph{Pacific J.\ Math.}\ 111, 1984, \href{https://doi.org/10.2140/pjm.1984.111.341}{\textcolor{ink}{doi:10.2140/pjm.1984.111.341}}; E.~Lehmer 1985, 1988), and J.~Brillhart (\emph{Pacific J.\ Math.}\ 152, 1992, \href{https://doi.org/10.2140/pjm.1992.152.15}{\textcolor{ink}{doi:10.2140/\allowbreak pjm.1992.152.15}}) studied quintic and higher period polynomials, their discriminants, and factors of \(I(n, e)\); J.~von zur Gathen and F.~Pappalardi (2001) studied distributions of Gauss periods over finite fields. None settles existence for \(e \in \{5, 6, 7\}\) or infinitude for \(e \ge 5\).
+\end{itemize}
+
+\Part{Why it is hard.}
+For \(e = 5\), \(I(n, 5)\) factors as \(|N_1/n|\cdot |N_2/n|\) where the orbit norms \(|N_j|/n = O(n^{3/2})\) already surpass \(n\) regularly (starting at \(n = 401\), where \(433 \mid I(401, 5)\)), so there is no size obstruction like \(e \le 4\). When \(e\) is prime, Frobenius forces every prime factor \(p \nmid 2en\) of \(I(n, e)\) to be an \(e\)th power residue modulo \(n\), but predicting when such a factor lands in the single residue class \(p \equiv 1 \pmod n\) faces the same analytic wall as prime values of sparse binary norms in progressions of modulus \(n\).
+
+\Part{A first evening.}
+Our pure-Python script \texttt{12\_gauss\_periods.py} evaluates Gauss's \S\,251 elimination matrix exactly via Bareiss determinant, recovers \(I(31, 5) = 5\) (explaining Gauss's denominator \(5\) in \S\,252) and his five periods \(\{17, 67, 91, 183, 263\} \pmod{311}\), verifies all five colliding triples with \(n \le 43\) plus the smallest prime-\(e\) collision \((89, 11, 179)\) directly in \(\mathbf{F}_p\), and scans \(e = 5\) through all 73 primes \(n \le 2\,000\) (13 prime factors \(p > n\), max \(p/n = 2.42\), 0 collisions; extended scans find 0 collisions for \(e = 5\) up to \(50\,000\), \(e = 6\) up to \(12\,000\), and \(e = 7\) up to \(4\,000\)):
+
+\vspace{2pt}
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrrrcl@{}}\toprule
+\(n\) & \(e\) & \(p\) & distinct / \(e\) & colliding pair \((k_1, k_2) \mapsto \eta\) & exact period index \(I(n, e)\)\\\midrule
+37 & 12 & 149 & 11 / 12 & \((0, 8) \mapsto 116\) & \(142\,678\,764\,847\)\\
+37 & 12 & 223 & 11 / 12 & \((4, 11) \mapsto 193\) & \(142\,678\,764\,847\)\\
+41 & 8 & 83 & 7 / 8 & \((2, 4) \mapsto 74\) & \(1\,707\,476\)\\
+41 & 10 & 83 & 9 / 10 & \((3, 4) \mapsto 19\) & \(2\,241 = 3^3 \cdot 83\)\\
+43 & 14 & 1\,033 & 13 / 14 & \((8, 13) \mapsto 598\) & \(1\,744\,091\,421\,023\,249\)\\
+89 & 11 & 179 & 10 / 11 & \((2, 8) \mapsto 110\) & \(25\,071\,902\,963\)\\\bottomrule
+\end{tabular}\par\vspace{2pt}
+{\scriptsize All five colliding triples with \(n \le 43\), plus the smallest prime-\(e\) collision \((89, 11, 179)\), verified directly in \(\mathbf{F}_p\) with \(g = \text{least primitive root mod } n\) in \texttt{12\_gauss\_periods.py}. Notice \(p = 83\) collides simultaneously for \(e = 8\) and \(e = 10\) at \(n = 41\).\par}
+\end{center}
+
+\vspace{1pt}
+{\footnotesize\Part{Where we looked} (25 December 2026). OpenAlex, the web, and the Left to Solve catalogue (0 hits). \emph{Read:} Gauss \emph{Werke} II, \emph{Analysis residuorum} \S\S\,250--252 (Latin pp.~169--171, English pp.~743--745, editorial notes \emph{Werke} II p.~182 / reader p.~194). \emph{Not opened} (paywalled): full PDFs of Lehmer--Lehmer (1984), Evans (1983), and Brillhart (1992).\par
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

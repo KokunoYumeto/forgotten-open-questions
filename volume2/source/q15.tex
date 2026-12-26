@@ -1,0 +1,142 @@
+% Question 15 of Volume II
+% Volume II, Question 15: Carl Friedrich Gauss (Nachlass 1844, Werke VIII, 1900) — Asymptotic growth of realizable Gauss words
+\LeftPage{obgleich dem Criterium gen\"ugt ist,\\ unm\"oglich}{impossible even though it satisfies the criterion}{Carl Friedrich Gauss (1777--1855), in his posthumous fragment \emph{Zur Geometrie der Lage, f\"ur zwei Raumdimensionen} (dated 30~Dec.\ 1844 by Ernst Schering from a companion footnote), published in \emph{Werke}, vol.~VIII (Leipzig, 1900), pp.~282--285 (footnote p.~272; remarks p.~286; reader German pp.~259, 269--273, English pp.~676, 686--690). Gauss tabulated the realizable crossing words of closed plane curves up to \(n = 5\) and noted that his parity rule fails at \(n = 5\); the asymptotic growth question on the next page is a modern enumerative-topology problem prompted by his tables, not one posed by Gauss himself.}
+
+\who{Zur Geometrie der Lage, f\"ur zwei Raumdimensionen (Gauss Werke VIII, 1900, p.~284; reader de~p.~271, en~p.~688)}
+\begin{Speak}{ngerman}
+Man kann die m\"oglichen Tracte auch als geschlossene ansehen, und folglich aus jedem m\"oglichen durch Vorr\"uckung des Anfangsgliedes andere ableiten. Die 24 m\"oglichen, welche sich unter den 105 Tracten f\"ur 4 vollst\"andige Knoten befinden, erscheinen in dieser Abh\"angigkeit so: \om{}
+
+Sehr vereinfacht wird die Registrirung, indem man die Pl\"atze mit \(0, 1, 2, 3\) u.\,s.\,w.\ bezeichnet, und diejenigen Paare von Pl\"atzen, die Einem Knoten entsprechen, neben einander setzt. In einem m\"oglichen geschlossenen Tracte muss jedes Paar aus einer geraden und einer ungeraden Zahl bestehen. Z.\,B.\ Nr.~91: \(0.7,\; 2.5,\; 4.1,\; 6.3\) \om{}
+
+Dieses Criterium h\"ort aber bei Perioden von mehr als 4 Knoten auf, f\"ur die M\"oglichkeit zureichend zu sein; z.\,B.\ \texttt{abcadcedbe} oder
+\(\bigl(\begin{smallmatrix}0.&2.&4.&6.&8\\3.&5.&7.&9.&1\end{smallmatrix}\bigr)\)
+ist, \textbf{obgleich dem Criterium gen\"ugt ist, unm\"oglich}.
+
+Ebenso ist unm\"oglich \texttt{abcabdecde} [oder]
+\(\bigl(\begin{smallmatrix}0.&2.&4.&6.&8\\3.&7.&1.&9.&5\end{smallmatrix}\bigr)\).
+
+Die vollst\"andige lexicographische Aufz\"ahlung aller 120 Tractcombinationen f\"ur 5 Knoten auf der folgenden Seite [, wobei die unm\"oglichen Tracte durch einen Stern bezeichnet sind.]
+\switchcolumn\selectlanguage{english}
+The possible tracks may also be regarded as closed, so one can derive others from each possible track by advancing its starting term. The 24 possible tracks among the 105 tracks for 4 complete knots are grouped by these shifts as follows. \om{}
+
+Recording is greatly simplified by numbering the positions \(0, 1, 2, 3\) and so on and placing the pairs of positions that correspond to a single knot side by side. In a possible closed track each pair must consist of an even and an odd number. For example, No.~91: \(0.7,\; 2.5,\; 4.1,\; 6.3\) \om{}
+
+For periods of more than 4 knots, however, this criterion ceases to be sufficient for possibility. For example, \texttt{abcadcedbe} or
+\(\bigl(\begin{smallmatrix}0.&2.&4.&6.&8\\3.&5.&7.&9.&1\end{smallmatrix}\bigr)\)
+is \textbf{impossible even though it satisfies the criterion}.
+
+Likewise impossible is \texttt{abcabdecde} [or]
+\(\bigl(\begin{smallmatrix}0.&2.&4.&6.&8\\3.&7.&1.&9.&5\end{smallmatrix}\bigr)\).
+
+The complete lexicographic enumeration of all 120 track combinations for 5 knots on the following page [, with the impossible tracks marked by a star.]
+\end{Speak}
+
+\begin{Words}
+\emph{geschlossener Tract}: the length-\(2n\) word formed by traversing a generic closed plane curve with \(n\) simple crossings (\emph{vollst\"andige Knoten}), naming each crossing \(a, b, c, \dots\) at its first visit.\enskip
+\emph{105 Tracte} (\(n = 4\)) and \emph{120 Tractcombinationen} (\(n = 5\)): there are \((2n - 1)!!\) canonical double-occurrence words of length \(2n\) (\(7!! = 105\) at \(n = 4\)), of which exactly \(n!\) pair even indices with odd ones (\(4! = 24\), all realizable; \(5! = 120\), of which Gauss stars exactly \(7\) as impossible on \emph{Werke} VIII, p.~285).\enskip
+\emph{Criterium}: Gauss's even--odd pairing condition (every chord meets an even number of others). In his companion footnote of 30~Dec.\ 1844 (\emph{Werke} VIII, p.~272; reader de~p.~259, en~p.~676), Gauss noted that the sequence of crossings is ``subject to certain conditions whose complete determination will be a subject of further work.'' Bold type is ours.
+\end{Words}
+
+\vspace{10pt}
+{\centering
+\begin{tikzpicture}[scale=1.0,font=\scriptsize]
+  % Panel 1: n=4 prime realizable (Gauss No. 54: abcadcbd, pairs 0-3, 1-6, 2-5, 4-7)
+  \begin{scope}[shift={(0,0)}]
+    \draw[black!45,thin] (0,0) circle (1.48);
+    \foreach \i in {0,...,7} {
+      \pgfmathsetmacro{\ang}{90 - \i*45}
+      \coordinate (A\i) at (\ang:1.48);
+      \node[font=\tiny] at (\ang:1.78) {\i};
+    }
+    \draw[ink,thick] (A0) -- (A3);
+    \draw[ink,thick] (A1) -- (A6);
+    \draw[ink,thick] (A2) -- (A5);
+    \draw[ink,thick] (A4) -- (A7);
+    \foreach \i in {0,2,4,6} {\fill[ink] (A\i) circle (2.0pt);}
+    \foreach \i in {1,3,5,7} {\fill[white] (A\i) circle (2.0pt); \draw[ink,semithick] (A\i) circle (2.0pt);}
+    \node[align=center,font=\scriptsize] at (0,-2.28) {\textbf{Realizable (\(n = 4\), No.~54)}\\ \texttt{abcadcbd} \;\(\cdot\)\; graph \(C_4\)};
+  \end{scope}
+
+  % Panel 2: n=5 impossible #57 (abcadcedbe, pairs 0-3, 2-5, 4-7, 6-9, 8-1 -> C_5)
+  \begin{scope}[shift={(5.7,0)}]
+    \draw[black!45,thin] (0,0) circle (1.48);
+    \foreach \i in {0,...,9} {
+      \pgfmathsetmacro{\ang}{90 - \i*36}
+      \coordinate (B\i) at (\ang:1.48);
+      \node[font=\tiny] at (\ang:1.78) {\i};
+    }
+    \draw[ink,thick] (B0) -- (B3);
+    \draw[ink,thick] (B2) -- (B5);
+    \draw[ink,thick] (B4) -- (B7);
+    \draw[ink,thick] (B6) -- (B9);
+    \draw[ink,thick] (B8) -- (B1);
+    \foreach \i in {0,2,4,6,8} {\fill[ink] (B\i) circle (2.0pt);}
+    \foreach \i in {1,3,5,7,9} {\fill[white] (B\i) circle (2.0pt); \draw[ink,semithick] (B\i) circle (2.0pt);}
+    \node[align=center,font=\scriptsize] at (0,-2.28) {\textbf{Impossible (\(n = 5\), No.~57*)}\\ \texttt{abcadcedbe} \;\(\cdot\)\; graph \(C_5\) (2 words)};
+  \end{scope}
+
+  % Panel 3: n=5 impossible #53 (abcabdecde, pairs 0-3, 1-4, 2-7, 5-8, 6-9 -> bowtie)
+  \begin{scope}[shift={(11.4,0)}]
+    \draw[black!45,thin] (0,0) circle (1.48);
+    \foreach \i in {0,...,9} {
+      \pgfmathsetmacro{\ang}{90 - \i*36}
+      \coordinate (C\i) at (\ang:1.48);
+      \node[font=\tiny] at (\ang:1.78) {\i};
+    }
+    \draw[ink,thick] (C0) -- (C3);
+    \draw[ink,thick] (C1) -- (C4);
+    \draw[ink,thick] (C2) -- (C7);
+    \draw[ink,thick] (C5) -- (C8);
+    \draw[ink,thick] (C6) -- (C9);
+    \foreach \i in {0,2,4,6,8} {\fill[ink] (C\i) circle (2.0pt);}
+    \foreach \i in {1,3,5,7,9} {\fill[white] (C\i) circle (2.0pt); \draw[ink,semithick] (C\i) circle (2.0pt);}
+    \node[align=center,font=\scriptsize] at (0,-2.28) {\textbf{Impossible (\(n = 5\), No.~53*)}\\ \texttt{abcabdecde} \;\(\cdot\)\; bowtie (5 words)};
+  \end{scope}
+\end{tikzpicture}\par}\vspace{4pt}
+{\scriptsize Chord diagrams of Gauss's examples: every chord connects an even position (\(\bullet\)) to an odd position (\(\circ\)), so all three obey Gauss's parity rule. At \(n = 4\), all \(24\) parity-valid words are realizable (left: the unique prime pattern, No.~54 / figure-eight shadow \(4_1\)). At \(n = 5\), exactly \(7\) of \(120\) fail---all cyclic shifts and reversals of Gauss's two examples (center: \(C_5\), orbit size~2; right: bowtie, orbit size~5).\par}
+
+% =====================================================================
+% RIGHT PAGE: today
+% =====================================================================
+\RightPage{Asymptotic growth of realizable Gauss words}
+
+\begin{Question}
+Traverse a generic closed plane curve with \(n\) transverse double points from a chosen starting point and direction, labelling crossings \(a, b, c, \dots\) in order of first visit. Let \(T(n)\) count the resulting canonical length-\(2n\) words (\emph{realizable Gauss words}), and let \(U(n)\) count them up to starting point and reversal (unrooted realizable Gauss diagrams). Connected sum yields \(T(m+k) \ge T(m)\,T(k)\), while every realizable word arises from a rooted \(4\)-regular planar map (Tutte 1963: \(T(n) \le 2\cdot 3^n \binom{2n}{n}/((n+1)(n+2)) \le 12^n\)), so Fekete's lemma ensures that \(\mu := \lim_{n\to\infty} T(n)^{1/n} \in [4, 12]\) exists.
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.},itemsep=1pt,topsep=2pt]
+\item Determine (or characterize analytically) the exponential growth constant \(\mu = \lim_{n\to\infty} T(n)^{1/n}\), as well as the upper growth rate \(\mu_{\mathrm{p}}=\limsup p(n)^{1/n}\) for prime realizable Gauss words (connected chord-interlacement graph).
+\item Does \(T(n)\) obey a power-law asymptotic \(T(n) \sim C\,\mu^n\,n^{-s}\) as \(n \to \infty\), and what is the exact subexponential exponent \(s\)? Establish likewise the leading asymptotic of \(U(n)\).
+\end{enumerate}
+\end{Question}
+
+\Part{From their words to ours.}
+In his 30~Dec.\ 1844 footnote, Gauss posed the \emph{recognition} problem---characterizing which double-occurrence words arise from closed plane curves---and tabulated realizable words through \(n = 5\). Asking for the growth constant \(\mu\) and exponent \(s\) of \(T(n)\) is a modern enumerative-topology question prompted by extending Gauss's table, not one Gauss posed. Gauss words differ from curves in general: a composite word with \(k\) summands can yield exponentially many inequivalent spherical or planar curves (by reflecting summands across connecting arcs, and choosing an outer face in the plane), whereas for \(n \ge 3\) \emph{prime} spherical curves (irreducible, indecomposable) biject 1-to-1 with prime realizable Gauss diagrams.
+
+\Part{What has happened since.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=1pt]
+\item \textbf{Realizability criteria (settled):} M.~Dehn (\emph{Acta Math.}\ 67, 1936, \href{https://doi.org/10.1007/BF02401740}{\textcolor{ink}{doi:10.1007/BF02401740}}) solved Gauss's recognition problem; Lov\'asz--Marx (1976), Rosenstiehl (1976), and de Fraysseix--Ossona de Mendez (1999) recast it via the interlacement graph (matrix \(M\)); P.~Rosenstiehl \& R.\,E.~Tarjan (\emph{J.\ Algorithms} 5, 1984, \href{https://doi.org/10.1016/0196-6774(84)90018-X}{\textcolor{ink}{doi:10.1016/0196-6774(84)90018-X}}) gave linear-time recognition; and B.~Shtylla, L.~Traldi \& L.~Zulli (\emph{Discrete Math.}\ 309, 2009, \href{https://doi.org/10.1016/j.disc.2008.02.035}{\textcolor{ink}{doi:10.1016/j.disc.2008.02.035}}) reduced it to \((M + \Lambda)^2 = M + \Lambda\) over \(\mathbf{F}_2\) for some diagonal \(\Lambda\).
+\item \textbf{Exact enumerations (through 2026):} Prime spherical curves / prime Gauss diagrams (\href{https://oeis.org/A264759}{\textcolor{ink}{OEIS A264759}}) are known to \(n = 23\) (Kirkman 1885; Hoste et al.\ 1994; B\'etr\'ema; McKay 2023--2024). A.~Khan, A.~Lisitsa, V.~Lopatkin \& A.~Vernitski (\href{https://arxiv.org/abs/2108.02873}{\textcolor{ink}{arXiv:2108.02873}}) and A.~Lisitsa \& A.~Vernitski (\emph{Examples \& Counterexamples} 6, 2024, \href{https://doi.org/10.1016/j.exco.2024.100162}{\textcolor{ink}{doi:10.1016/j.exco.2024.100162}}) checked STZ against \texttt{A264759} to \(n = 12\) and counted connected realizable circle graphs (\href{https://oeis.org/A343358}{\textcolor{ink}{A343358}}) to \(n = 13\); W.\,A.~Stanggassinger (\href{https://doi.org/10.5281/zenodo.23855791}{\textcolor{ink}{doi:10.5281/zenodo.23855791}}, 2026, unrefereed) extended \texttt{A343358} to \(n = 14, 15\) (\(17\,831;\, 74\,581\)).
+\item \textbf{Asymptotic conjectures (open):} G.~Schaeffer \& P.~Zinn-Justin (\emph{Exp.\ Math.}\ 13, 2004, \href{https://doi.org/10.1080/10586458.2004.10504557}{\textcolor{ink}{doi:10.1080/10586458.2004.10504557}}; \href{https://arxiv.org/abs/math-ph/0304034}{\textcolor{ink}{math-ph/0304034}}) used non-rigorous 2D quantum-gravity arguments to conjecture a universal exponent \(\gamma = -(1 + \sqrt{13})/6 \approx -0.76759\) for plane curves (\(c\,\tau^n n^{\gamma-2}\), \(\tau \approx 11.4\)), prime plane curves (\(c'\,\tau'^n n^{\gamma-2}\)), and prime alternating knots on the sphere (\(c''\,\tau''^n n^{\gamma-3}\), dropping one power of \(n\) without a marked outer face). Neither \(\mu\) nor \(s\) is proved rigorously.
+\end{itemize}
+
+\Part{Why it is hard.}
+Decomposing each realizable word into the prime component at position \(0\) and independent insertions into its \(2k\) arcs yields the exact identity \(F(z) = 1 + P(z F(z)^2)\) for \(F(z) = 1 + \sum_{n\ge 1} T(n) z^n\) and prime rooted words \(P(u) = \sum_{k\ge 1} p(k) u^k\). Keeping only \(p(1) = 1\) gives Catalan diagrams (\(\mu \ge 4\)); keeping the first nine counts gives \(\mu>6.87\). Indeed, write \(H=1+\sum_{k=1}^9p(k)u^k\). For \(0<z<1/\mu\) set \(u=zF(z)^2\). Then \(1/z\ge H(u)^2/u\). The unique positive zero of \(2uH'-H\) lies between \(0.25533\) and \(0.25534\) by substitution. There the ratio is minimal and exceeds \(H(0.25533)^2/0.25534>6.87\). For the full series, does the stationary point occur before the convergence radius \(1/\mu_{\mathrm p}\)?
+
+\Part{A first evening.}
+Run \texttt{21\_gauss\_words.py} (pure Python, zero dependencies, \({\sim}4\)~s): it tests \((M + \Lambda)^2 = M + \Lambda\) over \(\mathbf{F}_2\) (cross-checked with 0 mismatches against exact planar-graph embedding through \(n = 7\)), recovers Gauss's 5 shift orbits at \(n = 4\) and all 7 starred words at \(n = 5\) (2 shifts of \(C_5\), 5 of the bowtie), and computes \(T(1..9)\) and \(U(1..8)\):
+
+\vspace{3pt}
+{\centering\footnotesize
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+Crossings \(n\) & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\\midrule
+Parity-valid \(n!\) & 1 & 2 & 6 & 24 & 120 & 720 & 5\,040 & 40\,320 & 362\,880\\
+Realizable \(T(n)\) & 1 & 2 & 6 & 24 & 113 & 592 & 3\,356 & 20\,192 & 127\,224\\
+Ratio \(T(n)/T(n-1)\) & --- & 2.00 & 3.00 & 4.00 & 4.71 & 5.24 & 5.67 & 6.02 & 6.30\\
+Prime rooted \(p(n)\) & 1 & 0 & 1 & 2 & 6 & 30 & 113 & 538 & 2\,578\\
+Unrooted \(U(n)\) & 1 & 1 & 3 & 5 & 15 & 43 & 172 & 750 & ---\\
+Prime unrooted (\texttt{A264759} for \(n \ge 3\)) & 1 & 0 & 1 & 1 & 2 & 3 & 10 & 27 & ---\\\bottomrule
+\end{tabular}\par}
+\vspace{3pt}
+At \(n=9\), \(T(n)\) is \(35.1\%\) of \(9!\). To improve the bound, count more rooted prime words. An unrooted count needs orbit sizes before it can enter \(P\).
+
+{\footnotesize\Part{Where we looked} (25 December 2026). Primary text: Gauss, \emph{Werke} VIII (1900), pp.~272, 282--286 (reader de~pp.~259, 269--273; en~pp.~676, 686--690). \emph{Read:} arXiv LaTeX of Schaeffer--Zinn-Justin (\href{https://arxiv.org/abs/math-ph/0304034}{\textcolor{ink}{math-ph/0304034}}) and Khan et al.\ (\href{https://arxiv.org/abs/2108.02873}{\textcolor{ink}{2108.02873}}); OEIS \texttt{A264759}, \texttt{A343358}, \texttt{A008981}--\texttt{A008987}; OpenAlex, arXiv, web, Left to Solve (0 hits). \emph{Not opened (paywalled/abstract-only):} Dehn (1936), Rosenstiehl--Tarjan (1984), Shtylla--Traldi--Zulli (2009), Lisitsa--Vernitski (2024), Stanggassinger (2026, unrefereed Zenodo).
+Solved it, or know who did? Tell us: \href{https://github.com/KokunoYumeto/forgotten-open-questions/issues}{\textcolor{ink}{github.com/KokunoYumeto/forgotten-open-questions/issues}}.\par}

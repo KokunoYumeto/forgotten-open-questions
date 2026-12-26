@@ -1,0 +1,118 @@
+% Companion argument for the modern question following the 1865 letter.
+\clearpage
+\phantomsection\hypertarget{six}{}\label{six}\pdfbookmark[1]{A six-square surface}{b-six}
+\begingroup\fontsize{12.2}{16.1}\selectfont\setlength{\parskip}{6pt}
+{\centering\kicker{Forgotten open questions II\quad\textperiodcentered\quad \hyperlink{answered}{from page \pageref*{answered}}}
+{\fontsize{23}{28}\selectfont A six-square surface with no parallelogram cutout\par}}\vspace{4pt}
+Riemann's letter to Prym (Pisa, 27 March 1865, \emph{Nachtr\"age}, IV\,F, pp.~103--105) suggests the following construction. Remove the interiors of two nondegenerate, disjoint, closed embedded parallelograms from a flat torus. Identify opposite sides of each hole by translation. Does this give every genus-three translation surface with two double zeros and odd spin? The embedding and spin conditions are part of the modern question.
+
+\begin{tcolorbox}[colback=ink!4,colframe=ink!70,boxrule=0.5pt,arc=1pt,left=5pt,right=5pt,top=3pt,bottom=3pt]\textbf{The example.}\enskip
+The surface \(X\) built from six unit squares by gluing right to left according to \(R=(0\,1\,3)(2\,5\,4)\) and top to bottom according to \(U=(0\,2\,1\,4\,3\,5)\) has odd spin and two double zeros. Neither zero can come from such a hole.
+\end{tcolorbox}
+
+\Part{The obstruction.} The two pairs of sides of one hole would give straight loops \(\sigma,\tau\) at its zero with disjoint interiors. The four exterior corner angles alternate between \(2\pi-\alpha\) and \(\pi+\alpha\), where \(0<\alpha<\pi\) is an interior angle. Thus the two rays of each loop divide the cone into two \(3\pi\) sectors. We will put \(\sigma\) along one square edge and show that \(\tau\) has to cross it.
+
+\vspace{2pt}
+\begin{minipage}[c]{0.33\linewidth}\centering
+\begin{tikzpicture}[x=1.36cm,y=1.36cm,font=\small]
+\draw[thin,black!55] (0,0) rectangle (3,2) (0,1)--(3,1) (1,0)--(1,2) (2,0)--(2,2);
+\foreach \x/\a/\b in {0/0/2,1/1/4,2/3/5}{
+\node at (\x+0.5,0.5){\large\a};
+\node at (\x+0.5,1.5){\large\b};
+\node at (\x+0.5,2.24){\(k=\x\)};
+}
+\draw[->,ink,line width=1.15pt] (0,0)--(1,0);
+\node[ink,below] at (.5,0){\(\sigma\)};
+\node[left] at (0,1.5){\(1\)};
+\node[left] at (0,.5){\(0\)};
+\end{tikzpicture}\par
+{\footnotesize Square labels by row and sheet.\\The steps of \(R\) run in opposite\\directions in the two rows.\par}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.65\linewidth}
+\textbf{The covering.} Write a square as \((s,k)\) with \(s=0,1\) and \(k\bmod 3\). Then
+\[
+ R(s,k)=(s,k+(-1)^s),\qquad U(s,k)=(1-s,k+s).
+\]
+Forgetting \(k\) gives a threefold cover of a \(1\times2\) torus. At a lower left corner, a counterclockwise turn through \(2\pi\) changes the outgoing east ray from \(i\) to \(V(i)\), where \(V=URU^{-1}R^{-1}=R\) (rightmost map first). Thus all corners belong to two vertices \(z_0,z_1\), one per row, both of angle \(6\pi\). The surface is connected and \(6-12+2=-4\), giving genus three.
+\end{minipage}
+
+\vspace{1pt}
+\Part{The rays at \(z_0\).} Start from the east ray along \(\sigma\), shown in red. One circuit in the flat coordinate advances the sheet by one. The diagram unrolls all three circuits. The shaded intervals are the only possible positions of the two rays of \(\tau\) when the other ray of \(\sigma\) lies at \(3\pi\).
+
+\begin{center}
+\begin{tikzpicture}[x=2.40cm,y=0.86cm,font=\small]
+\foreach \k in {0,1,2}{
+\node at (2*\k+1,1.08){sheet \(\k\)};
+\draw[black!35,thin] (2*\k,0.84)--(2*\k+2,0.84);
+}
+\fill[ink!13] (1,0) rectangle (2,.68) (4,0) rectangle (5,.68);
+\draw[black!60] (0,0)--(6,0);
+\foreach \t/\lab in {0/0,1/\pi,2/2\pi,3/3\pi,4/4\pi,5/5\pi,6/6\pi}{
+\draw[black!55] (\t,-.08)--(\t,0.08);
+\node[below] at (\t,-.08){\(\lab\)};
+}
+\foreach \t/\s in {0/+,3/-}{
+\draw[->,ink,line width=.9pt] (\t,0)--(\t,.65);
+\node[right,ink] at (\t,.4){\(\sigma^{\s}\)};
+}
+\node at (1.5,.34){\(\tau^-\)};
+\node at (4.5,.34){\(\tau^+\)};
+\end{tikzpicture}
+\end{center}
+
+\Part{Odd spin.} By \href{https://webusers.imj-prg.fr/~anton.zorich/Papers/KontsevichZorich_Inventiones.pdf}{\textcolor{ink}{Kontsevich--Zorich, \emph{Invent.\ Math.} 153 (2003), \S2.2, Definition~3 and Theorem~2}}, the parity here is \(h^0(z_0+z_1)\bmod 2\). The deck map \(D:k\mapsto k+1\) acts by opposite \(2\pi\) turns at the two vertices. In smooth local coordinates (the flat coordinate is a cube) its derivatives are therefore distinct primitive cube roots. If the space of meromorphic functions with at most simple poles at \(z_0,z_1\) contained nonconstants, it would contain a nonconstant eigenfunction for \(D^*\), since \(D^3=1\). Such a function must have poles at both vertices, as a single simple pole would give a degree-one map to the sphere. The leading term at each pole forces its eigenvalue to equal the reciprocal of the local derivative. These two values differ. Hence only constants occur and the parity is odd.
+
+\Part{Making one side horizontal.} A straight segment between zeros with regular interior has primitive integral displacement, since every lattice vertex is singular. An element of \(\mathrm{SL}_2(\mathbb Z)\) takes this vector to \((1,0)\), preserving the proposed construction. The square gluing may change. The finite calculation on the next page determines which gluings can then occur.
+
+\newpage
+\phantomsection\hypertarget{sixend}{}\label{sixend}
+{\centering\kicker{A six-square surface\quad\textperiodcentered\quad the crossing argument}\par}
+\Part{The finite calculation.} For a gluing \((r,u)\), set \(v=uru^{-1}r^{-1}\). The west ray at the end of the bottom edge of square \(i\) is \(\pi\) past the east ray of square \(r(i)\). Thus a \(3\pi\) loop requires \(r(i)=v(i)\). Use the inverse unit shear \(T:(r,u)\mapsto(r,ur)\) and the quarter turn \(S:(r,u)\mapsto(u^{-1},r)\). These generate the action up to relabelling. See \href{https://seis.bristol.ac.uk/~pk20963/pdf/H2_non-planarity.pdf\#page=4}{\textcolor{ink}{Jeffreys--Matheus, \S\S2.1--2.2}} for square permutations and the shear.
+
+\begin{minipage}[c]{0.47\linewidth}\centering
+{\fontsize{10.8}{12.2}\selectfont\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{rccrrr}\toprule
+& \(r\)&\(u\)&\(T\)&\(S\)&loops\\\midrule
+0 & 120453 & 354102 & 0 & 1 & 6\\
+1 & 123450 & 254103 & 2 & 0 & 0\\
+2 & 123450 & 305214 & 3 & 4 & 0\\
+3 & 123450 & 052143 & 5 & 6 & 0\\
+4 & 123450 & 143052 & 1 & 2 & 0\\
+5 & 123450 & 103254 & 7 & 8 & 0\\
+6 & 012453 & 345120 & 9 & 3 & 0\\
+7 & 123450 & 032541 & 4 & 9 & 0\\
+8 & 103254 & 123450 & 10 & 5 & 0\\
+9 & 012453 & 345201 & 11 & 7 & 0\\
+10 & 103254 & 024315 & 8 & 11 & 0\\
+11 & 012453 & 345012 & 6 & 10 & 0\\
+\bottomrule\end{tabular}\par}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.50\linewidth}
+A string lists the images of \(0,\ldots,5\). For each pair take the lexicographically least simultaneous conjugate under the \(6!\) relabellings. Begin with \((R,U)\), row~0. Apply \(T,S\) to each row, reduce as above and append any new pair. Both columns permute the twelve rows, so this also covers the inverses.
+
+Only row~0 has a qualifying loop. In the initial labels, the half-turn sending squares by \((1\,3)(2\,5)\) conjugates both \(R,U\) to their inverses and exchanges the two vertices (the lower left corner of 0 goes to its upper right). Together with \(D\) this lets us take \(\sigma\) to be the bottom edge of square 0, oriented east.
+\end{minipage}
+
+\Part{Which sector?} Measure angles at \(z_0\) counterclockwise from \(\sigma\), whose other ray is at \(3\pi\). The four gaps must each lie in \((\pi,2\pi)\). Orient \(\tau\) upwards. Its outgoing ray must lie in \((4\pi,5\pi)\) and its reverse at arrival in \((\pi,2\pi)\). Thus it leaves in sheet 2 and must arrive in cone sheet 0, numbering the consecutive \(2\pi\) sectors from~0. Its displacement is \((a,2m)\) with \(m\ge1\) and \(\gcd(a,2m)=1\), since it returns to the same row.
+
+\Part{Following the segment.} Record horizontal displacement at the grid lines by
+\[
+b_j=\lfloor ja/(2m)\rfloor,\qquad
+ S_r=\sum_{i=0}^{r-1}(2b_{2i+1}-b_{2i}-b_{2i+2}).
+\]
+At height \(2r\), \(0<r<m\), the segment crosses the bottom edge in row~0 on sheet
+\[
+ k_r\equiv 2+r+S_r\pmod3.
+\]
+Indeed horizontal steps add \(b_{2i+1}-b_{2i}\) on row~0 and subtract \(b_{2i+2}-b_{2i+1}\) on row~1. Each pair of upward steps adds one. For negative \(a\), the initial step immediately to the left is included by using \(b_0=0\).
+
+\Part{At the endpoint.} For \(0<j<2m\), coprimality gives \(b_{2m-j}=a-1-b_j\). Pairing odd and internal even indices separately gives
+\[
+ S_m=m(a-1)-(m-1)(a-1)-a=-1.
+\]
+Just before arrival, the last square in row~1 has sheet \(2+(m-1)+S_m+\mathbf1_{a>0}=m+\mathbf1_{a>0}\), since for \(a>0\) the final vertical grid line is reached only at the endpoint. In the southwest quadrant the square at a vertex labelled by the lower left corner of \(j\) is \(U^{-1}R^{-1}(j)\). In the southeast it is \(RU^{-1}R^{-1}(j)\). Thus from the last square \(i\) one recovers \(j=RU(i)\) for \(a>0\) and \(j=RUR^{-1}(i)\) for \(a<0\). These add 2 or 0 to the sheet modulo 3, respectively. Either way the arrival sector is \(m\bmod3\), forcing \(3\mid m\).
+
+\Part{The forced crossing.} Now \(m\ge3\). The last summand of \(S_m\) is \(-1-S_1\) by the same pairing, so \(S_{m-1}=S_1=-\lfloor2\{a/(2m)\}\rfloor\). If it is 0, then \(k_1=0\). If it is \(-1\), then \(k_{m-1}=0\). In either case \(\tau\) crosses the interior of \(\sigma\), since the crossing abscissa is nonintegral. This rules out the cutout.\hfill\(\square\)
+
+{\footnotesize\hyperlink{answered}{\textcolor{ink}{Back to the ten examples}}\hfill\hyperlink{q-1}{\textcolor{ink}{First question}}\par}
+\endgroup
